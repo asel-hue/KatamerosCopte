@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- Langue du Difnar (masqué pour le Synaxaire). -->
+    <item
+        android:id="@+id/action_language"
+        android:icon="@drawable/ic_language"
+        android:title="@string/difnar_language"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_today"
+        android:icon="@drawable/ic_home"
+        android:title="@string/today"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/settings"
+        app:showAsAction="never" />
+</menu>

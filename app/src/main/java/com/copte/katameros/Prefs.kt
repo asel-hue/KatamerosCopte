@@ -36,6 +36,17 @@ class Prefs(context: Context) {
             if (value.isNullOrBlank() || value == primaryLanguage) remove(KEY_SECONDARY) else putString(KEY_SECONDARY, value)
         }
 
+    /** Langue du Difnar (fr ou ar) ; par défaut la langue de l'application, ou le français pour l'anglais. */
+    var difnarLanguage: String
+        get() = prefs.getString(KEY_DIFNAR, null)?.takeIf { it == LANG_FR || it == LANG_AR }
+            ?: primaryLanguage.takeIf { it == LANG_AR } ?: LANG_FR
+        set(value) = prefs.edit { putString(KEY_DIFNAR, value) }
+
+    /** Plannings du Synaxaire et du Difnar : jours coptes (vrai) ou grégoriens. */
+    var planningCoptic: Boolean
+        get() = prefs.getBoolean(KEY_PLANNING_COPTIC, true)
+        set(value) = prefs.edit { putBoolean(KEY_PLANNING_COPTIC, value) }
+
     var lastUpdateCheck: Long
         get() = prefs.getLong(KEY_LAST_UPDATE_CHECK, 0L)
         set(value) = prefs.edit { putLong(KEY_LAST_UPDATE_CHECK, value) }
@@ -64,6 +75,8 @@ class Prefs(context: Context) {
         private const val KEY_THEME = "theme_mode"
         private const val KEY_PRIMARY = "primary_language"
         private const val KEY_SECONDARY = "secondary_language"
+        private const val KEY_DIFNAR = "difnar_language"
+        private const val KEY_PLANNING_COPTIC = "planning_coptic"
         private const val KEY_LAST_UPDATE_CHECK = "last_update_check"
 
         const val DEFAULT_FONT_SIZE = 18f

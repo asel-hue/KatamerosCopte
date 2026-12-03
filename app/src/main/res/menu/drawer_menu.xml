@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menu latéral (en haut à gauche) : les quatre parties de l'application. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_readings"
+            android:icon="@drawable/ic_book"
+            android:title="@string/nav_readings" />
+        <item
+            android:id="@+id/nav_calendar"
+            android:icon="@drawable/ic_event_list"
+            android:title="@string/nav_calendar" />
+        <item
+            android:id="@+id/nav_synaxarium"
+            android:icon="@drawable/ic_saint"
+            android:title="@string/nav_synaxarium" />
+        <item
+            android:id="@+id/nav_difnar"
+            android:icon="@drawable/ic_music"
+            android:title="@string/nav_difnar" />
+    </group>
+</menu>

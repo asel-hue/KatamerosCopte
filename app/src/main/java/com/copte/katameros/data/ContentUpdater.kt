@@ -7,6 +7,7 @@ import android.util.Log
 import com.copte.katameros.BuildConfig
 import com.copte.katameros.Prefs
 import com.copte.katameros.liturgy.Bible
+import com.copte.katameros.liturgy.Difnar
 import com.copte.katameros.liturgy.Lectionary
 import com.copte.katameros.liturgy.Synaxarium
 import com.copte.katameros.liturgy.Texts
@@ -189,6 +190,7 @@ object ContentUpdater {
                     "/bible/" in path -> Bible.parseBook(content)
                     "/synaxarium/" in path -> Synaxarium.parse(content)
                     path.endsWith("/texts.json") -> Texts.parse(content)
+                    path.startsWith("difnar/") -> Difnar.parse(content)
                 }
             }
         } catch (e: org.json.JSONException) {

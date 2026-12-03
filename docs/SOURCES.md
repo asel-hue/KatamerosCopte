@@ -22,5 +22,10 @@ Lacunes connues (avertissements du validateur, pas des erreurs) :
 ## Synaxaire
 Français, anglais et arabe, repris de katameros-api. Les identifiants `id` (StoryId) sont communs aux trois langues. Le nombre de commémorations diffère pour une douzaine de jours selon la langue.
 
+## Difnar
+- **Source** : traduction française du Difnar par Antoine, dépôt privé [asel-hue/difnar-francais](https://github.com/asel-hue/difnar-francais) (`source/difnar-MM-*.md`), d'après le texte arabe de St-Takla.org et l'édition copte-arabe. Import au commit `bdb561f` (2 décembre 2026).
+- **Import** : `scripts/import_difnar.py` clone le dépôt dans `.import/difnar-francais` (ou `--source DOSSIER`) et écrit `assets/katameros/difnar/MM.json` (copte, arabe, français ; notes du traducteur retirées). Relancer ensuite `scripts/validate_content.py --write`.
+- **Diffusion** : la fiche du livre indique que l'autorisation de diffuser la traduction reste à confirmer.
+
 ## Polices
 Noto Sans Coptic, sous licence SIL OFL 1.1 (`app/src/main/assets/licenses/OFL-NotoSansCoptic.txt`).

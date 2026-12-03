@@ -97,6 +97,26 @@ def check_synaxarium(code: str, syn: dict) -> dict[str, int]:
     return {k: len(v) for k, v in syn.items()}
 
 
+def check_difnar() -> None:
+    """Difnar (scripts/import_difnar.py) : 13 mois, chaque jour avec au moins un tropaire en français et en arabe."""
+    for month in range(1, 14):
+        f = ASSETS / "difnar" / f"{month:02d}.json"
+        if not f.exists():
+            errors.append(f"difnar/{month:02d}.json manquant")
+            continue
+        data = load(f) or {}
+        days = data.get("days", [])
+        expected = 6 if month == 13 else 30
+        if data.get("month") != month or [d.get("day") for d in days] != list(range(1, expected + 1)):
+            errors.append(f"difnar/{month:02d}.json : jours manquants ou mal numérotés")
+        for d in days:
+            hymns = d.get("hymns") or []
+            if not hymns or any(not h.get("fr") or not h.get("ar") or h.get("mode") not in ("adam", "watos") for h in hymns):
+                errors.append(f"difnar/{month:02d}.json : jour {d.get('day')} incomplet")
+            if not d.get("title", {}).get("fr"):
+                errors.append(f"difnar/{month:02d}.json : jour {d.get('day')} sans titre")
+
+
 def file_entries() -> dict:
     files = {}
     for path in sorted(ASSETS.rglob("*.json")):
@@ -148,8 +168,10 @@ def main() -> int:
             if diff:
                 warnings.append(f"{code}/synaxarium.json : {len(diff)} jours avec un nombre de commémorations différent du français")
 
+    check_difnar()
+
     files = file_entries()
-    current = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    current =json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
     stale = current.get("files") != files
 
     for w in warnings:

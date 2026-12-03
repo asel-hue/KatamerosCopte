@@ -27,7 +27,7 @@ Application Android (Kotlin natif, vues XML + ViewBinding, Material 3) des **lec
 ## Build (Windows, OneDrive)
 - Gradle ne peut pas ouvrir de connexion locale depuis le bac à sable de Claude. Il faut lancer les builds dans le **terminal intégré** (`run_in_terminal`) ou dans Android Studio.
 - `.\gradlew.bat assembleDebug`, `.\gradlew.bat test`, et dans `../coptic-calendar-core` : `.\gradlew.bat test`.
-- Le cache de build est désactivé à cause de OneDrive (`gradle.properties`), et les sorties de build vont dans `%LOCALAPPDATA%\gradle-builds\KatamerosCopte` (voir `build.gradle`). L'APK de debug s'y trouve.
+- Le cache de build est désactivé (`gradle.properties`). Les sorties de build ne vont dans `%LOCALAPPDATA%\gradle-builds\KatamerosCopte` que si le chemin contient « OneDrive » (voir `build.gradle`) ; sinon elles restent dans `build/` (APK : `app/build/outputs/apk/debug/`).
 - Émulateur : la variable ANDROID_SDK_ROOT du poste pointe vers `C:\dev\android-sdk` (inexistant) ; la forcer sur `%LOCALAPPDATA%\Android\Sdk`. L'émulateur sature la machine (ANR système) : tester sur le Pixel 7 d'Antoine branché en USB (adb), en lui demandant de le déverrouiller.
 
 ## Phases
@@ -40,3 +40,7 @@ Application Android (Kotlin natif, vues XML + ViewBinding, Material 3) des **lec
 4. Écran du jour, lecteur des lectures, réglages, lien copte://jour/… **Fait.** Vérifié sur Pixel 7 (Android 17) : français, arabe RTL, copte en seconde langue, Synaxaire, liens.
 5. Widget « Jour copte » (`widget/DayWidgetProvider`) : date copte, date grégorienne, fête ou temps, saints du Synaxaire ; mise à jour à minuit (alarme inexacte), heure/fuseau/langue, redémarrage. **Fait.** Données fournies par l'app (`ui/AppWidgetSource`, branchée dans `KatamerosApp`). Vérifié sur Pixel 7 : rendu fr/ar, toucher, changement de langue, alarmes de minuit.
 6. Contrat d'intégration : liens `copte://jour` et `copte://lectures/{date}/{office}`, ContentProvider `com.copte.katameros.liturgy` (permission signature), `LiturgyContract` dans coptic-calendar-core 0.3.0 (JitPack). **Fait.** Documentation : `docs/INTEGRATION.md`.
+7. Menu latéral (Lectures du jour, Fêtes et jeûnes, Synaxaire, Difnar : `ui/NavDrawer`). Synaxaire et Difnar : planning annuel jour par jour, dates coptes ou grégoriennes (`ui/PlanningActivity`) ; un jour du Difnar ouvre ses tropaires (`ui/DifnarActivity`, `core-liturgy/Difnar.kt`, import `scripts/import_difnar.py` depuis `asel-hue/difnar-francais`). **Fait.** Vérifié sur Pixel 7.
+
+## Poste de travail
+- Le projet est dans `C:\dev\projet dev` (hors OneDrive) : les sorties de build sont dans `build/` de chaque module.

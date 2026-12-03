@@ -49,9 +49,20 @@
     <string name="collapse_all">Collapse all</string>
     <string name="reading_language">Reading language</string>
     <string name="calendar">Calendar</string>
-    <string name="calendar_search">Search a feast, a saint</string>
+    <string name="calendar_search">Search a feast, a fast</string>
     <string name="calendar_until">until %1$s</string>
     <string name="calendar_no_result">No result</string>
     <string name="previous_year">Previous year</string>
     <string name="next_year">Next year</string>
+    <string name="nav_readings">Daily readings</string>
+    <string name="nav_calendar">Feasts and fasts</string>
+    <string name="nav_synaxarium">Synaxarium</string>
+    <string name="planning_coptic">Coptic</string>
+    <string name="planning_gregorian">Gregorian</string>
+    <string name="planning_coptic_year">Year %1$d A.M.</string>
+    <string name="planning_mode">Date type</string>
+    <string name="nav_difnar">Difnar</string>
+    <string name="open_menu">Open menu</string>
+    <string name="difnar_language">Difnar language</string>
+    <string name="difnar_missing">No Difnar for this day.</string>
 </resources>

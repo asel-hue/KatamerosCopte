@@ -57,9 +57,20 @@
     <string name="collapse_all">Tout replier</string>
     <string name="reading_language">Langue des lectures</string>
     <string name="calendar">Calendrier</string>
-    <string name="calendar_search">Rechercher une fête, un saint</string>
+    <string name="calendar_search">Rechercher une fête, un jeûne</string>
     <string name="calendar_until">jusqu\'au %1$s</string>
     <string name="calendar_no_result">Aucun résultat</string>
     <string name="previous_year">Année précédente</string>
     <string name="next_year">Année suivante</string>
+    <string name="nav_readings">Lectures du jour</string>
+    <string name="nav_calendar">Fêtes et jeûnes</string>
+    <string name="nav_synaxarium">Synaxaire</string>
+    <string name="planning_coptic">Copte</string>
+    <string name="planning_gregorian">Grégorien</string>
+    <string name="planning_coptic_year">An %1$d des Martyrs</string>
+    <string name="planning_mode">Type de dates</string>
+    <string name="nav_difnar">Difnar</string>
+    <string name="open_menu">Ouvrir le menu</string>
+    <string name="difnar_language">Langue du Difnar</string>
+    <string name="difnar_missing">Pas de Difnar pour ce jour.</string>
 </resources>

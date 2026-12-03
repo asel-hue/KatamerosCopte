@@ -35,12 +35,12 @@ import java.util.Locale
 import java.util.concurrent.Executors
 
 /**
- * Calendrier : fêtes et temps liturgiques d'une année (planning par mois, année au choix),
- * et recherche dans les fêtes et dans les saints du Synaxaire. Un toucher ouvre le jour.
+ * Fêtes et jeûnes : fêtes et temps liturgiques d'une année (par mois, année au choix), avec recherche.
+ * Les saints sont dans le planning du Synaxaire (PlanningActivity). Un toucher ouvre le jour.
  */
 class CalendarActivity : AppCompatActivity() {
 
-    private enum class Kind { FEAST, SEASON, SAINT }
+    private enum class Kind { FEAST, SEASON }
 
     private data class Entry(val date: LocalDate, val title: String, val subtitle: String, val kind: Kind, val searchText: String)
 
@@ -66,13 +66,16 @@ class CalendarActivity : AppCompatActivity() {
         prefs = Prefs(this)
         binding = ActivityCalendarBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
+        ViewCompat.setOnApplyWindowInsetsListener(binding.drawer) { _, insets ->
             val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
-            v.updatePadding(left = bars.left, top = bars.top, right = bars.right)
+            binding.content.updatePadding(left = bars.left, top = bars.top, right = bars.right)
             binding.list.updatePadding(bottom = bars.bottom + resources.getDimensionPixelSize(R.dimen.list_bottom_padding))
             insets
         }
-        binding.toolbar.setNavigationOnClickListener { finish() }
+        // Jour transmis aux autres parties : aujourd'hui s'il tombe dans l'année affichée, sinon le 1er janvier.
+        NavDrawer.setup(this, binding.drawer, binding.nav, binding.toolbar, R.id.nav_calendar) {
+            LocalDate.now().takeIf { it.year == year } ?: LocalDate.of(year, 1, 1)
+        }
         binding.list.layoutManager = LinearLayoutManager(this)
         binding.list.adapter = adapter
         binding.previousYear.setOnClickListener { load(year - 1) }
@@ -83,8 +86,12 @@ class CalendarActivity : AppCompatActivity() {
         search.setOnQueryTextListener(object : SearchView.OnQueryTextListener {
             override fun onQueryTextSubmit(text: String?) = true.also { search.clearFocus() }
             override fun onQueryTextChange(text: String?): Boolean {
-                query = text.orEmpty().trim()
-                render(scrollToToday = false)
+                // La recherche signale aussi un texte vide inchangé (mise en place du menu) : ne pas
+                // remonter alors la liste, qui doit rester sur aujourd'hui.
+                val newQuery = text.orEmpty().trim()
+                if (newQuery == query) return true
+                query = newQuery
+                render(scrollToToday = newQuery.isEmpty())
                 return true
             }
         })
@@ -120,7 +127,7 @@ class CalendarActivity : AppCompatActivity() {
         }
     }
 
-    /** Fêtes, temps et saints de l'année, dans la langue de l'application. */
+    /** Fêtes et temps de l'année, dans la langue de l'application. */
     private fun buildEntries(year: Int, language: String): List<Entry> {
         val pack = ContentStore.pack(language) ?: ContentStore.pack(Prefs.LANG_FR)!!
         val labels = AppLabels(this, language)
@@ -137,17 +144,6 @@ class CalendarActivity : AppCompatActivity() {
                 }
             }
         }
-        val synaxarium = pack.synaxarium
-        if (synaxarium != null) {
-            var date = LocalDate.of(year, 1, 1)
-            while (date.year == year) {
-                val coptic = CopticCalendar.fromGregorian(date)
-                synaxarium.day(coptic.key).forEach { c ->
-                    list += entry(date, c.title.trim().trimEnd('.'), date, Kind.SAINT)
-                }
-                date = date.plusDays(1)
-            }
-        }
         return list.sortedWith(compareBy<Entry> { it.date }.thenBy { it.kind.ordinal })
     }
 
@@ -162,12 +158,12 @@ class CalendarActivity : AppCompatActivity() {
     }
 
     /**
-     * Sans recherche : le planning (fêtes et temps) ; avec recherche : fêtes, temps et saints correspondants.
+     * Sans recherche : toutes les fêtes et tous les temps ; avec recherche : ceux qui correspondent.
      * L'année affichée s'ouvre sur aujourd'hui.
      */
     private fun render(scrollToToday: Boolean) {
         val q = normalize(query)
-        val shown = if (q.isEmpty()) entries.filter { it.kind != Kind.SAINT } else entries.filter { q in it.searchText }
+        val shown = if (q.isEmpty()) entries else entries.filter { q in it.searchText }
         val rows = mutableListOf<Row>()
         var month = -1
         for (e in shown) {
@@ -183,7 +179,9 @@ class CalendarActivity : AppCompatActivity() {
         val layout = binding.list.layoutManager as LinearLayoutManager
         val today = LocalDate.now()
         val target = if (scrollToToday && q.isEmpty() && year == today.year) {
-            rows.indexOfFirst { it is Row.Event && !it.entry.date.isBefore(today) }.let { i ->
+            // Plus d'événement d'ici la fin de l'année : aller au dernier mois plutôt qu'en haut.
+            (rows.indexOfFirst { it is Row.Event && !it.entry.date.isBefore(today) }.takeIf { it >= 0 }
+                ?: rows.indexOfLast { it is Row.Month }).let { i ->
                 // Remonter sur l'en-tête du mois s'il précède directement.
                 if (i > 0 && rows[i - 1] is Row.Month) i - 1 else i
             }
@@ -243,7 +241,6 @@ class CalendarActivity : AppCompatActivity() {
                 when (e.kind) {
                     Kind.FEAST -> androidx.appcompat.R.attr.colorPrimary
                     Kind.SEASON -> com.google.android.material.R.attr.colorSecondary
-                    Kind.SAINT -> com.google.android.material.R.attr.colorOnSurface
                 },
             )
             binding.title.setTextColor(color)

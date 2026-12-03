@@ -3,6 +3,7 @@ package com.copte.katameros.data
 import android.content.Context
 import com.copte.katameros.liturgy.Bible
 import com.copte.katameros.liturgy.DaySelector
+import com.copte.katameros.liturgy.Difnar
 import com.copte.katameros.liturgy.LanguagePack
 import com.copte.katameros.liturgy.Lectionary
 import com.copte.katameros.liturgy.Synaxarium
@@ -26,6 +27,7 @@ object ContentStore {
         private set
     private var lectionary: Lectionary? = null
     private val packs = HashMap<String, LanguagePack>()
+    private var difnar: Difnar? = null
 
     /** Idempotent : appelé par le ContentProvider (créé en premier) puis par l'Application. */
     @Synchronized
@@ -42,6 +44,7 @@ object ContentStore {
     fun reload() {
         source = if (File(downloadDir(app), ContentManifest.FILE_NAME).isFile) Source.DOWNLOADED else Source.EMBEDDED
         lectionary = null
+        difnar = null
         downloadedManifest = null
         packs.clear()
     }
@@ -61,6 +64,10 @@ object ContentStore {
 
     @Synchronized
     fun selector(): DaySelector = DaySelector(lectionary ?: Lectionary.parse(read("lectionary.json")!!).also { lectionary = it })
+
+    /** Difnar (tropaires du jour copte), chargé mois par mois. */
+    @Synchronized
+    fun difnar(): Difnar = difnar ?: Difnar { month -> read("difnar/${monthFile(month)}") }.also { difnar = it }
 
     /** Données d'une langue, ou `null` si la langue n'existe pas dans le contenu. */
     @Synchronized

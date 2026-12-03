@@ -21,10 +21,10 @@ import com.copte.katameros.liturgy.Block
 import com.copte.katameros.liturgy.DayRenderer
 import com.copte.katameros.liturgy.Section
 import com.copte.katameros.ui.AppLabels
-import com.copte.katameros.ui.CalendarActivity
 import com.copte.katameros.ui.DayAdapter
 import com.copte.katameros.ui.DayHeaderAdapter
 import com.copte.katameros.ui.FoldState
+import com.copte.katameros.ui.NavDrawer
 import com.copte.katameros.ui.SettingsActivity
 import com.google.android.material.datepicker.MaterialDatePicker
 import java.time.Instant
@@ -65,9 +65,9 @@ class MainActivity : AppCompatActivity() {
         if (prefs.applyAppLocale()) return // l'activité va être recréée dans la bonne langue
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
+        ViewCompat.setOnApplyWindowInsetsListener(binding.drawer) { _, insets ->
             val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
-            v.updatePadding(left = bars.left, top = bars.top, right = bars.right)
+            binding.content.updatePadding(left = bars.left, top = bars.top, right = bars.right)
             binding.list.updatePadding(bottom = bars.bottom + resources.getDimensionPixelSize(R.dimen.list_bottom_padding))
             insets
         }
@@ -75,7 +75,6 @@ class MainActivity : AppCompatActivity() {
         binding.toolbar.setOnMenuItemClickListener { item ->
             when (item.itemId) {
                 R.id.action_language -> chooseLanguage()
-                R.id.action_calendar -> startActivity(Intent(this, CalendarActivity::class.java).putExtra(CalendarActivity.EXTRA_YEAR, date.year))
                 R.id.action_today -> show(LocalDate.now())
                 R.id.action_expand_all -> dayAdapter?.setAllExpanded(true)
                 R.id.action_collapse_all -> dayAdapter?.setAllExpanded(false)
@@ -84,6 +83,7 @@ class MainActivity : AppCompatActivity() {
             }
             true
         }
+        NavDrawer.setup(this, binding.drawer, binding.nav, binding.toolbar, R.id.nav_readings) { date }
         date = savedInstanceState?.getString(STATE_DATE)?.let(LocalDate::parse) ?: dateFrom(intent) ?: LocalDate.now()
     }
 
@@ -122,6 +122,7 @@ class MainActivity : AppCompatActivity() {
      * Pour un office, on note la section à atteindre une fois les lectures affichées.
      */
     private fun dateFrom(intent: Intent?): LocalDate? {
+        NavDrawer.dateFrom(intent)?.let { return it }
         val data = intent?.data ?: return null
         if (data.scheme != "copte") return null
         val segments = data.pathSegments

@@ -1,0 +1,875 @@
+{
+ "month": 7,
+ "days": [
+  {
+   "day": 1,
+   "title": {
+    "fr": "Départ de notre saint père Anba Narcisse, évêque de Jérusalem",
+    "ar": "نياحة الأب القديس أنبا بركسيوس أسقف بيت المقدس"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀ̀ⲙⲱⲓⲛⲓ ⲛⲓⲗⲁⲟⲥ : ⲛ̀ⲟⲣⲑⲟⲇⲟⲝⲟⲥ : ⲛ̀ⲧⲉⲛϯⲱ̀ⲟⲩ ⲙ̀Ⲡⲉⲛⲛⲟⲩϯ : Ⲡⲉⲛⲟ̅ⲥ̅ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅.\nⲞⲩⲟϩ ⲛ̀ⲧⲉⲛϫⲱ : ⲙ̀ⲡ̀ⲧⲁⲓⲟ̀ ⲙ̀ⲡⲁⲓⲣⲱⲙⲓ : ⲛ̀ⲑ̀ⲙⲏⲓ ⲟⲩⲟϩ ⲛ̀ⲇⲓⲕⲉⲟⲥ : ⲁⲃⲃⲁ Ⲡⲁⲣⲕⲥⲓⲟⲥ.",
+     "ar": "التفسير: تعالوا أيها الشعوب الأرثوذكسيين. لنمجد إلهنا وربنا يسوع المسيح. ونقص كرامة هذا الرجل البار والصديق أنبا بركسيوس. أسقف المدينة المحبة للإله. التي هي أورشليم مدينة الأنبياء. هذا الإنسان الحكيم اللابس الروح. اختاره الله للأسقفية من أجل فضائله. وإيمانه المستقيم. ومعرفته الحقيقية. وعظم محبته. فرعي القطيع الناطق المقدس. الذي للمسيح. بمخافة الله. وجاءت عليه اضطهادات وعلي الكنيسة. من جهة مكسيمينانوس الملك الكافر. وترك كرسيه وسكن البرية. بعبادات ونسكيات. وجعلوا علي كرسيه ثلاثة أساقفة. ومن بعد هؤلاء رده الله. وانه دخل إلي الكنيسة. ففرح به أولاده. وتهللوا جميعًا. ولما اكمل خدمته تنيح. ومضي إلي المسيح.\n+ وفي هذا اليوم أيضًا. التذكار المقدس. الذي للأب الأسقف الأنبا مرقوره. بصلوات هؤلاء الرعاة. هب لنا يا ملكنا مغفرة خطايانا.\nوفي هذا اليوم أيضًا استشهد القديس الإسكندروس الرومي",
+     "fr": "Venez, ô peuples orthodoxes, glorifions notre Dieu et notre Seigneur Jésus-Christ, et racontons l'honneur de cet homme juste et saint, Anba Narcisse, évêque de la ville amie de Dieu, Jérusalem, la ville des prophètes.\nCet homme sage, revêtu de l'Esprit, Dieu l'a choisi pour l'épiscopat à cause de ses vertus, de sa foi droite, de sa connaissance véritable et de la grandeur de son amour. Il fit paître le saint troupeau doué de raison du Christ dans la crainte de Dieu. Des persécutions vinrent sur lui et sur l'Église de la part de Maximien, l'empereur impie ; il quitta son siège et habita le désert, dans les dévotions et les ascèses. On mit sur son siège trois évêques ; après eux, Dieu le ramena. Il entra dans l'église, et ses enfants se réjouirent de lui et exultèrent tous. Lorsqu'il eut achevé son service, il s'endormit dans le Seigneur et s'en alla vers le Christ.\nEn ce jour aussi est la sainte mémoire du père évêque Anba Mercure. Par les prières de ces pasteurs, ô notre Roi, accorde-nous le pardon de nos péchés.\n<i>En ce jour aussi, martyre de saint Alexandre le Romain.</i>"
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲘⲁⲣⲉⲛϩⲱⲥ ⲛ̀ⲧⲉⲛϯⲱ̀ⲟⲩ : ⲙ̀Ⲡⲉⲛⲟ̅ⲥ̅ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ : ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.\nⲞⲩⲟϩ ⲛ̀ⲧⲉⲛⲉⲣⲉⲩⲫⲏⲙⲓⲛ : ⲙ̀ⲡⲁⲓⲣⲱⲙⲓ ⲛ̀ⲇⲓⲕⲉⲟⲥ : ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅ : ⲡⲓⲛⲓϣϯ Ⲁ̀ⲗⲉⲝⲁⲛⲇⲣⲟⲥ.",
+     "ar": "التفسير: فلنسبح ونمجد ربنا يسوع المسيح. مع أبيه الصالح والروح القدس. ونمدح هذا الرجل الصديق شهيد المسيح العظيم الإسكندروس. هذا الرجل المغبوط كان من مدينة رومية. وكان مسيحيًا متعبدًا ليسوع المسيح. فلما علم\nمكسيميانوس الملك النجس. عن هذا الإنسان التقي. فأحضره إلي موضع الحكم. وسأله الملك بتهديد عظيم. قائلا هل أنت تعبد المسيح الذي صلبه اليهود. فصرخ قائلا بجسارة عظيمة. إني أنا نصراني أعبد يسوع المسيح. فأمر المنافق أن يعذب. وأن يربط في رجليه حجر عظيم ثقيل جدًا. وأن يجردوا جنبيه من اللحم. ففعلوا به ذلك جميعه. وهو صابر عليه بثبات. ولما تعب الملك من تعذيبه كتبت قضيته ان يؤخذ رأسه. فأخذه الجند. وأخرجوه خارج المدينة. ونزعوا رأسه بحد السيف. في اليوم الأول من شهر برمهات. ونال الإكليل الغير البالي. من قبل ربنا يسوع المسيح. وعيد مع كافة الشهداء. في أورشليم السمائية حيث لا تعب ولا حزن ولا تنهد. في نور القديسين، مع الطغمات السمائية. اطلب من الرب عنا. يا شهيد المسيح الاكسندروس الرومي. لكي يغفر لنا خطايانا.",
+     "fr": "Louons et glorifions notre Seigneur Jésus-Christ, avec son Père bon et l'Esprit Saint, et célébrons cet homme juste, le grand martyr du Christ, Alexandre.\nCet homme bienheureux était de la ville de Rome ; il était chrétien, serviteur de Jésus-Christ. Lorsque Maximien, l'empereur impur, apprit l'existence de cet homme pieux, il le fit amener au tribunal, et l'empereur l'interrogea avec de grandes menaces : « Adores-tu le Christ que les Juifs ont crucifié ? » Il s'écria avec une grande audace : « Je suis chrétien, j'adore Jésus-Christ. » L'impie ordonna qu'on le torture, qu'on lui attache aux pieds une pierre énorme et très lourde, et qu'on lui arrache la chair des flancs. On lui fit tout cela, et il l'endura avec fermeté.\nLorsque l'empereur se lassa de le torturer, il rédigea sa sentence : qu'on lui ôte la tête. Les soldats le prirent, le menèrent hors de la ville et lui tranchèrent la tête au fil de l'épée, le premier jour du mois de Baramhat. Il reçut la couronne incorruptible de notre Seigneur Jésus-Christ, et il fête avec tous les martyrs dans la Jérusalem céleste, où il n'y a ni peine, ni tristesse, ni gémissement, dans la lumière des saints, avec les ordres célestes.\nDemande au Seigneur pour nous, ô martyr du Christ, Alexandre le Romain, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": {
+    "fr": "Martyre d'Anba Macrobe, l'évêque",
+    "ar": "شهادة أنبا مكراوي الأسقف"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀ̀ⲗⲏⲑⲱⲥ ⲁϥϫⲟⲥ : ⲛ̀ϫⲉ ⲡ̀ⲟⲩⲣⲟ ⲙ̀ⲙⲁⲓⲛⲟⲩϯ : ⲟⲩⲟϩ ⲡⲓⲉ̀ⲣⲟⲯⲁⲗⲧⲏⲥ : Ⲇⲁⲩⲓⲇ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ.\nϦⲉⲛ ⲡⲓⲯⲁⲗⲧⲏⲣⲓⲟⲛ : ϧⲉⲛ ⲟⲩⲠ̀ⲛⲉⲩⲙⲁ ⲉϥⲟⲩⲁⲃ : ϫⲉ ⲟⲩϣ̀ⲫⲏⲣⲓ ⲡⲉ Ⲫ̀ϯ : ϧⲉⲛ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲁϥ.",
+     "ar": "التفسير: بالحقيقة قال الملك المحب للإله. والمرتل داود النبي. في المزمور بالروح القدس. عجيب هو الله في قديسيه. عجيبة هي بحق سيرتك المقدسة يا أبانا انبا مكراوس الأسقف. إذ كنت تصنع قواتًا وآياتًا عظيمة في المرضي بإسم المسيح. ولما سمع المندوب عنك. فأرسل أجنادًا أشداء خلفك. فدخلت إلي هيكل الله. ولم تخشي من العذاب. ولما علم المتولي عن القديس أنه اسقف. ورئيس لكهنة. أمر أن يعاقب ويهان. ويعقل في السجن. ثم أرسله إلي الإسكندرية. إلي أرمانيوس الوالي الرديء. فصنع هناك آياتًا وقواتًا كثيرة وبعد لك نزعت رأسه بحد السيف. ونال إكليل المجد في السموات. وأخذ يوليوس جسده الطاهر. بصلوات هذا القديس. يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "En vérité, le roi ami de Dieu, David le psalmiste et prophète, a dit dans le psaume, par l'Esprit Saint : « De ton sanctuaire, ô Dieu ! tu es redoutable » (Ps 68, 36). Admirable en vérité est ta sainte vie, ô notre père Anba Macrobe, l'évêque, toi qui accomplissais de grands prodiges et de grands signes sur les malades, au nom du Christ.\nLorsque le gouverneur entendit parler de toi, il envoya à ta poursuite de rudes soldats ; tu entras dans le temple de Dieu et tu ne craignis pas les tourments. Lorsque le magistrat apprit que le saint était évêque et grand prêtre, il ordonna qu'on le châtie, qu'on l'outrage et qu'on l'enferme en prison. Puis il l'envoya à Alexandrie, auprès d'Arménios, le mauvais gouverneur. Il y accomplit de nombreux signes et prodiges ; après cela, on lui trancha la tête au fil de l'épée, et il reçut la couronne de gloire dans les cieux. Jules prit son corps pur.\nPar les prières de ce saint, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀⲓⲛⲁⲉⲣϩⲏⲥ ϧⲉⲛ ⲟⲩϭⲓϣⲱϣⲟⲩ : ⲛⲉⲙ ⲟⲩⲣⲱⲟⲩⲧⲉϥ ⲛ̀ⲧⲉ ⲡⲁϩⲏⲧ : ⲉⲑⲣⲓⲥⲁϫⲓ ⲉ̀ⲡⲉⲕⲧⲁⲓⲟ̀ : ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲁⲕⲣⲁⲃⲏ.\nⲪⲏⲉ̀ⲧⲁ Ⲫ̀ϯ ⲥⲱⲧⲡ ⲙ̀ⲙⲟϥ : ⲁϥⲁⲓϥ ⲛ̀ⲓⲱⲧ ⲛ̀ⲧⲉϥⲉⲕⲕⲗⲏⲥⲓⲁ̀ : ⲉⲑⲣⲉϥⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲡⲉϥⲗⲁⲟⲥ : ϧⲉⲛ ⲟⲩⲥⲟⲩⲧⲱⲛ ⲛ̀ⲧⲉ ⲡⲉϥϩⲏⲧ.",
+     "ar": "التفسير: أنا أبتديء باشتياق واستبشار قلب. أن اتكلم بكرامتك يا أبانا القديس أنبا مكراوي. يا من اختاره الله وجعله أبا للكنيسة. ليرعي شعبه باستقامة قلبه. يا من أسلم نفسه وجسده بفرح. وقبل عذاب كثيرة من أجل ابن الله الحي. يا من كشف الله له أسرارًا عظيمة ومنحه نعمة شفاء المرضي. إذ كنت تجمع كل أحد بسنارتك الروحانية إلي الكنيسة. التي هي القطيع الناطق. وكنت تحرس خراف قطيع المسيح من الذئب الشرير لئلا يخطف شيئا منه. وكنت تأمر الا يأكلوا من الزوان. الذين هم الذبائح النجسة التي للأوثان الطمثة لكن من شجرة الحياة ومن ينبوع الماء الحي. الذي هو الجسد المقدس والدم الذي ليسوع المسيح. ولما غرست وسقيت كرم المسيح. حتى أخرج ثمرة بمائة وستين وثلاثين. أيها العظيم الأنبا مكراوي المعظم في الأساقفة واللابس جهاد الشهادة الذي لربنا يسوع المسيح. المحارب العظيم والجندي الغالب. والمجاهد الحقيقي الغير مأخوذ في المعركة حتى نلت الإكليل الغير بالي. مع شهداء المسيح في أورشليم السمائية. موضع نياخ المتعبين. اطلب من الرب عنا. ليغفر لنا خطايانا.",
+     "fr": "Je commence avec ardeur et allégresse de cœur à parler de ton honneur, ô notre saint père Anba Macrobe, toi que Dieu a choisi et fait père de l'Église, pour paître son peuple dans la droiture de son cœur ; toi qui as livré avec joie ton âme et ton corps et as subi de nombreux tourments pour le Fils du Dieu vivant ; toi à qui Dieu a révélé de grands mystères et accordé la grâce de guérir les malades.\nCar tu rassemblais chacun, par ton hameçon spirituel, dans l'Église, qui est le troupeau doué de raison. Tu gardais les brebis du troupeau du Christ du loup mauvais, de peur qu'il n'en ravisse aucune. Tu leur ordonnais de ne pas manger de l'ivraie, c'est-à-dire des sacrifices impurs des idoles souillées, mais de l'arbre de vie et de la source d'eau vive, qui est le saint Corps et le Sang de Jésus-Christ. Tu as planté et arrosé la vigne du Christ, jusqu'à ce qu'elle produise du fruit, cent, soixante et trente.\nÔ grand Anba Macrobe, illustre parmi les évêques, revêtu du combat du martyre pour notre Seigneur Jésus-Christ, grand combattant, soldat victorieux, véritable lutteur que nul n'a pu saisir dans la bataille, jusqu'à ce que tu reçoives la couronne incorruptible avec les martyrs du Christ dans la Jérusalem céleste, lieu du repos de ceux qui ont peiné : demande au Seigneur pour nous, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": {
+    "fr": "Départ d'Anba Cosmas, patriarche d'Alexandrie",
+    "ar": "نياحة أنبا قزما بطريرك الإسكندرية"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲰ̀ ⲛⲓⲙ ⲡⲉⲑⲛⲁϣⲥⲁϫⲓ : ⲉ̀ⲡⲓⲃⲓⲟⲥ ⲉⲧⲥⲱⲧⲡ : ⲛ̀ⲧⲉ ⲁⲃⲃⲁ Ⲕⲱⲥⲙⲁ : ⲡⲓⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ.\nⲐⲁⲓ ⲉ̀ⲧⲁϥϫⲟⲕⲥ ⲉ̀ⲃⲟⲗ : ϧⲉⲛ ⲟⲩⲙⲉⲧⲉⲩⲥⲉⲃⲏⲥ : ⲉⲑⲃⲉ ⲡⲉϥⲛⲓϣϯ ⲛ̀ⲛⲁϩϯ : ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡ̀ⲟⲩⲣⲟ Ⲡⲭ̅ⲥ̅.",
+     "ar": "التفسير: من يقدر أن ينطق بالسيرة المختارة. التي للأنبا قزما البطريرك. هذه التي أكملها بالتقوي. من أجل عظم إيمانه في الملك المسيح . منذ صغره أختار المحبة والكتب الطاهرة التي هي أنفاس الله. قد اختارك الرب منذ كنت في بطن أمك. مثل بولس الرسول. وصلواتك الروحانية صارت سور نار حول شعبك. وقد كمل عليك المزمور المقدس الذي قاله داود بالروح القدس. أقسم الرب ولم يندم أنك أنت هو الكاهن الدائم إلى الأبد علي طقس ملكيصاداق. ملك ساليم كاهن الله العلي. السلام لانبا قزما الراعي العظيم وخليفة مرقس الحكيم. السلام لأنبا قزما الكوكب المضيء في كل كورة مصر وإسكندرية. السلام لأنبا قزما المدبر القوي من قبل فضائله وعباداته. السلام لأنبا قزما الذي كمل جهاده المقدس بسلامة دائمة. صلوات هذا الأب يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Qui pourra dire la vie choisie du patriarche Anba Cosmas, qu'il a accomplie dans la piété, à cause de la grandeur de sa foi dans le Christ Roi ? Dès son enfance, il choisit l'amour et les saintes Écritures, qui sont le souffle de Dieu. Le Seigneur t'a choisi dès le sein de ta mère, comme Paul l'apôtre, et tes prières spirituelles sont devenues un rempart de feu autour de ton peuple.\nEn toi s'est accompli le saint psaume que David a dit par l'Esprit Saint : « L'Éternel l'a juré, et il ne s'en repentira point : Tu es sacrificateur pour toujours, à la manière de Melchisédek » (Ps 110, 4), roi de Salem, prêtre du Dieu Très-Haut.\nSalut à Anba Cosmas, le grand pasteur, successeur de Marc le sage. Salut à Anba Cosmas, l'astre qui brille sur tout le pays d'Égypte et sur Alexandrie. Salut à Anba Cosmas, le puissant administrateur, par ses vertus et ses dévotions. Salut à Anba Cosmas, qui a achevé son saint combat dans une paix constante.\nPar les prières de ce père, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲗⲏⲑⲱⲥ ⲁϥϣⲁⲓ ⲛⲁⲛ ⲙ̀ⲫⲟⲟⲩ : ⲛ̀ϫⲉ ⲡⲉⲕⲉⲣⲫ̀ⲙⲉⲩⲓ̀ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ : ⲱ̀ ⲡⲓⲙⲁⲛⲉ̀ⲥⲱⲟⲩ ⲉⲧⲉⲛϩⲟⲧ : ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲕⲱⲥⲙⲁ.\nϨⲉⲣⲙⲏⲛⲓⲁ̀ ⲛ̀ⲛⲉⲕⲥⲁϫⲓ ⲉⲧϩⲟⲗϫ : ⲛⲉⲙ ⲛⲉⲕⲥⲁϫⲓ ⲛ̀ⲣⲉϥϯ ⲙ̀ⲡⲱⲛϧ : ⲱ̀ ⲡ̀ϣⲏⲣⲓ ⲙ̀ⲡⲉⲛⲓⲱⲧ Ⲙⲁⲣⲕⲟⲥ : ⲁⲩⲉⲣⲟⲩⲱⲓⲛⲓ ⲛ̀ⲛⲉⲛⲯⲩⲭⲏ.",
+     "ar": "التفسير: بالحقيقة أشرق لنا اليوم تذكارك المكرم. أيها الراعي المؤتمن أبينا القديس أنبا قزما. تفاسير أقوالك العذبة وكلامك المعطي الحياة. يا ابن مرقس أبينا قد أضاءوا نفوسنا. السلام لدخولك والسلام لك في وقت خروجك. وحيث مسيرك مع شعبك يا أبانا محب أولاده. نبوة أشعياء ومنظر حزقيال. ورؤيا دانيال هم أضائوا عقلك. والأربعة الأناجيل ورسائل الكاثوليكون الجامعة. وقصص الآباء الرسل كانوا لك لتحارب بهم. تتبارك بك كل قبائل الأرض. يا رئيس الكهنة المعظم والمصباح المنير. من يقدر أن يحصي العجائب التي كانت من قبلك. يا حبيب الله أبانا القديس أنبا قزما. فرح قلبنا وتهلل لساننا بفرح روحاني في يوم تذكارك . وقد عشت بحياة هادئة بنعمة المسيح. مداومًا علي تعليم شعبك في النهار وفي الليل.وأن الشيطان نبه عليك أبالسته الأردياء. اللذين هما الراهبين الشريرين. اللذين مضيا إلي بلاد الحبشة ومعهما كتب زور من الشيطان. أن أحدهما مطران. والأخر تلميذ له. لكنهما ماتا ميتة ردية وذهبا إلي اسفل الجحيم. من قبل مشيرهما الرديء الذي هو الشيطان. ثم أنك أكملت سعيك بشيخوخة حسنة. ومضيت إلي أماكن النياح في أورشليم السمائية. أطلب من الرب عنا يا أبانا القديس أنبا قزما البطريرك. ليغفر لنا خطايانا.",
+     "fr": "En vérité, ta mémoire vénérable a brillé pour nous aujourd'hui, ô pasteur fidèle, notre saint père Anba Cosmas. Les interprétations de tes douces paroles et de ton discours qui donne la vie, ô fils de notre père Marc, ont illuminé nos âmes. Salut à ton entrée, et salut à toi au temps de ta sortie, partout où tu marches avec ton peuple, ô notre père qui aimes tes enfants.\nLa prophétie d'Isaïe, la vision d'Ézéchiel et la révélation de Daniel ont illuminé ton intelligence ; les quatre Évangiles, les épîtres catholiques universelles et les Actes des pères apôtres étaient pour toi des armes pour combattre. En toi sont bénies toutes les familles de la terre, ô grand prêtre illustre, lampe lumineuse. Qui pourra dénombrer les merveilles accomplies par toi, ô bien-aimé de Dieu, notre saint père Anba Cosmas ? Notre cœur s'est réjoui et notre langue a exulté d'une joie spirituelle au jour de ta mémoire.\nTu as vécu d'une vie paisible, par la grâce du Christ, enseignant sans cesse ton peuple, le jour et la nuit. Mais le diable excita contre toi ses mauvais suppôts, ces deux moines méchants qui partirent pour le pays d'Éthiopie, porteurs de fausses lettres venues du diable, prétendant que l'un d'eux était métropolite et l'autre son disciple. Mais ils moururent d'une mort misérable et descendirent au fond de l'enfer, à cause de leur mauvais conseiller, qui est le diable.\nPuis tu as achevé ta course dans une belle vieillesse et tu t'en es allé aux lieux du repos, dans la Jérusalem céleste. Demande au Seigneur pour nous, ô notre saint père, le patriarche Anba Cosmas, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": {
+    "fr": "Martyre du prince Hépolios",
+    "ar": "شهادة الأمير هابوليوس"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀϥϣⲁⲓ ⲛ̀ϫⲉ ⲟⲩⲥⲓⲟⲩ : ϧⲉⲛ ϯⲡⲟⲗⲓⲥ Ⲡⲉⲣⲅⲏ : ⲉⲧⲉ Ϩⲉⲡⲟⲗⲓⲟⲥ : ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ.\nⲠⲁⲓⲣⲱⲙⲓ ⲙ̀ⲙⲁⲕⲁⲣⲓⲟⲥ : ⲛⲁϥϣⲉⲙϣⲓ ⲙ̀Ⲡⲭ̅ⲥ̅ : ⲛⲉ ⲟⲩⲙⲁⲓⲣⲱⲙⲓ ⲡⲉ : ⲉϥⲟⲓ ⲛ̀ⲥ̀ⲧⲣⲁⲧⲓⲗⲁⲧⲏⲥ.",
+     "ar": "التفسير: أشرق كوكب من مدينة برجه. الذي هو هابوليوس الشهيد والقديس. هذا الرجل المغبوط. كان اميرًا. وكان يعبد المسيح ومحبًا للناس. فسمع عنه المنافق دقلاديانوس الملك. انه نصراني. فأرسل إليه أميرًا من قبله. فقبض عليه واستفحصه. قال له هل أنت نصراني تعبد إله الجليليين. فاعترف هذا الشهيد بإعلان هكذا قائلا. إني أؤمن بالمسيح انه ابن الله. وتأنس حتى خلصنا. ولكن آلهتك أنت وملكك الرديء هم شياطين وملعونين. فغضب الجبار عليه بالأكثر من أجل أقواله. أعني المجاهد. فأمر أن يصلب علي خشبة فصلي صلاة الشكر. إذ جعله المسيح إلهنا مستحقًا أن يموت علي اسمه القدوس. فأسلم نفسه في يد المسيح. ونال إكليل الشهادة. بصلوات هذا الشهيد. يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Un astre a brillé dans la ville de Pergé : c'est Hépolios, le martyr et saint.\nCet homme bienheureux était prince ; il servait le Christ et aimait les hommes. L'impie Dioclétien, l'empereur, apprit qu'il était chrétien ; il envoya vers lui un prince de sa part, qui l'arrêta et l'interrogea. Il lui dit : « Es-tu chrétien, adores-tu le Dieu des Galiléens ? » Ce martyr confessa ouvertement, en disant : « Je crois au Christ, qu'il est le Fils de Dieu, et qu'il s'est fait homme pour nous sauver. Mais tes dieux, à toi et à ton mauvais empereur, sont des démons maudits. »\nLe tyran s'irrita d'autant plus contre lui, c'est-à-dire contre le combattant, à cause de ses paroles, et ordonna qu'on le crucifie sur un bois. Il fit une prière d'action de grâce, parce que le Christ notre Dieu l'avait jugé digne de mourir pour son saint nom. Il remit son âme entre les mains du Christ et reçut la couronne du martyre.\nPar les prières de ce martyr, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲗⲏⲑⲱⲥ ⲅⲁⲣ ϯⲟⲓ ⲛ̀ϣ̀ⲫⲏⲣⲓ : ⲟⲩⲟϩ ⲁϥϣⲱⲙⲧ ⲛ̀ϫⲉ ⲡⲁⲛⲟⲩⲥ : ⲁⲓϣⲁⲛⲥⲁϫⲓ ⲉ̀ⲡⲉⲕⲧⲁⲓⲟ̀ : ⲱ̀ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ϩⲉⲡⲟⲗⲓⲟⲥ.\nⲰ̀ ⲡⲓⲅⲉⲛⲛⲉⲟⲥ ⲛ̀ⲣⲉϥϭ̀ⲣⲟ : ⲡⲓⲥ̀ⲧⲣⲁⲧⲓⲗⲁⲧⲏⲥ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ : ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅ : ⲡⲓⲁ̀ⲅⲱⲛⲟⲑⲉⲧⲏⲥ ⲙ̀ⲙⲏⲓ.",
+     "ar": "التفسير: بالحقيقية أني لمتعجب وعقلي متحير. إذا ما تكلمت بكرامتك أيها القديس هابوليوس. أيها الشجاع الغالب والأمير المكرم. شهيد المسيح المجاهد الحقيقي. لأن الإكليل المقدس الذي نلته. ليس هو من هذا العالم مثل تيجان الملوك. هؤلاء الذين يزولون بعد زمان. بل هذا هو من ربنا يسوع المسيح. منحه لك عوضًا عن الآلام التي قبلتها. عندما اعترفت أمام الملوك. إني مؤمن بربي يسوع ابن الله الحي. كل أجيال البشر إلي آخر الدهور. لم يبرحوا يكرمونك ويفتخرون من أجلك. من جهة أنك قد صلبت علي اسم المسيح. وصعدت إلى العلاء بفرح إلي المظال الأبدية. داود النبي قتل جليات الفلسطيني الغريب. ونزع خزي وعار بني إسرائيل. وأنت قتلت الشيطان. من أجل دمك الذي سفك. وصار لنا إكليل فخر نحن المسيحيين. ولما رأي الشيطان الشرير الرديء عظم صبرك. ولي هاربًا ومفتضحًا. فطردته باجتهاد من قبل إيمانك ورجائك. وعظم محبتك في الملك المسيح. فلأجل هذا تمليت بالحياة الباقية الدائمة. مع مصاف الشهداء في بيعة الأبكار.أطلب من الرب عنا. ليغفر لنا خطايانا.",
+     "fr": "En vérité, je suis dans l'admiration et mon esprit est confondu quand je parle de ton honneur, ô saint Hépolios, vaillant, victorieux, prince vénéré, martyr du Christ, véritable combattant. Car la sainte couronne que tu as reçue n'est pas de ce monde, comme les diadèmes des rois, qui passent avec le temps ; elle vient de notre Seigneur Jésus-Christ, qui te l'a donnée en échange des souffrances que tu as endurées lorsque tu as confessé devant les rois : « Je crois en mon Seigneur Jésus, le Fils du Dieu vivant. »\nToutes les générations des hommes, jusqu'à la fin des siècles, ne cesseront de t'honorer et de se glorifier de toi, parce que tu as été crucifié pour le nom du Christ et que tu es monté avec joie vers les hauteurs, aux tentes éternelles. David le prophète tua Goliath, le Philistin étranger, et ôta la honte et l'opprobre des enfants d'Israël ; et toi, tu as tué le diable par ton sang répandu, et tu es devenu pour nous, chrétiens, une couronne de gloire.\nLorsque le diable méchant et pervers vit la grandeur de ta patience, il s'enfuit, couvert de honte. Tu l'as chassé avec zèle par ta foi, ton espérance et la grandeur de ton amour pour le Christ Roi. C'est pourquoi tu jouis de la vie qui demeure éternellement, avec les rangs des martyrs, dans l'Église des premiers-nés. Demande au Seigneur pour nous, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": {
+    "fr": "Départ de saint Sarapamon l'higoumène",
+    "ar": "نياحة القديس صرابامون القمص"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nϮⲛⲁϩⲱⲥ ⲉ̀Ⲡⲭ̅ⲥ̅ : ⲡⲓⲗⲟⲅⲟⲥ ⲛ̀ⲧⲉ Ⲫ̀ϯ : ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.\nⲚ̀ⲧⲁϫⲱ ⲙ̀ⲡ̀ⲧⲁⲓⲟ̀ : ⲙ̀ⲡⲁⲓⲣⲱⲙⲓ ⲛ̀ⲑ̀ⲙⲏⲓ : ⲁⲃⲃⲁ Ⲥⲁⲣⲁⲡⲁⲙⲱⲛ : ⲡⲓϩⲩⲅⲟⲩⲙⲉⲛⲟⲥ ⲉⲑⲟⲩⲁⲃ.",
+     "ar": "التفسير: أسبح المسيح كلمة الله. مع أبيه الصالح والروح القدس. وأقص كرامة هذا الرجل البار. القديس أنبا صرابامون القمص. ارتفع جدًا في جبل شيهات. من قبل فضائله. هذا منذ صغره قد صار راهبًا علي كنيسة القديس أبي يحنس. كثيرة جدًا هي عبادته. ومن يقدر أن يتكلم عن سيرته المباركة. أقام متنسكًا خادمًا للشيوخ. ولجميع الرهبان اثنتين وثلاثين سنة. ولما قدم قمص علي دير القديس انبا يحنس. ارتفع بالأكثر في الفضائل. وأقام خمسة عشر سنة لم يبصره أحد. وكان يصوم في مدة هذا الزمان المحدود الجمعة كلها. لا يأكل شيئًا ما خلا السبت والأحد. ولما أراد الله أن ينيحه. أرسل اليه ملاكًا في الرؤيا. فأعطاه صليب من نار. فجمع أولاده وسلم عليهم وودعهم. ثم تنيح ومضي إلى المسيح. أطلب من الرب عنا ليغفر لنا خطايانا.\nوفي هذا اليوم استشهدت القديسة أوضوكية",
+     "fr": "Je loue le Christ, Verbe de Dieu, avec son Père bon et l'Esprit Saint, et je raconte l'honneur de cet homme juste, saint Anba Sarapamon, l'higoumène, qui fut grandement élevé dans la montagne de Scété par ses vertus.\nDès son enfance, il devint moine dans l'église de saint Abba Jean. Très nombreuses furent ses dévotions ; qui pourra parler de sa vie bénie ? Il demeura dans l'ascèse, serviteur des anciens et de tous les moines, pendant trente-deux ans. Lorsqu'il fut établi higoumène du monastère de saint Anba Jean, il s'éleva plus encore dans les vertus ; il demeura quinze ans sans que personne le vît. Pendant ce temps déterminé, il jeûnait la semaine entière, ne mangeant rien, excepté le samedi et le dimanche.\nLorsque Dieu voulut le faire entrer dans le repos, il lui envoya un ange en vision, qui lui donna une croix de feu. Il rassembla ses enfants, les salua et leur fit ses adieux ; puis il s'endormit dans le Seigneur et s'en alla vers le Christ. Demande au Seigneur pour nous, afin qu'il nous pardonne nos péchés.\n<i>En ce jour, martyre de sainte Eudocie.</i>"
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nϤϭⲟⲥⲓ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ : ϥⲟⲓ ⲛ̀ϣ̀ⲫⲏⲣⲓ ⲉ̀ⲙⲁϣⲱ : ⲛ̀ϫⲉ ⲡⲁⲓ ⲛⲓϣϯ ⲛ̀ⲁ̀ⲅⲱⲛ : ⲛ̀ⲧⲉ ⲧⲁⲓ ⲁ̀ⲅⲓⲁ̀ Ⲉⲩⲇⲱⲕⲓⲁ̀.\nⲚⲉ ⲟⲩⲥⲁⲙⲁⲣⲓⲧⲏⲥ ⲧⲉ : ⲉ̀ⲁⲥⲱⲛϧ ϧⲉⲛ ϯⲙⲉⲧⲡⲟⲣⲛⲓⲕ : ϩⲓⲧⲉⲛ ⲡⲉⲥϭⲓϣⲱϣⲟⲩ ϧⲉⲛ ⲫ̀ⲛⲟⲃⲓ : ⲁ̀ ϩⲁⲛⲙⲏϣ ⲙⲟⲩ ϧⲉⲛ ⲧⲉⲥⲁ̀ⲫⲟⲣⲙⲏ.",
+     "ar": "التفسير: مرتفع هو بالحقيقة وعجيب جدًا. هذا الجهاد العظيم الذي لهذه القديسة أوضوكية. هذه كانت سامرية المذهب وكانت تعيش بالفسق. ومن عظم انهماكها في الخطية أماتت كثيرين بافراطها. وأن إنسانًا راهبًا قديسًا كاملا. يسمي جرمانوس سمع باعمالها الشريرة. فغير شكله وقصد الدخول إليها. مثل كل الذين يريدون فعل الخطية معها. فتكلم من أجل نار الجحيم. والدود الذي لا ينام وصرير الأسنان. ومن أجل القيامة المقدسة للأبرار والخطاة. ويأخذ كل واحد وواحد عوض اعماله. ولما آمنت بقوله رجعت إلي الله. وتعمدت باسم المسيح وصارت نصرانية. ولما ابتدأ الأب الأسقف بالصلاة علي الماء فأبصرت قوة نورانية حلت علي المعمودية. فلما رأت هذا المنظر فرحت بالإيمان. وأعطت كل مالها للمساكين وصارت راهبة. وحينما أبصر الشيطان ما صنعت. دخل في واحد ممن كانوا يهووها. فسعي بها الأمير أنها صارت مسيحية. فأحضروها إلي موضع الحكم. فصنعت قواتًا عظيمة. فأقامت ميتًا وفتحت أعين العمي. وآخر هذا جميعه نزعوا رأسها بحد السيف. ونالت الشهادة والإكليل الغير الفاسد. مع يسوع المسيح في أورشليم السمائية.أطلبي من الرب عنا. ايتها المجاهدة الشهيدة القديسة أوضوكية. لكي يغفر لنا خطايانا.",
+     "fr": "Élevé, en vérité, et très admirable est le grand combat de cette sainte Eudocie. Elle était de religion samaritaine et vivait dans la débauche ; par la grandeur de son abandon au péché, elle en fit périr beaucoup par ses excès.\nUn homme, moine saint et parfait, nommé Germain, entendit parler de ses œuvres mauvaises. Il changea d'habit et chercha à entrer chez elle, comme tous ceux qui voulaient pécher avec elle. Il lui parla du feu de l'enfer, du ver qui ne dort pas et du grincement de dents, et de la sainte résurrection des justes et des pécheurs, où chacun reçoit selon ses œuvres. Lorsqu'elle crut à sa parole, elle revint à Dieu, fut baptisée au nom du Christ et devint chrétienne. Lorsque le père évêque commença la prière sur l'eau, elle vit une puissance lumineuse descendre sur le baptistère. En voyant ce spectacle, elle se réjouit dans la foi ; elle donna tous ses biens aux pauvres et devint moniale.\nLorsque le diable vit ce qu'elle avait fait, il entra dans l'un de ceux qui la désiraient, et celui-ci la dénonça au prince : elle était devenue chrétienne. On l'amena au tribunal ; elle accomplit de grands prodiges : elle ressuscita un mort et ouvrit les yeux des aveugles. À la fin de tout cela, on lui trancha la tête au fil de l'épée, et elle reçut le martyre et la couronne incorruptible, avec Jésus-Christ, dans la Jérusalem céleste.\nDemande au Seigneur pour nous, ô combattante, martyre, sainte Eudocie, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": {
+    "fr": "Martyre de saint Dioscore, au temps des Arabes",
+    "ar": "شهادة القديس ديسقورس في زمن العرب"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀⲓⲛⲁⲟⲩⲱⲛ ⲛ̀ⲣⲱⲓ : ϧⲉⲛ ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ̀ : ⲉⲓⲉⲑⲁⲣⲓⲛ ϧⲉⲛ Ⲡⲭ̅ⲥ̅ : ⲛ̀ⲟⲩⲃⲟⲏⲑⲓⲁ̀.\nⲈⲑⲣⲓϫⲱ ⲛ̀ⲟⲩⲙⲉⲣⲟⲥ : ϧⲉⲛ ⲡⲁ̀ⲅⲱⲛ ⲉⲑⲟⲩⲁⲃ : ⲛ̀ⲧⲉ ⲡⲁⲓⲙⲁⲣⲧⲩⲣⲟⲥ : Ⲇⲓⲟⲥⲕⲟⲣⲟⲥ ⲡⲓⲑ̀ⲙⲏⲓ.",
+     "ar": "التفسير: أنا أفتح فاي بدالة. واثقًا بمعونة من جهة المسيح. لأخبر بجزء من الجهاد الطاهر. الذي لهذا الشهيد البار ديسقورس. هذا كان من مدينة الإسكندرية. وكانت له أخت وهما كانا مسيحيين. فصادفه شيء من قبل الشيطان فخرج من عبادته. وصار في مذهب الاسماعيليين. فبكت اخته وانتحبت في الوقت الذي سمعت ما كان منه. وكتبت له رسالة تبكته فيها قائلة. يا ليت لو كنت مت أفضل مما جحدت المسيح ملك السماء والأرض. ومن الآن لست أعرفك. وإذ سمع هذا الشهيد هذا القول. اشتد بزنار ومشى في المدينة. فأمسكوه وأحضروه إلى المتولي. وأنه اعترف ولم ينكر. وصرح هكذا أمام كل أحد. إنني ولدت مسيحيًا وأموت كذلك. فأمر المتولي أن يحرق جسده بالنار وهو حي. فأسلم روحه بصبر ونال إكليل الشهادة بصلوات هذا الشهيد. يا رب أنعم لنا بغفران خطايانا.\nوفي هذا اليوم تذكار القديس ثاؤدوطس أسقف قرنثيه المعترف",
+     "fr": "J'ouvre la bouche avec assurance, confiant en l'aide qui vient du Christ, pour raconter une part du pur combat de ce juste martyr Dioscore.\nIl était de la ville d'Alexandrie ; il avait une sœur, et tous deux étaient chrétiens. Il lui arriva quelque chose de la part du diable : il abandonna sa foi et passa à la religion des Ismaélites. Sa sœur pleura et se lamenta à l'instant où elle apprit ce qui lui était arrivé, et elle lui écrivit une lettre où elle lui faisait des reproches, disant : « Plût à Dieu que tu fusses mort, plutôt que d'avoir renié le Christ, Roi du ciel et de la terre ! Désormais je ne te connais plus. »\nLorsque ce martyr entendit cette parole, il se ceignit de la ceinture et marcha dans la ville. On le saisit et on l'amena au magistrat ; il confessa et ne renia pas, et il déclara ainsi devant tous : « Je suis né chrétien et je mourrai de même. » Le magistrat ordonna qu'on brûle son corps au feu, vivant. Il remit son esprit avec patience et reçut la couronne du martyre.\nPar les prières de ce martyr, Seigneur, accorde-nous le pardon de nos péchés.\n<i>En ce jour aussi, mémoire de saint Théodote, évêque de Corinthe, le confesseur.</i>"
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲘⲁⲣⲉⲛϩⲱⲥ ⲉ̀Ⲡⲭ̅ⲥ̅ Ⲑⲉⲟⲥ : ⲡⲓⲙⲁⲓⲣⲱⲙⲓ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲛ̀ⲧⲉⲛϯⲱ̀ⲟⲩ ⲙ̀ⲡⲁⲓ ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ : ⲁⲃⲃⲁ Ⲑⲉⲟ̀ⲇⲟⲧⲟⲥ ⲡⲓⲟ̀ⲙⲟⲗⲟⲅⲓⲧⲏⲥ.\nⲀϥϣⲱⲡⲓ ⲛ̀ⲟⲩⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ : ⲉ̀ϫⲉⲛ ϯⲡⲟⲗⲓⲥ Ⲕⲟⲣⲓⲛⲑⲟⲥ : ϧⲉⲛ ϯⲛⲏⲥⲟⲥ ⲛ̀ⲧⲉ Ⲕⲩⲡⲣⲟⲥ : ϧⲉⲛ ⲫ̀ⲟⲩⲱϣ ⲙ̀Ⲫ̀ϯ ⲡⲓⲙⲁⲓⲣⲱⲙⲓ.",
+     "ar": "التفسير: فلنسبح المسيح الله محب البشر الصالح. ولنمجد هذا الأسقف انبا ثاؤدوطس المعترف. هذا صار أسقفًا علي مدينة قرنثية بجزيرة قبرص. بمسرة الله محب البشر. وبسبب اعترافه بالمسيح جهرًا. قبض عليه بولس متولي تلك المدينة. وذلك كان قد أقامه عليها دقلديانوس النجس لكي يعذب المسيحيين. فطلب من هذا القديس أن يذبح للأوثان النجسة. فلم يرض أن يسمع له. فعاقبه عقوبة عظيمة بالقضبان وبالسياط الجلد. ثم علق وسلخ جلده من علي لحمه. وأرقدوه علي سرير حديد محمي بالنار. ثم سمر بمسامير في رجليه. فلما لم ينله بأس طرح في السجن. إلي أن مات دقلديانوس. وتملك الملك قسطنطين وأخرج المعتقلين. فخرج هذا القديس ومضي إلي كرسيه. ورعي رعيته التي ائتمنه المسيح عليها. بطهارة وبر وتعاليم لم تفتر. ونال الإكليل الغير فاسد الذي للاعتراف الطاهر. ثم تنيح في اليوم السادس من شهر برمهات. وعيد مع جميع المعترفين في أورشليم السمائية. حيث هرب منه الحزن والتعب. اطلب من الرب عنا يا أبانا الأسقف الأنبا ثاؤدوطس. ليغفر لنا خطايانا.",
+     "fr": "Louons le Christ Dieu, ami des hommes et bon, et glorifions cet évêque, Anba Théodote le confesseur. Il devint évêque de la ville de Corinthe, dans l'île de Chypre, par le bon plaisir de Dieu ami des hommes.\nÀ cause de sa confession publique du Christ, il fut arrêté par Paul, le magistrat de cette ville, que l'impur Dioclétien y avait établi pour torturer les chrétiens. Celui-ci demanda à ce saint de sacrifier aux idoles impures ; il refusa de l'écouter. Il le châtia d'un grand châtiment, avec des verges et des fouets de cuir ; puis on le suspendit et on lui arracha la peau de dessus la chair ; on le coucha sur un lit de fer rougi au feu ; puis on lui cloua les pieds avec des clous. Comme il n'en souffrait aucun mal, on le jeta en prison, jusqu'à ce que Dioclétien mourût.\nL'empereur Constantin régna et libéra les prisonniers ; ce saint sortit et retourna à son siège. Il fit paître le troupeau que le Christ lui avait confié, dans la pureté, la justice et des enseignements inlassables. Il reçut la couronne incorruptible de la pure confession ; puis il s'endormit dans le Seigneur le sixième jour du mois de Baramhat, et il fête avec tous les confesseurs dans la Jérusalem céleste, d'où ont fui la tristesse et la peine.\nDemande au Seigneur pour nous, ô notre père l'évêque Anba Théodote, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": {
+    "fr": "Martyre de Philémon et d'Apollonius",
+    "ar": "شهادة فيليمون وابلانيوس"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀⲩϭⲓⲥⲓ ⲉ̀ⲙⲁϣⲱ : ⲛ̀ϫⲉ ⲛⲁⲓⲙⲁⲣⲧⲩⲣⲟⲥ : ⲉ̀ⲧⲉ Ⲫⲓⲗⲏⲙⲱⲛ : ⲛⲉⲙ Ⲉⲃⲗⲉⲛⲓⲟⲥ.\nⲚⲁⲓ ⲁ̀ⲅⲓⲟⲥ ⲃ̅ : ⲛⲉ ϩⲁⲛⲣⲉϥϫⲱⲟⲩⲓ̀ ⲛⲉ : ϧⲁⲧⲉⲛ Ⲁ̀ⲣⲓⲁⲛⲟⲥ : ⲡⲓⲕⲱⲙⲏⲥ ⲛ̀Ⲁⲛⲧⲓⲛⲱⲟⲩ.",
+     "ar": "التفسير: قد ارتفعت جدًا هذان الشهيدان. اللذان هما فيليمون وابلانيوس. هذان القديسان كانا منشدان عند اريانوس وإلى أنصنا. وكانت مصاحبة بينهما مثل كل أهل العالم. هذان اشتهيا بقلب واحد. أن يكونا شهداء علي اسم المسيح. فدخلا إلي أريانوس وإلى أنصنا. بقوة قلب. وصرخا بصوت واحد جهرًا أمامه. قائلين نحن نؤمن بيسوع المسيح. إنه هو ابن الله ملك السماء والأرض. فحنق أريانوس جدًا. وأمر أن يضربوهما بالنشاب. فرجعت نشابة ودخلت في عين أريانوس وأعمتها. وأما هؤلاء الشهيدات فانهما أكملا جهادهما. وسلما أرواحهما بيد المسيح. ونالا الإكليل الغير ذابل في السموات. وورثا الحياة الأبدية. بصلواتهما يا رب اعطنا معونة في ملكوت إلي الانقضاء.",
+     "fr": "Ces deux martyrs ont été grandement élevés : Philémon et Apollonius. Ces deux saints étaient chanteurs auprès d'Arianus, le gouverneur d'Antinoé, et ils menaient ensemble la vie de tous les gens du monde.\nTous deux désirèrent d'un seul cœur devenir martyrs pour le nom du Christ. Ils entrèrent chez Arianus, le gouverneur d'Antinoé, avec force de cœur, et crièrent d'une seule voix, ouvertement devant lui : « Nous croyons en Jésus-Christ, qu'il est le Fils de Dieu, le Roi du ciel et de la terre. » Arianus entra dans une grande fureur et ordonna qu'on les perce de flèches. Une flèche revint et entra dans l'œil d'Arianus et l'aveugla. Quant à ces martyrs, ils achevèrent leur combat, remirent leurs âmes entre les mains du Christ, reçurent la couronne qui ne se flétrit pas dans les cieux et héritèrent la vie éternelle.\nPar leurs prières, Seigneur, accorde-nous ton secours dans ton royaume, jusqu'à la consommation."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲛⲟⲕ ϩⲱ ϧⲁ ⲡⲓⲁⲧⲙ̀ⲡϣⲁ : ϯⲛⲁⲉⲣϩⲏⲧⲥ ϧⲉⲛ ⲟⲩϭⲓϣⲱϣⲟⲩ : ⲉⲑⲣⲓϫⲱ ⲛ̀ⲛⲉⲧⲉⲛⲉ̀ⲡⲁⲓⲛⲟⲥ : Ⲫⲓⲗⲏⲙⲱⲛ ⲛⲉⲙ Ⲉⲃⲗⲁⲛⲓⲟⲥ.\nⲚⲏⲉ̀ⲧⲁⲩϣⲱⲡⲓ ⲙ̀ⲙⲁⲧⲟⲓ : ⲛ̀ⲣⲉϥϯ ⲉⲩⲟⲓ ⲛ̀ϩⲟϯ : ⲟⲩⲃⲉ ⲛⲓⲡⲁⲣⲁⲛⲟⲙⲟⲥ ⲉⲧⲥⲱϥ : ⲉⲧϫⲉⲟⲩⲁ̀ ⲉ̀Ⲫ̀ϯ ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ.",
+     "ar": "التفسير: أنا الغير مستحق أبتديء بشوق. أن أقص مدائحكما يا فيليمون وابلانيوس. هذان اللذان صار أجنادًا محاربين مرهوبين. بازاء المخالفين المجدفين علي إله السماء. كل الحروب والقتال الذي نصيبهما الشيطان بازاء نفسيكما المحبة للاله. قد خزقتموها. زكريا الكاهن بن براشيا سفك دمه مقابل المذبح. وقد سفكت دماؤكما علي اسم المسيح. وأخذتما الإكليل الغير الفاسد في ملكوت السموات. أشعياء النبي نشر بالمنشار من قبل منسي الملك من أجل كلمة الحق. وأنتما نشبوا أجسامكما أيها الشهداء المباركين. فيليمون وابلانيوس من قبل المخالفين. بهاء جسديكما وغناكما الجزيل وكل مجد هذا العالم رفضتموه. من أجل محبتكما الحقيقية في الملك المسيح ورجاء الخيرات الدائمة إلي الأبد. قد متما لأجل المسيح كمثل الرسل والشهداء المختارين الذين كملوا قبلكم.\n+ وفي هذا اليوم المقدس. التذكار الطاهر الذي للشهيد مينا القديس المبجل. الذي نال إكليل المجد من قبل يسوع المسيح. في أيام العرب. بركاته تكون معنا. أطلبوا من الرب عنا. يا فيليمون وابلانيوس والشهيد مينا. ليغفر لنا خطايانا.",
+     "fr": "Moi, l'indigne, je commence avec ardeur à raconter vos louanges, ô Philémon et Apollonius, vous qui êtes devenus des soldats combattants, redoutables face aux transgresseurs qui blasphémaient contre le Dieu du ciel. Toutes les guerres et tous les combats que le diable dressa contre vos âmes amies de Dieu, vous les avez mis en pièces.\nZacharie le prêtre, fils de Barachie, a vu son sang répandu devant l'autel ; et votre sang a été répandu pour le nom du Christ, et vous avez reçu la couronne incorruptible dans le royaume des cieux. Isaïe le prophète fut scié à la scie par le roi Manassé, pour la parole de vérité ; et vous, ô martyrs bénis, Philémon et Apollonius, les transgresseurs ont vos corps.\nLa beauté de vos corps, votre grande richesse et toute la gloire de ce monde, vous les avez rejetées, pour votre amour véritable du Christ Roi et l'espérance des biens qui demeurent éternellement. Vous êtes morts pour le Christ, comme les apôtres et les martyrs élus qui ont achevé leur course avant vous.\nEn ce jour saint est la pure mémoire du martyr saint Mina, le vénérable, qui reçut la couronne de gloire de Jésus-Christ au temps des Arabes. Que ses bénédictions soient avec nous. Demandez au Seigneur pour nous, ô Philémon, Apollonius et le martyr Mina, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "title": {
+    "fr": "Martyre de saint Matthias l'apôtre",
+    "ar": "شهادة القديس متياس الرسول"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀ̀ Ⲡⲭ̅ⲥ̅ Ⲡⲉⲛⲛⲟⲩϯ : ⲥⲱⲧⲡ ⲙ̀ⲓ̅ⲃ̅ ⲛ̀ⲣⲱⲙⲓ : ⲁϥϯⲣⲁⲛ ⲉ̀ⲣⲱⲟⲩ : ϫⲉ ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ.\nⲠⲉⲧⲣⲟⲥ ⲛⲉⲙ Ⲁⲛⲇⲣⲉⲁⲥ : ⲛⲉⲙ Ⲓⲁⲕⲱⲃⲟⲥ : ⲛⲉⲙ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲉϥⲥⲟⲛ : ⲛⲉⲛϣⲏⲣⲓ ⲛ̀Ⲍⲉⲃⲉⲇⲉⲟⲥ.",
+     "ar": "التفسير: المسيح إلهنا أختار اثني عشر رجلا. وسماهم رسلا. بطرس واندراوس. ويعقوب ويوحنا أخاه ابني زيدي. وفيلبس أيضًا وبرتولوماوس. وتداوس والقديس متى. ويعقوب بن حلفي. ونثنائيل ويهوذا أخاه. ومتياس الذي وقعت عليه القرعة. وأحصي عوضًا عن يهوذا الدافع. أخذهم الرب إلي جبل الزيتون. وسلم لهم ناموسه ووصاياه. ونفخ في وجوههم ووضع يده علي رأسهم. ومنطقهم بالقوة العلوية. وسلطان مغفرة الخطايا. السلام لمتياس الغرس الجديد. الذي وقعت عليه القرعة. كلها. السلام لمتياس الرسول الذي رد الأمم الذين يأكلون البشر. السلام لمتياس الذي أوقدوا تحته النيران أربعة وعشرين يومًا ولم ينله شر. السلام لمتياس الذي أكمل جهاده. وتنيح في مدينة دمشق. بصلوات هذا الرسول. يا رب أنعم لنا بغفران خطايانا.\nوفي هذا اليوم أيضًا شهادة اريانوس وإلى أنصنا ونياحة يوليانوس بطريرك الإسكندرية",
+     "fr": "Le Christ notre Dieu choisit douze hommes et les nomma apôtres : Pierre et André, Jacques et Jean son frère, les fils de Zébédée, Philippe aussi et Barthélemy, Thaddée et saint Matthieu, Jacques fils d'Alphée, Nathanaël et Jude son frère, et Matthias, sur qui tomba le sort et qui fut compté à la place de Judas le traître. Le Seigneur les emmena sur le mont des Oliviers ; il leur remit sa loi et ses commandements, souffla sur leurs visages, posa la main sur leur tête, les ceignit de la puissance d'en haut et du pouvoir de remettre les péchés.\nSalut à Matthias, le nouveau plant, sur qui tomba le sort. Salut à Matthias l'apôtre, qui ramena les nations qui mangeaient les hommes. Salut à Matthias, sous qui l'on alluma des feux pendant vingt-quatre jours sans qu'il en souffrît aucun mal. Salut à Matthias, qui acheva son combat et s'endormit dans le Seigneur dans la ville de Damas.\nPar les prières de cet apôtre, Seigneur, accorde-nous le pardon de nos péchés.\n<i>En ce jour aussi, martyre d'Arianus, gouverneur d'Antinoé, et départ de Julien, patriarche d'Alexandrie.</i>"
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲘⲁⲣⲉⲛϩⲱⲥ ⲉ̀Ⲡⲉⲛⲥⲱⲧⲏⲣ : ⲡⲓⲙⲁⲓⲣⲱⲙⲓ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲫⲏⲉⲑⲛⲁⲧⲁⲥⲑⲟ ⲛ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ : ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡ̀ⲥⲟⲩⲉⲛ ϯⲙⲉⲑⲙⲏⲓ.\nⲘⲁⲗⲓⲥⲧⲁ ⲡⲁⲓϩⲩⲅⲉⲙⲱⲛ : Ⲁ̀ⲣⲓⲁⲛⲟⲥ ⲉ̀ⲧⲁϥϧⲟⲧⲉⲃ ⲛ̀ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ : ⲁϥⲉⲣⲁ̀ⲛⲁⲅⲕⲁⲍⲓⲛ ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ : ⲉⲉⲣⲥⲉⲃⲉⲥⲑⲉ ⲙ̀ⲡⲓⲇ̅ⲗ̅.",
+     "ar": "التفسير: فلنسبح مخلصنا محب البشر الصالح. الذي رد كل إنسان إلي معرفة الحق. لاسيما هذا الوالي اريانوس الذي قتل الشهداء. وكلف كل أحد أن يعبد الشيطان. ولما ضرب الشهيدين فيليمون وابلانيوس بالسهام. رجعت نشابة ودخلت في عينه اليمني فقلعتها. فتضايق جدًا من ضربة عينه. وطلي عينه من دمها. فأدركه الخلاص. فآمن بالمسيح يسوع من تلك الساعة. وعذب عذابًا عظيمًا. وأخيرًا طرح في البحر. فأكمل جهاده. ونال الإكليل الغير الفاسد مع شهداء المسيح. وكملت عليه النبوات المقدسة التي للشهداء المختارين. إنه لابد أن يصير شهيدًا.\n+ وفي هذا اليوم المقدس تنيح القديس يوليانوس رئيس الكهنة بالإسكندرية. هذا العظيم في البطاركة. كان قسًا بمدينة الإسكندرية. وكان عالمًا فاضلا. حتى أنه لم يوجد في زمانه في كورة مصر مثله. فاختير برأي الروح القدس للبطريركية. فقال في أيامه ميامرًا مقدسة. وكان مداومًا علي تعليم الشعب ومفتقدًا. أحوالهم بأقواله. وأقام علي الكرسي الرسولي المقدس عشر سنين كاملة. وتنيح بسلام. أطلبوا من الرب عنا. يا اريانا الشهيد. والقديس يوليانوس البطريرك. ليغفر لنا خطايانا.",
+     "fr": "Louons notre Sauveur, ami des hommes et bon, qui a ramené tout homme à la connaissance de la vérité, et surtout ce gouverneur Arianus, qui tuait les martyrs et obligeait chacun à adorer le diable.\nLorsqu'il fit tirer des flèches sur les martyrs Philémon et Apollonius, une flèche revint, entra dans son œil droit et l'arracha. Il fut très affligé de la blessure de son œil ; il enduisit son œil de leur sang, et le salut l'atteignit : il crut en Jésus-Christ dès cette heure. Il fut grandement torturé, et à la fin on le jeta à la mer. Il acheva son combat et reçut la couronne incorruptible avec les martyrs du Christ ; et sur lui s'accomplirent les saintes prophéties des martyrs élus : il fallait qu'il devînt martyr.\nEn ce jour saint s'endormit dans le Seigneur saint Julien, grand prêtre d'Alexandrie, ce grand parmi les patriarches. Il était prêtre dans la ville d'Alexandrie, savant et vertueux, si bien qu'il ne se trouvait pas en son temps son pareil au pays d'Égypte. Il fut choisi, sur l'avis de l'Esprit Saint, pour le patriarcat. Il composa en ses jours de saintes homélies ; il enseignait sans cesse le peuple et prenait soin de ses affaires par ses paroles. Il demeura sur le saint siège apostolique dix années entières et s'endormit en paix.\nDemandez au Seigneur pour nous, ô Arianus le martyr et saint Julien le patriarche, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "title": {
+    "fr": "Martyre des saints Andianos et de son épouse, d'Eusèbe le soldat, d'Arma et de quarante martyrs",
+    "ar": "شهادة القديسين أنديانوس وامرأته وأوسابيوس الجندي وأرما وأربعين شهيدًا"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲢⲱⲓ ⲛⲁϩⲓⲥⲓ ⲁⲛ : ⲡⲁⲗⲁⲥ ⲛⲁⲭⲣⲱϥ ⲁⲛ : ϯⲛⲁϩⲱⲥ ⲙ̀Ⲡⲭ̅ⲥ̅ : ϣⲁ ⲡⲓⲛⲓϥⲓ ⲛ̀ϩⲁⲉ̀.\nⲞⲩⲟϩ ⲛ̀ⲧⲁⲉ̀ⲡⲉⲛⲟⲩ : ϧⲉⲛ ⲟⲩⲥ̀ⲡⲟⲩⲇⲉⲟⲥ : ⲛ̀ⲛⲁⲓⲙⲁⲣⲧⲩⲣⲟⲥ : ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅ Ⲡⲉⲛⲛⲟⲩϯ.",
+     "ar": "التفسير: فمي لا يتعب ولساني لا يصمت. وأسبح المسيح إلى النفس الأخير. وأمدح باجتهاد هؤلاء الشهداء الذين للمسيح إلهنا. الذين هم القديس العظيم أنديانوس. وأمرأته المؤمنة التي استشهدت. والمجاهد الحقيقي اوسابيوس الجندي. العظيم الغالب. ولابس الجهاد القديس ارما الذي نال إكليل الشهادة. وأربعين شهيدًا عوقبوا بعذاب عظيم مختلف. علي اسم المسيح. حتي لبسوا إكليل المجد في السموات مع الشهداء. أيها المسيح مخلصنا، احفظنا كلنا بصلواتهم عنا وطلباتهم. السلام لشهداء يسوع المسيح، الذين سفكوا دمهم علي اسمه القدوس. السلام للكواكب المضيئة بالاكثر، في السموات وعلي الأرض. السلام للذين رفضوا الزمنيات، ومجد هذا العالم الذي يزول. السلام للذين نالوا الأبديات، والمجد الغير فاني في الملكوت. بصلواتهم أيها المسيح ملكنا، اصنع معنا رحمة في ملكوتك.\nوفيه أيضًا نياحة القديس المجاهد كوتن",
+     "fr": "Ma bouche ne se lasse pas, ma langue ne se tait pas : je louerai le Christ jusqu'au dernier souffle, et je célébrerai avec zèle ces martyrs du Christ notre Dieu : le grand saint Andianos, son épouse croyante qui reçut le martyre, le véritable combattant Eusèbe le soldat, le grand victorieux, et saint Arma, revêtu du combat, qui reçut la couronne du martyre, et quarante martyrs, châtiés de grands tourments divers pour le nom du Christ, jusqu'à ce qu'ils revêtent la couronne de gloire dans les cieux avec les martyrs. Ô Christ notre Sauveur, garde-nous tous par leurs prières et leurs supplications pour nous.\nSalut aux martyrs de Jésus-Christ, qui ont versé leur sang pour son saint nom. Salut aux astres très brillants, dans les cieux et sur la terre. Salut à ceux qui ont rejeté les choses du temps et la gloire de ce monde qui passe. Salut à ceux qui ont reçu les biens éternels et la gloire impérissable dans le royaume.\nPar leurs prières, ô Christ notre Roi, fais-nous miséricorde dans ton royaume.\n<i>En ce jour aussi, départ du saint combattant Kouthon.</i>"
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲙⲱⲓⲛⲓ ⲙⲁⲣⲉⲛⲟⲩⲱϣⲧ ⲙ̀Ⲫ̀ϯ : ⲡⲓⲙⲁⲓⲣⲱⲙⲓ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲛⲉⲙ Ⲡⲉϥϣⲏⲣⲓ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.\nⲚ̀ⲧⲉⲛϯⲱ̀ⲟⲩ ⲙ̀ⲡⲁⲓⲁ̀ⲅⲓⲟⲥ : ⲟⲩⲟϩ ⲡⲓⲛⲓϣϯ ⲛ̀ⲁⲥⲕⲩⲧⲏⲥ : ⲫⲏⲉⲧⲉⲛⲑⲱⲛⲧ ⲉ̀ⲛⲓⲙⲁⲑⲏⲧⲏⲥ : Ⲕⲟⲩⲑⲱⲛ ⲡⲓⲙⲁⲕⲁⲣⲓⲟⲥ.",
+     "ar": "التفسير: تعالوا لنسجد لله محب البشر الصالح، وابنه يسوع المسيح والروح القدس، ونمجد هذا القديس الناسك العظيم، المتشبه بالتلاميذ الطوباوي كوتن، هذا كان اباؤه وثنيين يعبدون كواكب السماء. وكانا في زمان بشارة الرسل بالمسيح، ولما كبر هذا القديس أظهر فضائلا وطهارة وعفة ورحمة عظيمة، وتأدب بالعلوم المحيية وخوف الله، ولما أزوجوه بامرأة، ما أراد أن يكون معها، بل كان مداومًا علي الصلاة والصوم الكثير، ويصرخ قائلا أيها الرب أرشدني إلي معرفتك، فظهر له ميخائيل عظيم رؤساء الملائكة، كمثل ما ظهر لكورنيليوس في ذلك الزمان. وعرفه بثبات الايمان المستقيم، فللوقت مضي وتعمد من أحد الرسل، وتناول من جسد ودم المسيح. فأضاء جدًا بنور الثالوث، وتزايد في عمل الفضائل، وفي الصوم والصلاة، فمنحه الله موهبة شفاء المرضي، فلما سمع عنه اقلوديوس قيصر الملعون أراد قتله، وأن المؤمنين اختطفوه غصبًا، فأقام أيامًا قلائل وتنيح. فبنوا له داره بيعه حسنة. أطلب من الرب عنا، أيها المجاهد القديس كوتن ليغفر لنا خطايانا.",
+     "fr": "Venez, prosternons-nous devant Dieu, ami des hommes et bon, son Fils Jésus-Christ et l'Esprit Saint, et glorifions ce saint, le grand ascète, semblable aux disciples, le bienheureux Kouthon.\nSes parents étaient païens et adoraient les astres du ciel ; ils vivaient au temps où les apôtres prêchaient le Christ. Lorsque ce saint grandit, il montra des vertus, de la pureté, de la chasteté et une grande miséricorde ; il fut instruit dans les sciences qui donnent la vie et dans la crainte de Dieu. Lorsqu'on le maria à une femme, il ne voulut pas vivre avec elle, mais il persévérait dans la prière et les longs jeûnes, criant : « Seigneur, conduis-moi à ta connaissance. » Michel, le chef des archanges, lui apparut, comme il était apparu à Corneille en ce temps-là, et lui fit connaître la fermeté de la foi droite. Aussitôt il s'en alla, fut baptisé par l'un des apôtres et communia au Corps et au Sang du Christ.\nIl resplendit grandement de la lumière de la Trinité et grandit dans la pratique des vertus, le jeûne et la prière ; Dieu lui accorda le don de guérir les malades. Lorsque Claude César, le maudit, entendit parler de lui, il voulut le tuer ; mais les croyants l'enlevèrent de force. Il vécut encore peu de jours et s'endormit dans le Seigneur, et l'on fit de sa maison une belle église.\nDemande au Seigneur pour nous, ô saint combattant Kouthon, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "title": {
+    "fr": "Apparition de la Croix vénérable et glorieuse",
+    "ar": "ظهور الصليب الكريم المجيد"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲞⲩϣⲏⲛ ⲛ̀ⲧⲉ ⲡ̀ⲱⲛϧ : ⲡⲉ ⲡ̀ϣⲉ ⲙ̀ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲟⲩⲥ̀ⲫⲣⲁⲅⲓⲥ ⲛ̀ⲟⲩϫⲁⲓ : ⲛ̀ⲛⲏⲉⲑⲛⲁⲉⲣ ⲡⲉϥⲧⲩⲡⲟⲥ.\nⲠ̀ⲧⲁⲓⲟ̀ ⲙ̀ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲟⲩⲁⲧⲥⲁϫⲓ ⲙ̀ⲙⲟϥ ⲡⲉ : ϫⲉ ⲁⲩⲁϣ Ⲡⲭ̅ⲥ̅ : Ⲡⲉⲛⲥⲱⲧⲏⲣ ⲉ̀ⲣⲟϥ.",
+     "ar": "التفسير: شجرة الحياة هي خشبة الصليب. وهو رسم مخلص للذي يصنع مثاله عليه. تبجيل الصليب لا ينطق به. لأن المسيح مخلصنا صلب عليه. ابكوا وانتحبوا أيها اليهود المنافقون. لأنه قد ظهر خزي أبائكم، لأن أباءكم قتلوا ملك المجد، وأرادوا أن يخفوا صليبه المقدس، فأتت لعنة الناموس علي اولادهم، من أجل الذي صنعوه بربنا يسوع. وأن الرب محب البشر أظهر لنا، صليبه المقدس الذي صلب عليه. السلام للصليب السلاح القوي. علامة الخلاص الذي نجي العالم. السلام للصليب سلاح الظفر، الذي صار إكليلا علي كل القديسين. السلام للصليب السيف ذي الحدين القاطع السنة المجدفين عليه. السلام للصليب ثبات الشهداء، والأبرار والصديقين إلي أن يكملوا. السلام للصليب الذي أبصره، قسطنطين في الحرب. السلام لصليب الذي صار مرشدًا، لجنس آدم إلى الفردوس. السلام للصليب حجر المغنطيس، الذي يضيء في الكنيسة. السلام للصليب قضيب الملائكة معطي الحياة لكل أحد. السلام للصليب العلامة المقدسة، الذي يطرد بحق الأرواح الشريرة. السلام للصليب خطة الأمانة، الذي أعطي لأولاد الكنيسة. السلام للصليب عود عدم الموت، الذي صلب عليه يسوع المسيح.",
+     "fr": "L'arbre de vie, c'est le bois de la Croix ; elle est le signe du salut pour celui qui en fait le signe sur lui. L'honneur de la Croix est ineffable, car le Christ notre Sauveur y fut crucifié.\nPleurez et lamentez-vous, ô Juifs hypocrites, car la honte de vos pères est apparue : vos pères ont tué le Roi de gloire et ont voulu cacher sa sainte Croix ; aussi la malédiction de la Loi est-elle venue sur leurs enfants, à cause de ce qu'ils ont fait à notre Seigneur Jésus. Mais le Seigneur, ami des hommes, nous a manifesté sa sainte Croix, sur laquelle il fut crucifié.\nSalut à la Croix, l'arme puissante, le signe du salut qui a délivré le monde. Salut à la Croix, l'arme de la victoire, devenue une couronne pour tous les saints. Salut à la Croix, le glaive à deux tranchants qui coupe les langues de ceux qui la blasphèment. Salut à la Croix, la fermeté des martyrs, des justes et des saints, jusqu'à ce qu'ils soient rendus parfaits. Salut à la Croix que Constantin vit dans la guerre. Salut à la Croix devenue le guide de la race d'Adam vers le paradis. Salut à la Croix, la pierre d'aimant qui brille dans l'Église. Salut à la Croix, le sceptre des anges, qui donne la vie à tous. Salut à la Croix, le signe saint qui chasse en vérité les esprits mauvais. Salut à la Croix,, donnée aux enfants de l'Église. Salut à la Croix, le bois d'immortalité, sur lequel fut crucifié Jésus-Christ."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ Ⲡⲉⲛⲟ̅ⲥ̅ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ : ϯ ⲛ̀ⲟⲩⲙⲏⲓⲛⲓ ⲛ̀ⲛⲉϥⲉⲃⲓⲁⲓⲕ : ⲛⲏⲉⲧⲉⲣϩⲟϯ ϧⲁ ⲧⲉϥϩⲏ : ⲉⲑⲣⲟⲩⲫⲱⲧ ⲉ̀ⲃⲟⲗ ϩⲁ ⲡ̀ϩⲟ ⲛ̀ⲟⲩⲫⲓⲧ.\nⲈⲧⲉ ⲫ̀ⲙⲏⲓⲛⲓ ⲙ̀ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲡⲓϩⲟⲡⲗⲟⲛ ⲛ̀ⲧⲉ ⲡⲓϭ̀ⲣⲟ : ⲉ̀ⲧⲁⲩⲧⲏⲓϥ ⲛ̀ⲛⲓⲭ̀ⲣⲓⲥⲧⲓⲁⲛⲟⲥ : ⲉⲑⲣⲟⲩϭ̀ⲣⲟ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧϥ.\n(Pendant la procession de la Croix :)\nⲬⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲡⲓϣⲉ ⲉ̀ⲧⲁⲩⲁϣ Ⲡ̅ⲟ̅ⲥ̅ ⲉ̀ϫⲱϥ : ⲁϥⲫⲱⲣϣ ⲛ̀ⲛⲉϥϫⲓϫ ⲉ̀ⲃⲟⲗ : ⲁϥⲥⲉⲕ ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ ⲉ̀ⲣⲟϥ.\nⲬⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲡⲓϩⲟⲡⲗⲟⲛ ⲛ̀ⲧⲉ ⲡⲓϭ̀ⲣⲟ : ⲉ̀ⲧⲁⲩⲧⲏⲓϥ ⲛ̀ⲛⲓⲭ̀ⲣⲓⲥⲧⲓⲁⲛⲟⲥ : ⲉⲑⲣⲟⲩϫⲉⲙϫⲟⲙ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧϥ.\nⲬⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ϯⲥ̀ⲫⲣⲁⲅⲓⲥ ⲛ̀ⲁⲧⲃⲱⲗ ⲉ̀ⲃⲟⲗ : ⲫⲏⲉⲧϧⲉⲛ ⲧ̀ϫⲓϫ ⲙ̀ⲫⲏⲉⲧϭⲟⲥⲓ : ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩⲭ̀ⲗⲟⲙ ⲉⲧⲥⲉⲗⲥⲱⲗ.\nⲬⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲡⲓϣⲏⲛ ⲉⲧϧⲉⲛ ⲡⲓⲡⲁⲣⲁⲇⲓⲥⲟⲥ : ⲉ̀ⲧⲁ ⲛⲉϥⲕ̀ⲗⲁⲇⲟⲥ ⲛ̀ⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ : ϯ ⲙ̀ⲡⲱⲛϧ ⲛ̀ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ.\nⲬⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲡⲓϣ̀ⲃⲱⲧ ⲛ̀ϣⲉ ⲙ̀ⲡⲉⲧⲕⲓⲛⲟⲛ : ⲉ̀ⲧⲁ ⲡⲓⲥ̀ⲛⲟϥ ⲙ̀ⲡⲓϩⲓⲏⲃ : ⲁϥⲃⲉⲃⲓ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱϥ.\nⲬⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲡⲓⲙⲏⲓⲛⲓ ⲛ̀ⲧⲉ ⲡⲓⲟⲩϫⲁⲓ : ⲉ̀ⲧⲁ Ⲕⲱⲥⲧⲁⲛⲧⲓⲛ ⲛⲁⲩ ⲉ̀ⲣⲟϥ : ⲉϥⲉⲣⲟⲩⲱⲓⲛⲓ ϧⲉⲛ ⲑ̀ⲙⲏϯ ⲛ̀ⲧ̀ⲫⲉ.",
+     "ar": "التفسير: ربنا يسوع المسيح أعطي علامة لعبيده الخائفين منه لكي يهربوا من وجه القوس، الذي هو علامة الصليب سلاح النصر، الذي اعطي للمسيحين لكي يغلبوا به. يالموهبة الصليب الذي صلب الرب عليه، ومد يده فجذب كل أحد إليه. جميع اعين المؤمنين أولاد الكنيسة يعاينون مخلصنا مصلوبًا امامهم. لكن لهذا السبب يحملون هم أيضًا صليبهم. ويتبعونه بكل قلوبهم كحسب ما علمهم، كل جماعات الأمم يأتون جميعًا إلى أورشليم حيث صلب الرب يعيدون للصليب، كحسب الوصايا التي سلمها اليهم أباؤهم، مجدًا لربنا يسوع وصليبه المحيي. المجد لربنا وإلهنا الملك الذي علي الكل، رفع علي الصليب وذاق الموت عنا كلنا. وأما شعب اليهود فصاروا ناسين لاهوته.من أجل قلوبهم رفضوه، وسيرون الرب الذي صلبوه كقول الكتاب، ويسجدون امامه بخوف ورعدة، وعلامة المسامير والحربة معًا، الذين قبلهم علي الصليب يريهم لأعدائه، جميع الحيوانات التي علي الأرض، يعرفون خالقهم خائفين مرتعدين من وجه قوته. فأما اليهود المنافقون فلم يعرفوا خالقهم ورفضوه وصلبوه علي الصليب، يجب علينا بقية حياتنا أن لا تبرح نسبحك يا من تأنس من أجلنا ورفع علي الصليب، فلنمجد الصليب الذي صلب الرب عليه، معطي الحياة لكل أحد يرشم مثاله.\nمن هنا يُقال في وقت دورة الصليب الكريم\n+ السلام لك أيها الصليب، العمود الذي صلب الرب عليه، فبسط يديه، واجتذب إليه كل أحد.\n+ السلام لك أيها الصليب. سلاح الظفر. الذي أعطي للمسيحيين. ليقووا به.\n+ السلام لك أيها الصليب الرشم غير المنحل ، الذي بيد العلي، مثل تاج مزين.\n+ السلام لك أيها الصليب الشجرة التي في الفردوس. التي أغصانها العطرة، تعطي الحياة لكل أحد.\n+ السلام لك أيها الصليب ، القضيب الخشب اللوز، الذي دم الحمل قطر عليه.\n+ السلام لك ايها الصليب، علامة الخلاص الذي رآه قسطنطين، يضيء في وسط السماء.\n+ السلام لك أيها الصليب، المنارة الذهب المصفي، التي أوقد عليها المصباح / الذي هو عمانوئيل.\n+ السلام لك أيها الصليب، الذي طلبته باجتهاد، الملكة هيلانة، حتي وجدته والمسامير.\n+ السلام لك أيها الصليب، فخر المسيحيين، الذي صلب الرب عليه، حتى خلص شعبه.\n+ السلام لك أيها الصليب، الذي طرح في المياه المرة. فحليت وشرب منها، الشعوب المؤمنون.\n+ السلام لك أيها الصليب، الذي استحق أن يؤمن به اسحق السامري، والذين معه.\n+ مبارك هو الرب يسوع وصليبه المحيي، الذي صلب عليه، حتى خلص شعبه.والمجد لله دائمًا أبديًا آمين.",
+     "fr": "Notre Seigneur Jésus-Christ a donné un signe à ses serviteurs qui le craignent, selon la parole : « Tu as donné à ceux qui te craignent une bannière, pour qu'elle s'élève à cause de la vérité » (Ps 60, 6) : ce signe est celui de la Croix, l'arme de la victoire, donnée aux chrétiens pour qu'ils en triomphent. Ô don de la Croix, sur laquelle le Seigneur fut crucifié, étendit la main et attira à lui tous les hommes !\nTous les yeux des croyants, enfants de l'Église, contemplent notre Sauveur crucifié devant eux ; c'est pourquoi ils portent, eux aussi, leur croix et le suivent de tout leur cœur, selon ce qu'il leur a enseigné. Toutes les assemblées des nations viennent ensemble à Jérusalem, où le Seigneur fut crucifié, et fêtent la Croix selon les commandements que leurs pères leur ont transmis, pour la gloire de notre Seigneur Jésus et de sa Croix vivifiante.\nGloire à notre Seigneur et notre Dieu, le Roi qui est au-dessus de tout, qui fut élevé sur la Croix et goûta la mort pour nous tous. Mais le peuple des Juifs a oublié sa divinité ; ils l'ont rejeté dans leurs cœurs. Ils verront le Seigneur qu'ils ont crucifié, selon la parole de l'Écriture, et ils se prosterneront devant lui avec crainte et tremblement ; et les marques des clous et de la lance ensemble, qu'il reçut sur la Croix, il les montrera à ses ennemis. Tous les animaux de la terre connaissent leur Créateur, craignant et tremblant devant sa puissance ; mais les Juifs hypocrites n'ont pas connu leur Créateur : ils l'ont rejeté et crucifié sur la Croix.\nIl nous faut, le reste de notre vie, ne jamais cesser de te louer, toi qui t'es fait homme pour nous et as été élevé sur la Croix. Glorifions la Croix sur laquelle le Seigneur fut crucifié, elle qui donne la vie à quiconque trace son signe.\n<i>Ici, on dit pendant la procession de la Croix vénérable :</i>\nSalut à toi, ô Croix, colonne sur laquelle le Seigneur fut crucifié, lorsqu'il étendit les mains et attira à lui tous les hommes.\nSalut à toi, ô Croix, arme de la victoire, donnée aux chrétiens pour qu'ils en tirent leur force.\nSalut à toi, ô Croix, sceau indissoluble, qui repose dans la main du Très-Haut comme une couronne ornée.\nSalut à toi, ô Croix, arbre du paradis, dont les branches parfumées donnent la vie à tous.\nSalut à toi, ô Croix, bâton de bois d'amandier, sur lequel a coulé le sang de l'Agneau.\nSalut à toi, ô Croix, signe du salut, que Constantin vit briller au milieu du ciel.\nSalut à toi, ô Croix, chandelier d'or pur sur lequel fut allumée la lampe, qui est Emmanuel.\nSalut à toi, ô Croix, que l'impératrice Hélène chercha avec zèle jusqu'à te trouver avec les clous.\nSalut à toi, ô Croix, fierté des chrétiens, sur laquelle le Seigneur fut crucifié pour sauver son peuple.\nSalut à toi, ô Croix, qui fus jetée dans les eaux amères : elles devinrent douces, et les peuples des croyants en burent.\nSalut à toi, ô Croix, par laquelle Isaac le Samaritain et ceux qui étaient avec lui furent rendus dignes de croire.\nBéni soit le Seigneur Jésus et sa Croix vivifiante, sur laquelle il fut crucifié pour sauver son peuple. Gloire à Dieu, toujours et pour les siècles. Amen."
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "title": {
+    "fr": "Martyre d'Anba Pichlaos, l'évêque",
+    "ar": "شهادة أنبا بشلاوس الأسقف"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀ̀ⲙⲱⲓⲛⲓ ⲱ̀ ⲛⲓⲗⲁⲟⲥ : ⲛ̀ⲟⲣⲑⲟⲇⲟⲝⲟⲥ : ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀Ⲡⲭ̅ⲥ̅ : Ⲡⲉⲛⲛⲟⲩϯ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ.\nⲞⲩⲟϩ ⲛ̀ⲧⲉⲛϯⲱ̀ⲟⲩ : ⲙ̀ⲡⲁⲓ ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ : ⲁⲃⲃⲁ Ⲡⲓϣⲗⲁⲟⲥ : ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ.",
+     "ar": "التفسير: تعالوا أيها الشعوب الأرثوذكسيين، لنسبح المسيح إلهنا بالحقيقة، ونمجد هذا الأسقف الأنبا بشلاوس الشهيد الطاهر، هذا أقيم مع أساقفة آخرين، من جهة الأب بطريرك أورشليم، وأرسلهم لكي يكرزوا ببشارة الرسل الأطهار المقدسة. فخرج هذا القديس إلى بلاد أردياء كفرة، لا يعرفون الله، فبشر فيهم بالإنجيل فضربوه جميعهم وطردوه. ولما عبر إلي مدينة صوصونا. وكرز فيها بالبشارة المقدسة. أن قومًا منهم آمنوا بالمسيح، والكفرة طرحوه خارج المدينة، فسكن هناك في مغارة، يسأل المسيح أن يؤمنوا بإسمه. فمات ابن متولي المدينة، فأقامه الرب من قبل صلواته. فآمن أهل المدينة كلهم بالمسيح، خلا قوم يهود منافقين، قد أمسكوا هذا البار، وضربوه إلي أن أسلم روحه بيد المسيح. بصلوات هذا الأب. يا رب انعم لنا بغفران خطايانا.",
+     "fr": "Venez, ô peuples orthodoxes, louons le Christ, notre Dieu en vérité, et glorifions cet évêque, Anba Pichlaos, le pur martyr.\nIl fut établi avec d'autres évêques par le père patriarche de Jérusalem, qui les envoya prêcher l'Évangile saint des purs apôtres. Ce saint partit vers des pays de méchants infidèles qui ne connaissaient pas Dieu ; il leur annonça l'Évangile, mais tous le frappèrent et le chassèrent. Lorsqu'il passa dans la ville de Sosona, il y prêcha la sainte Bonne Nouvelle ; quelques-uns crurent au Christ, mais les infidèles le jetèrent hors de la ville. Il habita là dans une grotte, demandant au Christ qu'ils croient en son nom. Le fils du magistrat de la ville mourut, et le Seigneur le ressuscita par ses prières ; et tous les habitants de la ville crurent au Christ, sauf quelques Juifs hypocrites, qui saisirent ce juste et le frappèrent jusqu'à ce qu'il remît son esprit entre les mains du Christ.\nPar les prières de ce père, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲙⲱⲓⲛⲓ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲉⲛⲟⲩⲱϣⲧ : ⲙ̀Ⲡⲉⲛⲟ̅ⲥ̅ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ : ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲥ.\nⲚ̀ⲧⲉⲛϫⲱ ⲛ̀ϩⲁⲛⲉ̀ⲡⲉⲛⲟⲥ : ⲉⲩⲧⲱⲙⲓ ⲉ̀ⲡⲁⲓ ⲙⲁⲕⲁⲣⲓⲟⲥ : ⲡⲓⲛⲓϣϯ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ : ⲁⲃⲃⲁ Ⲡⲓϣⲗⲁⲟⲥ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ.",
+     "ar": "التفسير: تعالوا كلكم لنسجد لربنا يسوع المسيح. وأبيه الصالح والروح القدس البارقليط. ونقول مدائح تليق بهذا المغبوط الشهيد العظيم الأنبا بشلاوس الأسقف. يا من صار مرشدًا وميناء خلاص. يرد النفوس إلى معرفة الله الحقيقي. أيها الراعي العظيم الذي للقطيع الناطق. الذين اشتراهم المسيح إلهنا بدمه الحقيقي.أيها المنادي بإيمان الثالوث المقدس. وسفكت دمك من أجل الرأس المسيح يسوع. يا من صار مثل الرسل الأطهار ومبشرًا لكل أحد أن يؤمنوا ويخلصوا. يا من خرج صوته في الأرض كلها. وبلغت أقواله إلي أقطار المسكونة. يا من نال إكليلا من قبل يسوع المسيح. عوض جميع أتعابه وعوض الآلام التي نالها. يا من أخذ فضة سيده وتاجر فيها، حتى جعلها عشر وزنات. يا من استحق سماع صوت الملك الحقيقي، يقول أيها العبد الحكيم الأمين، أدخل إلي فرح سيدك. كما أنك صرت أمينًا في هذا الزمان اليسير. أنا أعطيك الخيرات الدائمة إلي الدهور. بالحقيقة استوجبت الكهنوت الدائم. وإكليل الشهادة من قبل يسوع المسيح. أطلب من الرب عنا ليغفر لنا خطايانا.",
+     "fr": "Venez tous, prosternons-nous devant notre Seigneur Jésus-Christ, son Père bon et l'Esprit Saint Paraclet, et disons des louanges dignes de ce bienheureux, le grand martyr Anba Pichlaos l'évêque.\nToi qui es devenu un guide et un port de salut, ramenant les âmes à la connaissance du vrai Dieu ; ô grand pasteur du troupeau doué de raison, que le Christ notre Dieu a acquis par son sang véritable ; ô héraut de la foi en la sainte Trinité, qui as versé ton sang pour le Chef, le Christ Jésus ; toi qui es devenu semblable aux purs apôtres, annonçant à tous de croire et d'être sauvés ; toi dont la voix est sortie par toute la terre et dont les paroles sont parvenues aux extrémités du monde ; toi qui as reçu une couronne de Jésus-Christ en échange de toutes tes peines et des souffrances que tu as endurées ; toi qui as reçu l'argent de ton maître et l'as fait valoir jusqu'à en faire dix talents ; toi qui as été jugé digne d'entendre la voix du vrai Roi te dire : « Bon et fidèle serviteur, […] entre dans la joie de ton maître » (Mt 25, 21) ; « parce que tu as été fidèle en ce peu de temps, je te donnerai les biens qui demeurent pour les siècles ».\nEn vérité, tu as été rendu digne du sacerdoce éternel et de la couronne du martyre, de la part de Jésus-Christ. Demande au Seigneur pour nous, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "title": {
+    "fr": "Manifestation de la virginité d'Anba Démétrius, patriarche d'Alexandrie",
+    "ar": "ظهور بتولية الأنبا ديمتريوس بطريرك الإسكندرية"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲚ̀ⲑⲟⲕ ⲟⲩⲙⲁⲕⲁⲣⲓⲟⲥ : ⲡⲉⲛⲓⲱⲧ Ⲇⲏⲙⲏⲧⲣⲓⲟⲥ : ⲫⲏⲉ̀ⲧⲁϥⲥⲱⲧⲡ ⲙ̀ⲙⲟϥ : ⲛ̀ϫⲉ Ⲡⲭ̅ⲥ̅ Ⲡⲉⲛⲛⲟⲩϯ.\nϨⲓⲧⲉⲛ ⲡⲉⲕⲧⲟⲩⲃⲟ : ⲛ̀ⲁⲅⲅⲉⲗⲓⲕⲟⲛ : ⲁϥⲑⲱϣ ⲛ̀ⲟⲩⲁⲅⲅⲉⲗⲟⲥ : ⲉϥϩⲱⲃⲥ ⲉ̀ⲡⲉⲕⲙⲁⲛⲉⲛⲕⲟⲧ.",
+     "ar": "التفسير: أنت طوباوي يا أبانا ديمتريوس. الذي اختاره المسيح إلهنا. من جهة طهرك الملائكي. أقام ملاكًا ليغطي مرقدك، إذ أقمت مع امرأتك، التي يجب مدحها، ثمانية وأربعين سنة بالبتولية، حتى أراد الله إظهار فضائلك. للذين شكوا فيك من الشعب، لأن من زيادة طهرك وبتوليتك، وامرأتك القديسة العذراء العفيفة. وضعت جمر نار في غفارتك وفي ردائها، وقتًا طويلا ولم يفسدوا،ولم يحترقوا من قبل صلواتك وطهارتك الحقيقية، ولما أبصر الشعب هذا مجدوا الله. وهذا الحال فيك فتابوا وسجدوا لأبوتك. وسألوا منك المغفرة، فأما أنت يا أبانا فباركت عليهم، ومضوا إلى بيوتهم يسبحون الله، صانع العجائب في قديسيه وصانعي وصاياه. إشفع فينا كلنا. أمام مخلصنا لكي يرحمنا.",
+     "fr": "Bienheureux es-tu, ô notre père Démétrius, toi que le Christ notre Dieu a choisi. À cause de ta pureté angélique, il établit un ange pour couvrir ta couche, car tu as vécu avec ton épouse, digne de louange, quarante-huit ans dans la virginité, jusqu'à ce que Dieu voulût manifester tes vertus à ceux du peuple qui doutaient de toi.\nCar, par l'excès de ta pureté et de ta virginité, et de celles de ton épouse, la sainte vierge chaste, tu as mis des braises ardentes dans ta chape et dans son voile, longtemps, et ils ne furent ni gâtés ni brûlés, grâce à tes prières et à ta véritable pureté. Lorsque le peuple vit cela, ils glorifièrent Dieu pour ce qui était en toi ; ils se repentirent, se prosternèrent devant ta paternité et te demandèrent pardon. Et toi, ô notre père, tu les bénis, et ils s'en allèrent chez eux en louant Dieu, qui fait des merveilles en ses saints et en ceux qui accomplissent ses commandements.\nIntercède pour nous tous devant notre Sauveur, afin qu'il ait pitié de nous."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲗⲏⲑⲱⲥ ⲁϥϣⲁⲓ ⲛⲁⲛ ⲙ̀ⲫⲟⲟⲩ : ⲛ̀ϫⲉ ⲡⲉⲕⲉⲣⲫ̀ⲙⲉⲩⲓ̀ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ : ⲛⲉⲙ ⲧⲉⲕⲡⲁⲣⲑⲉⲛⲓⲁ̀ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲇⲏⲙⲏⲧⲣⲓⲟⲥ.\nⲈⲩⲉ̀ϭⲓⲥⲙⲟⲩ ⲛ̀ϧ̀ⲣⲏⲓ ⲛ̀ϧⲏⲧⲕ : ⲛ̀ϫⲉ ⲛⲓⲫⲩⲗⲏ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲉ ⲡ̀ⲕⲁϩⲓ : ⲱ̀ ⲡⲓⲛⲓϣϯ ⲙ̀ⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲇⲏⲙⲏⲧⲣⲓⲟⲥ.",
+     "ar": "التفسير: بالحقيقة أشرق لنا اليوم تذكارك المكرم، وبتوليتك الكاملة يا أبانا أنبا ديمتريوس. قد تباركت بك كل قبائل الأرض. أيها العظيم في البطاركة أبانا أنبا ديمتريوس يمجدك الشعوب الذين شكوا فيك. حيث أبصروا الأعجوبة فمجدوا مخلصنا، ثم أعطوا ثمرة مقدسة بمائة وستين وثلاثين كما قال الإنجيل المقدس. من يقدر أن يحصي العجائب التي كانت من قبلك. أيها الراعي العظيم الذي لقطيع المسيح. قد فرح قلبنا نحن بنوك بالحقيقة لما تذكرنا طهرك وسيرتك الملائكية، والروح القدس المعزي نطق في قلبك، وعلي شفتيك مثل الرسل الذين أنت ابن لهم، ونطقت بالروح القدس بحساب الأبقطي. وثبت به الفصح والأعياد الروحانية وقبله المؤمنون في أربع زوايا الأرض، وبعظيم فرح يمجدون أبوتك. كما قال داود النبي، إن للبار يكون ذكر أبدي. يا من ملأ كل مكان وبالأكثر كورة مصر. طيب بخورك الحقيقي، الذي لبتوليتك الطاهرة.\n+ اشفع فينا أيها المجاهد في الشهداء. القديس ملاجي لكي يغفر لنا خطايانا.",
+     "fr": "En vérité, ta mémoire vénérable a brillé pour nous aujourd'hui, ainsi que ta virginité parfaite, ô notre père Anba Démétrius. En toi ont été bénies toutes les familles de la terre. Ô grand parmi les patriarches, notre père Anba Démétrius, les peuples qui avaient douté de toi te glorifient : ayant vu le prodige, ils ont glorifié notre Sauveur, puis ils ont donné un fruit saint, cent, soixante et trente, comme l'a dit le saint Évangile.\nQui pourra dénombrer les merveilles accomplies par toi, ô grand pasteur du troupeau du Christ ? Notre cœur, à nous tes fils, s'est réjoui en vérité lorsque nous nous sommes souvenus de ta pureté et de ta vie angélique. L'Esprit Saint Consolateur a parlé dans ton cœur et sur tes lèvres, comme dans les apôtres dont tu es le fils, et tu as énoncé par l'Esprit Saint le calcul de l'épacte, par lequel tu as fixé la Pâque et les fêtes spirituelles ; les croyants l'ont reçu aux quatre coins de la terre, et ils glorifient avec une grande joie ta paternité.\nComme l'a dit David le prophète : « La mémoire du juste dure toujours » (Ps 112, 6). Toi qui as rempli tout lieu, et surtout le pays d'Égypte, du parfum de ton véritable encens, celui de ta pure virginité.\nIntercède pour nous, ô combattant parmi les martyrs, saint Malachie, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "title": {
+    "fr": "Mémoire des quarante martyrs de Sébaste",
+    "ar": "تذكار الأربعين شهيدًا بسبسطية"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲚⲓⲁⲑⲗⲏⲧⲏⲥ ⲛ̀ϫⲱⲣⲓ : ⲙ̀ⲙⲁⲧⲟⲓ ⲛ̀ⲅⲉⲛⲛⲉⲟⲥ : ⲡⲓϩ̀ⲙⲉ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ : ⲛ̀ⲧⲉ Ⲥⲁⲃⲁⲥⲧⲏ.\nⲀⲩⲉⲣⲥⲩⲙⲫⲱⲛⲓⲛ : ϧⲉⲛ ⲟⲩϩⲏⲧ ⲛ̀ⲟⲩⲱⲧ : ⲉϣⲧⲉⲙⲉⲣⲙⲁⲧⲟⲓ ϫⲉ : ⲛ̀ⲛⲓⲟⲩⲣⲱⲟⲩ ⲛ̀ⲁⲥⲉⲃⲏⲥ.\nⲀⲗⲗⲁ ⲉⲑⲣⲟⲩϣⲱⲡⲓ : ⲙ̀ⲙⲁⲧⲟⲓ ⲙ̀Ⲡⲭ̅ⲥ̅ : ⲡ̀ⲟⲩⲣⲟ ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ ⲛⲉⲙ ⲡ̀ⲕⲁϩⲓ : ⲛ̀ⲥⲉϯ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱϥ.",
+     "ar": "التفسير: المجاهدون الأقوياء الأجناد الشجعان. الأربعون شهيدًا بسبسطية. هؤلاء اتفقوا بقلب واحد، أن لا يتجندوا للملوك المنافقين، بل يكونوا أجنادًا للمسيح. ملك السماء والأرض ويقاتلوا عنه ، وأنهم تقدموا بقوة عظيمة، ووقفوا أمام المحكمة، وصرخوا كلهم بصوت واحد.إنا نحن اجناد ليسوع المسيح، فغضب الوالي جدًا وطرحهم في السجن لكي يعذبوا.فأما هم فتحملوا هذا العذاب. بالقوة العالية التي ليسوع المسيح. وظهر لهم وعزاهم وسلم عليهم، حتى نالوا الإكليل. وذلك غطسوهم في بحيرة ماء حتى أعناقهم. فأكل أجسادهم البرد والصقيع، وأنهم اصطبروا اعني هؤلاء القديسين، وكانوا يرتلون للرب بغير فتور.ومن بعد هذا أكملوا جهادهم. وماتوا عن المسيح الذي مات عنا. ولبسوا الإكليل الشهادي في اليوم الثالث عشر من شهر برمهات.بصلوات هؤلاء الشهداء يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Les combattants puissants, les soldats vaillants, les quarante martyrs de Sébaste, s'accordèrent d'un seul cœur à ne pas servir comme soldats des rois impies, mais à être soldats du Christ, Roi du ciel et de la terre, et à combattre pour lui.\nIls s'avancèrent avec une grande force, se tinrent devant le tribunal et crièrent tous d'une seule voix : « Nous sommes soldats de Jésus-Christ. » Le gouverneur s'irrita fort et les jeta en prison pour qu'ils soient torturés. Mais eux supportèrent ces tourments par la puissance très haute de Jésus-Christ, qui leur apparut, les consola et les salua, jusqu'à ce qu'ils reçoivent la couronne.\nOn les plongea dans un lac d'eau jusqu'au cou ; le froid et la gelée dévorèrent leurs corps, mais ces saints persévérèrent et chantaient au Seigneur sans relâche. Après cela, ils achevèrent leur combat et moururent pour le Christ, qui est mort pour nous, et ils revêtirent la couronne du martyre le treizième jour du mois de Baramhat.\nPar les prières de ces martyrs, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nϨⲁⲛⲭ̀ⲗⲟⲙ ⲛ̀ⲁⲧⲥⲁϫⲓ ⲙ̀ⲙⲱⲟⲩ : ⲁϥⲧⲏⲓⲧⲟⲩ ⲛ̀ϫⲉ Ⲡⲭ̅ⲥ̅ : ⲉ̀ϫⲉⲛ ⲡⲓϩ̀ⲙⲉ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ : ⲛ̀ⲧⲉ ϯⲡⲟⲗⲓⲥ Ⲥⲁⲃⲁⲥⲧⲏ.\nⲞⲩⲟϩ ⲁⲩⲑⲛⲟϥ ⲛⲉⲙ Ⲡⲭ̅ⲥ̅ : ϧⲉⲛ ⲑ̀ⲙⲉⲧⲟⲩⲣⲟ ⲛ̀ⲧⲉ ⲛⲓⲫⲏⲟⲩⲓ̀ : ⲛⲉⲙ ⲛⲓⲙⲁⲛ̀ⲉⲙⲧⲟⲛ ⲉⲧⲟⲩⲁⲃ : ϧⲉⲛ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ.\nⲀⲩⲉⲣϣⲟⲣⲡ ⲉ̀ⲣⲱⲧⲉⲃ ⲉ̀ⲃⲟⲗ : ϧⲉⲛ ⲡⲓⲇⲓⲡⲛⲟⲛ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ : ⲡⲓϣⲟ ⲛ̀ⲣⲟⲙⲡⲓ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅ : ⲁⲣⲓⲥⲧⲟⲛ ⲛⲉⲙ ⲛⲉϥⲥⲱⲧⲡ ⲛ̀ⲧⲁϥ.",
+     "ar": "التفسير: أكاليل لا ينطق بها ألبسها المسيح للأربعين شهيدًا الذين من مدينة سبسطية. وفرحوا مع المسيح في ملكوت السموات. ومواضع النياح المقدسة في أورشليم السمائية وسبقوا فاتكأوا في الوليمة السمائية الألف سنة التي يصنع فيها المسيح الوليمة مع مختاريه. وعيدوا روحانيًا مع مخلصنا يسوع المسيح، عوض الأتعاب التي نالوها علي اسمه. طوباكم بالحقيقة، يا شجعان المسيح، لأنكم استحققتم أن تنالوا الأكاليل الغير المضمحلة. اشفعوا فينا أمام ربنا يسوع المسيح، الذي هوعمانوئيل إلهنا محب البشر الصالح. ليصنع معنا رحمة وينجينا من شدائد وأهوال الشيطان الرديئة. ويثبتنا كلنا معًا علي الأمانة المستقيمة الثالوثية إلي النفس الأخير. ويثبت لنا سلامته ولبيعته المقدسة، ويقوي أساساتها علي الصخرة الغير المتزعزعة. ويسحق جميع اعدائنا تحت أقدامنا. ويصنع رحمة مع جميعنا كعظيم رحمته.\n+ وقد تنيح في هذا اليوم أبونا ديونوسيوس البطريرك العظيم الذي لمدينة الإسكندرية، هذا أقام علي الكرسي الرسولي الطاهر، إلى كمال سبعة عشر سنة. ومضي إلي أماكن النياح. اطلبوا من الرب عنا أيها الأربعون شهيدًا وديونوسيوس البطريرك ليغفر لنا خطايانا.",
+     "fr": "Des couronnes ineffables, le Christ les a fait revêtir aux quarante martyrs de la ville de Sébaste. Ils se sont réjouis avec le Christ dans le royaume des cieux et dans les saints lieux du repos de la Jérusalem céleste ; ils ont pris place d'avance au banquet céleste des mille ans, où le Christ fait le banquet avec ses élus, et ils ont fêté spirituellement avec notre Sauveur Jésus-Christ, en échange des peines qu'ils ont subies pour son nom.\nBienheureux êtes-vous en vérité, ô vaillants du Christ, car vous avez été jugés dignes de recevoir les couronnes qui ne se flétrissent pas. Intercédez pour nous devant notre Seigneur Jésus-Christ, qui est Emmanuel notre Dieu, ami des hommes et bon, afin qu'il nous fasse miséricorde, qu'il nous délivre des tribulations et des terreurs mauvaises du diable, qu'il nous affermisse tous ensemble dans la foi droite en la Trinité jusqu'au dernier souffle, qu'il affermisse sa paix pour nous et pour sa sainte Église, qu'il fortifie ses fondations sur le roc inébranlable, qu'il écrase tous nos ennemis sous nos pieds et qu'il nous fasse miséricorde à tous, selon sa grande miséricorde.\nEn ce jour s'est endormi dans le Seigneur notre père Denys, le grand patriarche de la ville d'Alexandrie ; il demeura sur le pur siège apostolique jusqu'à l'accomplissement de dix-sept années, et s'en alla aux lieux du repos. Demandez au Seigneur pour nous, ô quarante martyrs et Denys le patriarche, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "title": {
+    "fr": "Martyre de saint Chenouda de Bahnasa",
+    "ar": "شهادة القديس شنوده البهنساوي"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀ̀ⲛⲟⲛ ϧⲁ ⲛⲓⲡⲓⲥⲧⲟⲥ : ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀Ⲡⲭ̅ⲥ̅ : ⲡⲓⲗⲟⲅⲟⲥ ⲛ̀ⲧⲉ Ⲫ̀ⲓⲱⲧ : Ⲡⲉⲛⲛⲟⲩϯ ⲁ̀ⲗⲏⲑⲱⲥ.\nⲚ̀ⲧⲉⲛⲉⲣⲉⲩⲫⲏⲙⲓⲛ : ⲙ̀ⲡⲓⲛⲓϣϯ ⲙ̀ⲫⲱⲥⲧⲏⲣ : ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ Ϣⲉⲛⲟⲩϯ : ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ.",
+     "ar": "التفسير: نحن المؤمنين نسجد للمسيح. كلمة الآب إلهنا بالحقيقة. ونمدح هذا الكوكب العظيم. الذي هو شنوده الشهيد القديس. هذا كان من مدينة البهنسا. فسعي به أنه مسيحي. فأرسل خلفه مكسيموس الأمير المندوب من جهة دقلاديانوس. فسأله عن معتقده فاعترف بالمسيح يسوع. فأمر الوالي أن يضرب بمطارق كبيرة إلي أن تهرأ لحم جسمه علي الأرض. وجري دمه فجروه برجله. وطرحوه في سجن مظلم. منتن الرائحة رديء فظهر له الملاك ميخائيل. وقواه وأبرأ جراحاته. وقال له تقوي لأن المسيح كائن معك حتى تنال الإكليل الغير بالي في السموات. فقال المتولي للجند أبصروا إن كان مات. اطرحوه إلي الكيمان. ولما وجدوا جسمه صحيحًا. فعذبوه بكل نوع من العذاب. ومن بعد ذلك لعبوا عليه بالسيوف. وقطعوه قطعًا. فنال إكليل المجد إلي الأبد. بصلوات هذا الشهيد. يا رب أغفر لنا خطايانا .",
+     "fr": "Nous, les croyants, nous nous prosternons devant le Christ, Verbe du Père, notre Dieu en vérité, et nous célébrons ce grand astre, saint Chenouda le martyr.\nIl était de la ville de Bahnasa. On le dénonça comme chrétien, et Maxime, le prince délégué par Dioclétien, le fit chercher. Il l'interrogea sur sa croyance, et il confessa le Christ Jésus. Le gouverneur ordonna qu'on le frappe avec de grands marteaux, jusqu'à ce que la chair de son corps tombe en lambeaux à terre. Son sang coulait ; on le traîna par le pied et on le jeta dans une prison obscure, fétide et mauvaise. L'ange Michel lui apparut, le fortifia, guérit ses blessures et lui dit : « Sois fort, car le Christ est avec toi, jusqu'à ce que tu reçoives la couronne incorruptible dans les cieux. »\nLe magistrat dit aux soldats : « Voyez s'il est mort ; jetez-le sur les tas d'ordures. » Lorsqu'ils trouvèrent son corps intact, ils le torturèrent de toutes sortes de tourments ; après cela, ils s'acharnèrent sur lui avec les épées et le mirent en pièces. Il reçut la couronne de gloire pour toujours.\nPar les prières de ce martyr, Seigneur, pardonne-nous nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲪ̀ⲙⲟⲩ ⲅⲁⲣ ⲛ̀ⲧⲉ ⲛⲏⲉⲑⲟⲩⲁⲃ : ϥⲧⲁⲓⲏⲟⲩⲧ ⲙ̀ⲡⲉⲙⲑⲟ ⲙ̀Ⲡ̅ⲟ̅ⲥ̅ : ⲕⲁⲧⲁ ⲫ̀ⲣⲏϯ ⲉ̀ⲧⲁϥϫⲟⲥ : ⲛ̀ϫⲉ ⲡⲓⲉ̀ⲣⲟⲩⲯⲁⲗⲧⲏⲥ Ⲇⲁⲩⲓⲇ.\nⲀ̀ⲗⲏⲑⲱⲥ ⲁϥϫⲱⲕ ⲉ̀ⲃⲟⲗ : ⲛ̀ϫⲉ ⲡⲁⲓ ⲥⲁϫⲓ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲕ : ⲱ̀ ⲡⲓⲁ̀ⲑⲗⲟⲫⲟⲣⲟⲥ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ : ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲥⲉⲛⲟⲩⲑⲓⲟⲥ.",
+     "ar": "التفسير: موت القديسين كريم أمام الرب. كما قال المرتل داود بالحقيقة قد كمل هذا القول عليك. أيها الشهيد المجاهد القديس شنوده. وموتك ليس هو موت بل حياة أبدية. لأنك تنعمت في أورشليم السمائية أصغوا أيها الأخوة لقول هذا الرجل البار. لما سأله المنافقون قائلين تؤمن بمن من الآلهة. فقال جهرًا أنا أؤمن بيسوع المسيح ابن الله. مهما أردت اصنعه بي. كل نفوس القديسين من الرسل والشهداء. ومعلمي الكنيسة خرجوا كلهم للقائك. ودمك الطاهر المسفوك يعج أمام الرب، مثل دم هابيل البار علي هذا الجيل، من يقدر أن ينطق بكرامتك والمجد الذي نلته،الإكليل الغير الفاسد الموضوع علي رأسك، لأنك مت عن المسيح. مثل الرسل والشهداء المختارين الذين كملوا قبلك.\n+ وفي هذا اليوم المقدس، نال الإكليل الغير مضمحل. هؤلاء الشهداء القديسين.والأباء الأساقفة معًا. القديس أوخانيوس، واغانوروس والينديوس. المحاربين جيدًا وغلبوا في الجهاد. هؤلاء الذين رجموا من الملوك الكفرة. من أجل اسم المسيح حتى أكملوا جهادهم.أطلبوا من الرب عنا. يا سادتي الشهداء ليصنع معنا رحمة كعظيم رحمته.",
+     "fr": "« Elle a du prix aux yeux de l'Éternel, la mort de ceux qui l'aiment » (Ps 116, 15), comme l'a dit David le psalmiste. En vérité, cette parole s'est accomplie en toi, ô martyr combattant, saint Chenouda : ta mort n'est pas une mort, mais la vie éternelle, car tu as joui des délices de la Jérusalem céleste.\nPrêtez l'oreille, mes frères, à la parole de cet homme juste. Lorsque les impies l'interrogèrent, disant : « En quel dieu crois-tu ? », il dit ouvertement : « Je crois en Jésus-Christ, le Fils de Dieu ; fais-moi ce que tu voudras. »\nToutes les âmes des saints, apôtres, martyrs et docteurs de l'Église, sont sorties à ta rencontre. Ton sang pur répandu crie devant le Seigneur, comme le sang d'Abel le juste, contre cette génération. Qui pourra dire ton honneur, la gloire que tu as reçue, la couronne incorruptible posée sur ta tête ? Car tu es mort pour le Christ, comme les apôtres et les martyrs élus qui ont achevé leur course avant toi.\nEn ce jour saint ont reçu la couronne qui ne se flétrit pas ces saints martyrs, qui étaient aussi pères évêques : saint Eugène, Agathodore et Elpide, qui combattirent vaillamment et vainquirent dans la lutte, eux qui furent lapidés par les rois infidèles pour le nom du Christ, jusqu'à ce qu'ils achèvent leur combat. Demandez au Seigneur pour nous, ô mes seigneurs les martyrs, afin qu'il nous fasse miséricorde selon sa grande miséricorde."
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "title": {
+    "fr": "Départ de sainte Sarah, la moniale",
+    "ar": "نياحة القديسة ساره الراهبة"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nϬⲓⲙⲱⲓⲧ ⲛⲏⲓ Ⲡⲁⲛⲟⲩϯ : ϧⲉⲛ ⲫ̀ⲙⲱⲓⲧ ⲉϥⲣⲁⲛⲁⲕ : ϩⲓⲛⲁ ⲛ̀ⲧⲁⲉ̀ⲡⲉⲛⲟⲩ : ⲛ̀ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲁⲕ.\nⲚ̀ϩⲟⲩⲟ̀ ⲇⲉ ⲙⲁⲗⲗⲟⲛ : ⲑⲏⲉⲑⲟⲩⲁⲃ ⲙ̀ⲡⲓⲥⲧⲏ : ϯⲁ̀ⲅⲓⲁ̀ Ⲥⲁⲣⲣⲁ : ϯⲙⲟⲛⲁⲭⲏ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ.",
+     "ar": "التفسير: اهدني يا رب إلى سبل مرضاتك. لكيما أمدح قديسيك. ولا سيما بالأكثر الطاهرة المؤمنة القديسة سارة الراهبة العذراء. هذه كانت إبنة اناس نصاري. من صعيد مصر، مرضيين لله. فأدباها بقراءة الكتب المقدسة. وأقوال الأباء الرهبان المحيية. وكانت مشتاقة للشكل المقدس الذي للرهبان وفي البتولية. فذهبت إلى إحدي ديارات الراهبات العذاري وسكنت به. ولما لبست فيه الأسكيم المقدس ⲥⲭⲏⲙⲁ الذي للرهبنة، والثياب الطاهرة. ارتفعت جدًا في النسكيات، والصوم الكثير والصلوات. وكانت تعظ سائر العذاري، بتعاليمها المحيية الروحانية. وكان مسكنها يشرف علي النهر. وأقامت ستين سنة لم تتطلع لنظره. ولما أراد الله أن يريحها من اتعاب هذا الجسد الثقيل. نقلها إلى ملكوت السموات، وإلى الخيرات الدائمة إلي الأبد. بصلوات هذه القديسة يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Conduis-moi, Seigneur, dans les sentiers de ton bon plaisir, afin que je loue tes saints, et surtout la pure, la croyante, sainte Sarah, moniale et vierge.\nElle était fille de parents chrétiens de Haute-Égypte, agréables à Dieu, qui l'éduquèrent dans la lecture des saintes Écritures et des paroles vivifiantes des pères moines. Elle désirait l'habit saint des moines et la virginité. Elle se rendit dans l'un des monastères de vierges moniales et y habita. Lorsqu'elle y eut revêtu le saint <i>schème</i> (ⲥⲭⲏⲙⲁ) de la vie monastique et les vêtements purs, elle s'éleva grandement dans les ascèses, les longs jeûnes et les prières, et elle exhortait toutes les vierges par ses enseignements spirituels et vivifiants. Sa demeure donnait sur le fleuve, et elle resta soixante ans sans lever les yeux pour le regarder.\nLorsque Dieu voulut la faire reposer des peines de ce corps pesant, il la transporta au royaume des cieux, vers les biens qui demeurent éternellement. Par les prières de cette sainte, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲘⲁⲫ̀ⲟⲩⲱⲓⲛⲓ ⲙ̀ⲡⲁⲛⲟⲩⲥ : ⲛⲉⲙ ⲡⲁⲡ̀ⲛⲉⲩⲙⲁ ⲛⲉⲙ ⲡⲁϩⲏⲧ : ϩⲓⲧⲉⲛ Ⲡⲉⲕⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ : ⲱ̀ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ Ⲡⲁⲛⲟⲩϯ.\nϨⲓⲛⲁ ⲛ̀ⲧⲁⲉⲣⲉⲩⲫⲏⲙⲓⲛ : ⲛ̀ⲧⲁⲓⲡⲁⲣⲑⲉⲛⲟⲥ ⲛ̀ⲥⲉⲙⲛⲉ : ϯϣⲉⲗⲉⲧ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅ : ⲉ̀ⲧⲉ Ⲥⲁⲣⲣⲁ ϯⲙⲟⲛⲁⲭⲏ.\nⲐⲏⲉ̀ⲧⲁⲥϣⲟⲩⲱϥ ⲙ̀ⲡⲉⲥⲥⲱⲙⲁ : ϧⲉⲛ ϩⲁⲛⲁ̀ⲥⲕⲩⲥⲓⲥ ⲉⲩϩⲟⲥⲓ : ⲛⲉⲙ ϩⲁⲛϣ̀ⲗⲏⲗ ⲛⲉⲙ ϩⲁⲛⲛⲏⲥⲧⲓⲁ̀ : ⲛⲉⲙ ϩⲁⲛⲣⲱⲓⲥ ⲛ̀ⲁⲧⲏⲡⲓ ⲙ̀ⲙⲱⲟⲩ.",
+     "ar": "التفسير: أضيء عقلي وروحي وقلبي. بروحك القدوس يا يسوع المسيح إلهي. لكي أمدح هذه العذراء العفيفة. عروس المسيح سارة الراهبة. هذه التي جففت جسدها بنسكيات تعبة.وصلوات وأصوام وأيضًا أسهار لا تحصي. وبهذا سحقت الشيطان وأبالسته الأردياء. بقوة المسيح الفعالة فيها. كل الناس الذين نظروا إلي جهادها الطاهر. والذين لم ينظروا بل سمعوا من أجلها. صار فيهم شوق وأمانة بغير ذي قلبين. في قداستها وسيرتها المقدسة.سليمان صاحب الأمثال يصرخ ويقول. إذا ما قيل بكرامة بار تبتهج الشعوب. بالحقيقة أنه من قبل فضيلتها فرحنا فرحًا روحانيًا. لأنها أحبت المسيح وصنعت إراداته، من يقدر أن يحصي العجائب والقوات التي صنعتها. لأن المسيح منحها موهبة أن تشفي كل الأمراض. فلهذا نقلها المسيح إلهنا إلى ملكوته. واعطاها خيرات لم ترها عين.\n+ وفي هذا اليوم الواحد. كان تذكار القديس. اللابس الجهاد أبا هلياس. هذا الذي نال إكليل شهادة الطاهر. وعيد مع كافة القديسين. بركاته تكون معنا. أطلب من الرب عنا. ليصنع معنا رحمة كعظيم رحمته.",
+     "fr": "Illumine mon intelligence, mon esprit et mon cœur par ton Esprit Saint, ô Jésus-Christ mon Dieu, afin que je loue cette vierge chaste, l'épouse du Christ, Sarah la moniale, qui a desséché son corps par des ascèses pénibles, des prières, des jeûnes et des veilles innombrables. Par là, elle a écrasé le diable et ses mauvais démons, par la puissance du Christ agissant en elle.\nTous ceux qui ont vu son pur combat, et ceux qui ne l'ont pas vu mais ont entendu parler d'elle, ont été remplis de désir et d'une foi sans partage envers sa sainteté et sa sainte vie. Salomon, l'auteur des Proverbes, crie et dit : « Quand les justes se multiplient, le peuple est dans la joie » (Pr 29, 2). En vérité, nous nous sommes réjouis d'une joie spirituelle à cause de sa vertu, car elle a aimé le Christ et accompli ses volontés. Qui pourra dénombrer les merveilles et les prodiges qu'elle a accomplis ? Car le Christ lui accorda le don de guérir toutes les maladies. C'est pourquoi le Christ notre Dieu l'a transportée dans son royaume et lui a donné des biens que l'œil n'a point vus.\nEn ce même jour est la mémoire du saint revêtu du combat, Abba Hélias, qui reçut la couronne du pur martyre et fête avec tous les saints. Que ses bénédictions soient avec nous. Demande au Seigneur pour nous, afin qu'il nous fasse miséricorde selon sa grande miséricorde."
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "title": {
+    "fr": "Départ d'Anba Khaël, patriarche d'Alexandrie",
+    "ar": "نياحة أنبا خائيل بطريرك الإسكندرية"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲚ̀ⲑⲟⲕ ⲟⲩⲙⲁⲕⲁⲣⲓⲟⲥ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲭⲁⲏⲗ : ⲡⲓⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ : ⲛ̀Ⲁ̀ⲗⲉⲝⲁⲛⲇⲣⲓⲁ̀.\nⲞⲩⲛⲓϣϯ ⲉ̀ⲙⲁϣⲱ : ⲡⲉ ⲡⲉⲕⲁ̀ⲅⲱⲛ ⲉⲑⲟⲩⲁⲃ : ⲱ̀ ⲡⲓⲙⲁⲛⲉ̀ⲥⲱⲟⲩ : ⲛ̀ⲧⲉ ⲛⲓⲡⲓⲥⲧⲟⲥ.",
+     "ar": "التفسير: أنت طوباوي يا أبانا أنبا خائيل، رئيس كهنة الإسكندرية. عظيم هو جهادك الطاهر. أيها الراعي الذي للمؤمنين. أنت كنت راهبًا في كنيسة أبي مقار اللابس الروح.يا للأتعاب والعبادات التي صنعتها في ذلك الموضع. ولما أراد المسيح أن يقيمك رئيس كهنة علي كنيسته. وقعت عليك التزكية من الله ومن البشر مثل متياس. فرعيت قطيع يسوع المسيح الناطق بطهارة قلبك. وأتت عليك من قبل المخالفين اضطهادات وشدائد وأنهم ضربوك دفعات كثيرة وأرادوا أن ينزعوا رأسك بحد السيف، لكن المسيح صار لك ناصرًا وحفظك من كل شر. إذ كنت صابرًا بعظم فرح، علي كل التجارب التي أتت عليك. وأن المسيح إلهنا أراد ان يريحك ونقلك إليه إلي مظاله الأبدية. بصلوات هذا الأب يا رب اغفر لنا خطايانا.",
+     "fr": "Bienheureux es-tu, ô notre père Anba Khaël, grand prêtre d'Alexandrie. Grand est ton pur combat, ô pasteur des croyants. Tu étais moine dans l'église de saint Macaire, revêtu de l'Esprit : que de peines et de dévotions tu as accomplies en ce lieu !\nLorsque le Christ voulut t'établir grand prêtre sur son Église, le suffrage de Dieu et des hommes tomba sur toi, comme sur Matthias. Tu as fait paître le troupeau doué de raison de Jésus-Christ dans la pureté de ton cœur. Des persécutions et des tribulations te vinrent de la part des transgresseurs : ils te frappèrent bien des fois et voulurent te trancher la tête au fil de l'épée ; mais le Christ fut ton défenseur et te garda de tout mal, car tu supportais avec une grande joie toutes les épreuves qui te survenaient. Le Christ notre Dieu voulut te faire reposer et te transporta auprès de lui, dans ses tentes éternelles.\nPar les prières de ce père, Seigneur, pardonne-nous nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲰ̀ ⲡⲓⲥ̀ⲧⲩⲗⲗⲟⲥ ⲉⲧⲧⲁϫⲣⲏⲟⲩⲧ : ⲱ̀ ⲡⲓⲓⲥⲣⲁⲏⲗⲓⲧⲏⲥ ⲛ̀ⲧⲁⲫ̀ⲙⲏⲓ : ⲛ̀ⲧⲉ ⲡⲓⲛⲓϣϯ ⲛ̀ⲟⲩⲣⲟ Ⲡⲭ̅ⲥ̅ : ⲁⲃⲃⲁ Ⲭⲁⲏⲗ ⲡⲓⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ.\nⲞⲩⲛⲟⲩⲛⲓ ⲛ̀ϯϩⲩⲡⲟⲙⲟⲛⲏ : ⲧ̀ϩⲉⲗⲡⲓⲥ ⲁⲥϭⲓⲙⲱⲓⲧ ϧⲁ ϫⲱⲕ : ϣⲁ ⲧⲉⲕⲉⲣⲡⲉⲙⲡ̀ϣⲁ ⲙ̀ⲡⲁⲓⲛⲓϣϯ ⲛ̀ⲧⲁⲓⲟ̀ : ϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ̀ ⲛⲉⲙ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ.",
+     "ar": "التفسير: أيها العمود الثابت والاسرائيلي بالحقيقة. الذي للملك العظيم. يا أنبا خائيل رئيس الكهنة أصل الصبر والرجاء قد أرشداك، حتى استحققت هذه الكرامة العظيمة في السموات وعلي الأرض. حسنًا أشرق لنا اليوم تذكارك المكرم أيها المبارك بالحقيقة. أبانا القديس أنبا خائيل. كل أحد يتعجب من أبينا البطريرك البتول في جسده الطاهر بنفسه. هذا الذي رفض الزمنيات وتركها عنه من أجل المسيح. ونسي اللذات وكل مجد هذا العالم. ثم أنه صار مع المسيح في كورة الأحياء. وعيد معه في ملكوته الباقية إلي الأبد. انظروا إلي هذا الراعي الذي طلب مخلصنا بالصوم والصلاة والنسك المرتفع. وجميع الخدام المقدسة خدم الله بها. هذا الكوكب المضيء أنبا خائيل البطريرك. المجاهد الغالب. والمحارب جيدًا علي الامانة المقدسة. وكنيسة المسيح فوهب له المسيح كرسي مقدس لا ينطق بكرامته. في ملكوته التي لا تفني. وتوجه عوض أتعابه بأكاليل غير ذابلة. ينبثق منها بروق نور. فلهذا نطلب إليك أيها الكوكب المضيء. اسأل الرب عنا. ليغفر لنا خطايانا.",
+     "fr": "Ô colonne inébranlable, véritable Israélite du grand Roi, Anba Khaël le grand prêtre ! La racine de la patience et l'espérance t'ont guidé, jusqu'à ce que tu sois jugé digne de ce grand honneur dans les cieux et sur la terre. Ta mémoire vénérable a heureusement brillé pour nous aujourd'hui, ô vraiment béni, notre saint père Anba Khaël.\nChacun admire notre père le patriarche, vierge en son corps et pur en son âme, qui a rejeté les choses du temps et les a abandonnées pour le Christ, et a oublié les plaisirs et toute la gloire de ce monde. Puis il est entré avec le Christ dans la terre des vivants et fête avec lui dans son royaume qui demeure éternellement.\nRegardez ce pasteur qui a cherché notre Sauveur par le jeûne, la prière et une ascèse élevée, et qui a servi Dieu par tous les saints services : cet astre brillant, Anba Khaël le patriarche, le combattant victorieux, qui a bien lutté pour la sainte foi et pour l'Église du Christ. Le Christ lui a donné un siège saint, d'un honneur ineffable, dans son royaume impérissable, et l'a couronné, en échange de ses peines, de couronnes qui ne se flétrissent pas, d'où jaillissent des éclairs de lumière.\nC'est pourquoi nous te supplions, ô astre brillant : prie le Seigneur pour nous, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "title": {
+    "fr": "Départ de Lazare, l'évêque, l'ami du Seigneur",
+    "ar": "نياحة العازر الأسقف حبيب الرب"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀ̀ⲙⲱⲓⲛⲓ ⲛⲓⲡⲓⲥⲧⲟⲥ : ⲛⲓⲟⲣⲑⲟⲇⲟⲝⲟⲥ : ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀Ⲡⲉⲛⲛⲟⲩϯ : Ⲡⲉⲛⲟⲩⲣⲟ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅.\nⲞⲩⲟϩ ⲛ̀ⲧⲉⲛϯⲧⲁⲓⲟ̀ : ⲙ̀ⲡⲁⲓⲣⲱⲙⲓ ⲛ̀ⲑ̀ⲙⲏⲓ : ⲉ̀ⲧⲉ Ⲗⲁⲍⲁⲣⲟⲥ : ⲫⲏⲉ̀ⲧⲁ Ⲡⲭ̅ⲥ̅ ⲧⲟⲩⲛⲟⲥϥ.",
+     "ar": "التفسير: تعالوا أيها المؤمنون الأرثوذكسيين ، لنسبح إلهنا وملكنا يسوع المسيح، ونكرم هذا الإنسان البار. العازر الذي أقامه المسيح. السلام لعازر حبيب المسيح. الذي دمعت عيناه علي قبره. السلام لعازر الذي قال المسيح عنه لرسله أن لعازر حبيبنا. السلام لعازر الذي يسوع المسيح أحبه وأخواته كما هو مكتوب السلام لعازر الذي استحق الأسقفية والروح القدس. أحببت الطهارة منذ صغرك، مثل يوحنا حبيب المسيح. أحببت سيرة الملائكة. فمنحك المسيح سلطانه، لكي تربط وتحل، لترعي قطيعه المقدس الناطق. ونلت أتعابًا كثيرة. نسكيات لا يقدر بشري أن ينطق بها. وآياتا عظيمة وعجائبًا كثيرة صنعها الرب علي يديك. وتنيحت في شيخوخة حسنة. ومضيت إلي المسيح الذي أحببته. بصلوات العازر الأسقف. يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Venez, ô croyants orthodoxes, louons notre Dieu et notre Roi Jésus-Christ, et honorons cet homme juste, Lazare, que le Christ a ressuscité.\nSalut à Lazare, l'ami du Christ, sur le tombeau duquel ses yeux ont versé des larmes. Salut à Lazare, dont le Christ a dit à ses apôtres : « Lazare, notre ami » (Jn 11, 11). Salut à Lazare, que Jésus-Christ aimait, ainsi que ses sœurs, comme il est écrit : « Or, Jésus aimait Marthe, et sa sœur, et Lazare » (Jn 11, 5). Salut à Lazare, qui a été jugé digne de l'épiscopat et de l'Esprit Saint.\nTu as aimé la pureté dès ton enfance, comme Jean, le bien-aimé du Christ ; tu as aimé la vie des anges. Le Christ t'a donné son pouvoir, pour lier et délier, afin que tu fasses paître son saint troupeau doué de raison. Tu as enduré bien des peines et des ascèses qu'aucun homme ne saurait dire, et le Seigneur a accompli par tes mains de grands signes et de nombreuses merveilles. Tu t'es endormi dans le Seigneur dans une belle vieillesse et tu t'en es allé vers le Christ que tu as aimé.\nPar les prières de Lazare l'évêque, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀϥϯⲟⲩⲛⲟϥ ⲛ̀ⲛⲉⲛⲯⲩⲭⲏ : ⲛ̀ϫⲉ ⲡⲉⲕⲉⲣⲫ̀ⲙⲉⲩⲓ̀ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ : ⲱ̀ ⲡⲓⲛⲓϣϯ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ : Ⲗⲁⲍⲁⲣⲟⲥ ⲡⲓϣ̀ⲫⲏⲣ ⲙ̀Ⲡ̅ⲟ̅ⲥ̅.\nϮⲛⲁⲱϣ ⲉ̀ⲃⲟⲗ ⲛⲉⲙ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ : ϫⲉ ⲁⲕϭⲓⲙⲱⲓⲧ ⲙ̀ⲡⲉⲕⲗⲁⲟⲥ : ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ϩⲁⲛⲉ̀ⲥⲱⲟⲩ : ϧⲉⲛ ⲧ̀ϫⲓϫ ⲙ̀Ⲙⲱⲩ̀ⲥⲏⲥ ⲛⲉⲙ Ⲁ̀ⲁⲣⲱⲛ.",
+     "ar": "التفسير: تذكارك المكرم أعطي فرحًا لنفوسنا.أيها العظيم في الأساقفة. لعازر حبيب الرب. أنا أصرخ مع النبي، وأقول هديت شعبك كالخراف. بيد موسي وهرون.وأيضًا هديتهم. وأتيت بهم إلى جبلك المقدس هذا الذي اقتنيته يمينك. إلا الجبل الذي لأساس مدينتك. هذا الذي صلواتك الطاهرة، وعباداتك العظيمة، جعلوه يضيء علينا أفضل من الشمس. ربوات دفعات مضاعفة. لأن الشمس خادم يضيء بالنهار. وإذا ما أتي الليل، لا يكون لها أشعة. فأما نور فضائلك فيضيء علينا جدًا. ويلمع في قلوبنا في النهار والليل. وإن أردت ان أهتم بقول معجزاتك. والعجائب التي صنعتها.باسم يسوع المسيح فان الكلام يتسع جدًا، وأني ضعيف ولا أقدر أن أبلغ لكي أقص تطويباتك. ولو أني أكون مثل موسي واضع الناموس. لا أقدر أن أتكلم بكثرة عباداتك التي صنعتها في الخفاء. لولا أن الله أظهرها مجدًا لاسمه القدوس. ولكي يتعجب منك.\n+ وكان في هذا اليوم التذكار المكرم الذي لجرجس العابد لله. وبلانيوس الشهيد. والراعي العظيم. يوسف الأسقف. هؤلاء أكملوا جهادهم الطاهر. بركاتهم تكون معنا.اطلبوا من الرب عنا لكي ينعم لنا بغفران خطايانا.",
+     "fr": "Ta mémoire vénérable a donné la joie à nos âmes, ô grand parmi les évêques, Lazare, l'ami du Seigneur. Je crie avec le prophète et je dis : « Tu as conduit ton peuple comme un troupeau, par la main de Moïse et d'Aaron » (Ps 77, 21). Et encore tu les as conduits : « Il les amena vers sa frontière sainte, vers cette montagne que sa droite a acquise » (Ps 78, 54), qui n'est autre que la montagne du fondement de ta ville.\nElle, tes prières pures et tes grandes dévotions l'ont fait briller sur nous plus que le soleil, des myriades de fois. Car le soleil est un serviteur qui brille le jour, et quand vient la nuit, il n'a plus de rayons ; mais la lumière de tes vertus brille grandement sur nous et resplendit dans nos cœurs, jour et nuit.\nSi je voulais m'appliquer à dire tes miracles et les merveilles que tu as accomplies au nom de Jésus-Christ, la parole serait très longue ; je suis faible et je ne puis parvenir à raconter tes béatitudes. Même si j'étais comme Moïse le législateur, je ne pourrais dire la multitude des dévotions que tu as accomplies en secret, si Dieu ne les avait manifestées pour la gloire de son saint nom, et pour qu'on t'admire.\nEn ce jour était la mémoire vénérable de Georges, le serviteur de Dieu, de Balanios le martyr et du grand pasteur Joseph l'évêque : ils ont achevé leur pur combat. Que leurs bénédictions soient avec nous. Demandez au Seigneur pour nous, afin qu'il nous accorde le pardon de nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "title": {
+    "fr": "Martyre de saint Isidore, compagnon de Sana",
+    "ar": "استشهاد القديس ايسيذورس رفيق سنا"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲠⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲥⲓⲇⲱⲣⲟⲥ : ⲡⲓϫⲱⲣⲓ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ : ⲡⲓⲛⲓϣϯ ⲛ̀ⲇⲩⲛⲁⲧⲟⲥ : ⲛ̀ⲧⲉ ⲡ̀ⲟⲩⲣⲟ Ⲡⲭ̅ⲥ̅.\nⲚⲉⲙ Ⲥⲁⲛⲏ ⲡⲉϥⲥⲟⲛ : ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ : ⲁⲩϩⲓ ⲡ̀ϩⲟ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲥⲟⲩⲥⲛⲟⲩ : ⲁⲩϣⲱⲡ ⲛ̀ⲛⲓϣⲁⲉ̀ⲛⲉϩ.",
+     "ar": "التفسير: القديس ايسيذورس الشهيد القوي. الشجاع العظيم الذي للملك المسيح. وسنا أخيه بالروح. رفضا الزمنيات فنالا الأبديات وفي أحدي الليالي أبصروا في الرؤيا امرأة عذراء.ومعها أكاليل وهي تضعها علي رأسهما. ففرحا جدًا بهذا المنظر. وعلما حقًا ان المسيح قد دعاهما إلى الشهادة على اسمه القدوس. فتقدما إلى الوالي. وحلا منطقتيهما. وطرحاهما امامه. واعترفا معًا بالمسيح إلهنا أنه ابن الله مخلص العالم. فأمر المندوب أن يطرحوهما في السجن. وأن الرب أرسل اليهما ملاكه. وعزاهما من أتعابهما. وبعد هذا عذبوا هذين الشهيدين بكل نوع من العذاب. وطرحوا ايسيذورس في النار. وصديقه القديس سنا نزعت رأسه المقدسة وأكملا جهادهما بشجاعة. ونالا الإكليل الغير المضمحل في السموات. بصلوات هذين الشهيدين. يا رب اغفر لنا خطايانا.",
+     "fr": "Saint Isidore, le martyr puissant, le grand vaillant du Christ Roi, et Sana, son frère selon l'Esprit, rejetèrent les choses du temps et obtinrent les biens éternels. Une nuit, ils virent en vision une femme vierge qui portait des couronnes et les posait sur leurs têtes. Ils se réjouirent grandement de cette vision et surent en vérité que le Christ les avait appelés au martyre pour son saint nom.\nIls s'avancèrent vers le gouverneur, détachèrent leurs ceinturons, les jetèrent devant lui, et confessèrent ensemble le Christ notre Dieu, qu'il est le Fils de Dieu, le Sauveur du monde. Le délégué ordonna qu'on les jette en prison ; et le Seigneur leur envoya son ange, qui les consola de leurs peines. Après cela, on tortura ces deux martyrs de toutes sortes de tourments ; on jeta Isidore au feu, et l'on trancha la sainte tête de son ami, saint Sana. Ils achevèrent leur combat avec vaillance et reçurent la couronne qui ne se flétrit pas dans les cieux.\nPar les prières de ces deux martyrs, Seigneur, pardonne-nous nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲦⲟⲧⲉ ⲣⲱⲓ ⲛⲁϩⲓⲥⲓ ⲁⲛ : ⲁⲓϣⲁⲛⲉⲣⲉⲅⲕⲱⲙⲓⲁⲍⲓⲛ ⲙ̀ⲙⲱⲧⲉⲛ : ⲱ̀ ⲛⲓⲁⲑⲗⲏⲧⲏⲥ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ : Ⲓⲥⲓⲇⲱⲣⲟⲥ ⲛⲉⲙ Ⲥⲁⲛⲏ ⲡⲉϥϣ̀ⲫⲏⲣ.\nⲰ̀ ⲫⲏⲉ̀ⲧⲁⲩⲙⲉⲛⲣⲉ ⲡⲓⲧⲟⲩⲃⲟ : ⲛⲉⲙ ⲡ̀ⲥⲁⲓ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲓⲁ̀ : ⲓⲥϫⲉⲛ ⲡ̀ⲥ̀ⲛⲟⲩ ⲛ̀ⲧⲟⲩⲙⲉⲧⲕⲟⲩϫⲓ : ϣⲁ ⲛ̀ⲧⲟⲩϫⲱⲕ ⲙ̀ⲡⲟⲩⲁ̀ⲅⲱⲛ ⲉ̀ⲃⲟⲗ.",
+     "ar": "التفسير: حينئذ فمي لا يتعب إذا ما مدحتكما. أيها الشهيدان المجاهدان ايسيذورس وسنا صديقه . يا من أحببتما الطهارة وجمال البتولية. منذ زمان صغرهما إلى أن أكملا جهادهما. يا من وجدا في الزرع الذي زرعه الرب في حقله. وأخرج ثمرة مائة وستين وثلاثين. يا من أسلما نفسيهما للموت وجسديهما للنار. ونالا عذابًا عظيمًا لأجل ابن الله الحي. يا من صارا مع المسيح في كورة الأحياء. وعيدا معه في ملكوته الباقية إلى الأبد. تأملوا هذين الأخوين اللذين قررا مع بعضهما. ان يسفكا دمهما من أجل محبتهما في المسيح. فمن أجل هذا ألبسهما مخلصنا أكاليل المجد. ومنحهما الخيرات الباقية إلى الأبد. حسنًا أشرق لنا اليوم تذكاركما المكرم يا شهداء المسيح. ايسيذورس وسنا اخيه. يا من احتقروا كل مجد هذا العالم. وعظم افتخاره ولذاته الهالكة. من أجل محبة المسيح. ورجاء الخيرات التي أعدها للقديسين، الذين أرضوه منذ الدهر. من اجل هذا عيد معهما مخلصنا في ملكوته، مع القديسين الذين أرضوه. فلهذا نسألكم يا شهيدي المسيح الحجرين الزمرد والجوهر. ايسيذورس وسنا أخيه. أطلبوا من الرب عنا ليغفر لنا خطايانا.",
+     "fr": "Alors ma bouche ne se lasse pas quand je vous loue, ô martyrs combattants, Isidore et Sana son ami, vous qui avez aimé la pureté et la beauté de la virginité, depuis le temps de votre enfance jusqu'à l'achèvement de votre combat ; vous qui avez été trouvés dans la semence que le Seigneur a semée dans son champ et qui a produit du fruit, cent, soixante et trente ; vous qui avez livré vos âmes à la mort et vos corps au feu, et avez subi de grands tourments pour le Fils du Dieu vivant ; vous qui êtes entrés avec le Christ dans la terre des vivants et fêtez avec lui dans son royaume qui demeure éternellement.\nContemplez ces deux frères qui ont résolu ensemble de verser leur sang pour leur amour du Christ ; c'est pourquoi notre Sauveur les a revêtus de couronnes de gloire et leur a accordé les biens qui demeurent éternellement. Votre mémoire vénérable a heureusement brillé pour nous aujourd'hui, ô martyrs du Christ, Isidore et Sana son frère, vous qui avez méprisé toute la gloire de ce monde, la grandeur de son orgueil et ses plaisirs périssables, pour l'amour du Christ et l'espérance des biens qu'il a préparés pour les saints qui lui ont plu depuis toujours. C'est pourquoi notre Sauveur fête avec vous dans son royaume, avec les saints qui lui ont plu.\nC'est pourquoi nous vous en prions, ô martyrs du Christ, pierres d'émeraude et de perle, Isidore et Sana son frère : demandez au Seigneur pour nous, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "title": {
+    "fr": "Départ de saint Aristobule, disciple de Paul l'apôtre",
+    "ar": "نياحة القديس أرسطو تلميذ بولس الرسول"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀ̀ⲙⲱⲓⲛⲓ ⲙⲁⲣⲉⲛⲟⲩⲱϣⲧ : ⲛ̀ϯⲦ̀ⲣⲓⲁⲥ ⲉⲑⲟⲩⲁⲃ : ⲉ̀ⲧⲉ Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.\nⲘⲁⲣⲉⲛϩⲱⲥ ⲉ̀ⲣⲟϥ : ⲛ̀ⲧⲉⲛϯⲱ̀ⲟⲩ ⲙ̀ⲡⲉϥⲣⲁⲛ : ⲛⲉⲙ ⲡⲉϥⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : Ⲁ̀ⲣⲓⲥⲧⲱ ⲡⲓⲙⲁⲑⲏⲧⲏⲥ.",
+     "ar": "التفسير: تعالوا فلنسجد للثالوث المقدس. الآب والابن والروح القدس. فلنسبحه ونمجد اسمه. ورسوله أرسطو التلميذ. هذا الإنسان القديس اختاره الرب. من عدة السبعين تلميذًا الصغار. وأرسلهم قبل آلامه. ليكرزوا في كل مكان باسمه القدوس. فنال مع التلاميذ ما نالوه من الروح القدس المعزي. ثم أنه شارك في المشي مع التلاميذ. وخدمهم في البشري. ورد كثيرين إلي طريق الخلاص. ودخل بهم إلى الإيمان بالمسيح. وعمدهم باسم الثالوث. وعلمهم الوصايا الرسولية والقوانين. وأن الأباء الرسل جعلوه أسقفًا علي أحد المدن. تدعي ابراطاتيوس. فبشر فيها، وصنع آياتًا ومواهب الشفاء علي اسم المسيح. فرد كثيرين من اليهود واليونانيين إلي معرفة الحق. ورجمه الكفرة. وبعد ذلك أكمل جهاده وتنيح بسلام. بصلوات هذا الرسول يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Venez, prosternons-nous devant la sainte Trinité, le Père, le Fils et l'Esprit Saint ; louons-la et glorifions son nom, ainsi que son apôtre Aristobule le disciple.\nCet homme saint, le Seigneur l'a choisi parmi le nombre des soixante-dix petits disciples, qu'il envoya avant sa Passion prêcher partout en son saint nom. Il reçut avec les disciples ce qu'ils reçurent de l'Esprit Saint Consolateur ; puis il partagea la marche des disciples et les servit dans la prédication. Il ramena beaucoup de gens au chemin du salut, les fit entrer dans la foi au Christ, les baptisa au nom de la Trinité et leur enseigna les commandements et les canons apostoliques.\nLes pères apôtres le firent évêque d'une ville appelée Abratatios. Il y prêcha et accomplit des signes et des guérisons au nom du Christ ; il ramena beaucoup de Juifs et de Grecs à la connaissance de la vérité. Les infidèles le lapidèrent ; après cela, il acheva son combat et s'endormit en paix.\nPar les prières de cet apôtre, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲗⲏⲑⲱⲥ ϯⲟⲓ ⲛ̀ϣ̀ⲫⲏⲣⲓ : ⲟⲩⲟϩ ϥϣⲱⲙⲧ ⲛ̀ϫⲉ ⲡⲁⲛⲟⲩⲥ : ⲁⲓϣⲁⲛⲥⲁϫⲓ ⲉ̀ⲡⲉⲕⲧⲁⲓⲟ̀ : ⲱ̀ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ Ⲁ̀ⲣⲓⲥⲧⲱ.\nⲆⲁⲩⲓⲇ ⲡⲓⲉ̀ⲣⲟⲩⲯⲁⲗⲧⲏⲥ : ⲉⲣⲙⲁⲕⲁⲣⲓⲍⲓⲛ ⲙ̀ⲙⲟⲕ : ⲙ̀ⲡⲉⲙⲑⲟ ⲉ̀ⲃⲟⲗ ⲙ̀Ⲡ̅ⲟ̅ⲥ̅ : ⲱ̀ ⲫⲏⲉⲑⲟⲩⲁⲃ Ⲁ̀ⲣⲓⲥⲧⲱ.\nⲠⲉϫⲁϥ ϫⲉ ⲁⲕⲉⲣϣⲟⲣⲡ ⲉ̀ⲣⲟϥ : ϧⲉⲛ ⲛⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ : ⲁⲕⲭⲱ ϩⲓϫⲱϥ ⲛ̀ⲟⲩⲭ̀ⲗⲟⲙ : ⲉ̀ⲃⲟⲗϧⲉⲛ ⲟⲩⲱⲛⲓ ⲉϥⲧⲁⲓⲏⲟⲩⲧ.",
+     "ar": "التفسير: حقًا اني لمتعجب وعقلي متحير. إذا ما نطقت بكرامتك أيها الرسول أرسطو. لأن داود المرتل يغبطك. أمام الرب أيها القديس أرسطو. قال إنك ابتدأته ببركات صالحة. ووضعت عليه إكليلا من الجوهر الكريم. وطلب منك حياة فأعطيته طول الأيام إلي الأبد. لما كانوا يرجموك يا تلميذ المسيح. كنت تسبح الرب دائمًا بتسابيح روحانية. ورتلت مع داود قائلا: سبقت أن أري الرب عن يميني لكي لا أزل. ففرح قلبي وتهلل لساني. وجسدي حل علي الرجاء. وكان موت الصليب إكليلا علي رأسك. فكان المسيح يعزيك حتى أكملت جهادك.\n+ وفي هذا اليوم المقدس التذكار المقدس الذي للسبعة الشهداء الأطهار. الذين أكملوا شهادتهم. القديس الإسكندروس والكسندروس المصري. وأغابيوس من غزة. ونيمولادس من البنطس. والقديس ديوناسيوس من مدينة طرابلس وروميلس وبلسيوس كانا من قري مصر. هؤلاء الشهداء اتفقوا بالمحبة المسيحية. وصاروا شهداء ونالوا إكليل الغير مضمحل. أطلبوا من الرب عنا ليغفر لنا خطايانا.",
+     "fr": "En vérité, je suis dans l'admiration et mon esprit est confondu quand je parle de ton honneur, ô apôtre Aristobule. Car David le psalmiste te proclame bienheureux devant le Seigneur, ô saint Aristobule ; il a dit : « Car tu l'as prévenu par les bénédictions de ta grâce, tu as mis sur sa tête une couronne d'or pur. Il te demandait la vie, tu la lui as donnée, une vie longue pour toujours et à perpétuité » (Ps 21, 4-5).\nLorsqu'on te lapidait, ô disciple du Christ, tu louais sans cesse le Seigneur par des hymnes spirituelles, et tu chantais avec David, disant : « Je voyais constamment le Seigneur devant moi, parce qu'il est à ma droite, afin que je ne sois point ébranlé. Aussi mon cœur est dans la joie, et ma langue dans l'allégresse ; et même ma chair reposera avec espérance » (Ps 16, 8-9, cité en Ac 2, 25-26). La mort de la croix fut une couronne sur ta tête, et le Christ te consolait jusqu'à ce que tu eusses achevé ton combat.\nEn ce jour saint est la sainte mémoire des sept martyrs purs qui achevèrent leur martyre : saint Alexandre et Alexandre l'Égyptien, Agapios de Gaza, Timolaos du Pont, saint Denys de la ville de Tripoli, Romulus et Plésios, qui étaient de villages d'Égypte. Ces martyrs s'accordèrent dans la charité chrétienne, devinrent martyrs et reçurent la couronne qui ne se flétrit pas. Demandez au Seigneur pour nous, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "title": {
+    "fr": "Départ d'Anba Khaël, patriarche d'Alexandrie",
+    "ar": "نياحة الأنبا خائيل بطريرك الإسكندرية"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀϥⲉⲣⲟⲩⲱⲓⲛⲓ ⲉ̀ⲣⲟⲛ : ⲛ̀ϫⲉ ⲡⲉⲕⲉⲣⲫ̀ⲙⲉⲩⲓ̀ : ⲁⲃⲃⲁ Ⲭⲁⲏⲗ : ⲡⲓⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ.\nⲰ̀ ⲫⲏⲉ̀ⲧⲁ Ⲫ̀ϯ : ⲑⲱⲟⲩϯ ⲛ̀ϧ̀ⲣⲏⲓ ⲛ̀ϧⲏⲧϥ : ⲛ̀ϩⲁⲛⲙⲏϣ ⲛ̀ⲁ̀ⲣⲉⲧⲏ : ⲉⲩⲟⲩⲁⲃ ⲉⲩⲥⲱⲧⲡ.",
+     "ar": "التفسير: قد أضاء علينا تذكارك، يا أنبا خائيل البطريرك. يا من جمع الله فيه فضائل عظيمة مقدسة مختارة. وأن الشيطان حسد هذا البار. وأثار عليه ضيقات شتي. لكن المسيح إلهنا بالحقيقة. سحق رؤوسه تحت قدميه. قد كمل عليك يا أبانا القديس. قول داود في المزمور. قال كثيرة هي ضيقات القديسين. ومن جميعها ينجيهم الله. الله الآب يحفظ عظامهم. وواحدة منها لا تتلف. بالحقيقة أن المسيح حرس أبوتك. من كل أعمال المجرب. وسحق كل فخاخه المنصوبة. التي أشاعها ذلك الأسقف الرديء. وقد صرت حقًا بعظم صبرك. مثل حجر المغنطيس المختار. وسمعت الصوت القائل. حسنًا أتيت أيها العبد المؤتمن. كما صرت أمينًا في القليل أدخل إلى فرح سيدك. بصلوات هذا الأب البطريرك. يا رب أنعم لنا بغفران خطايانا.\nوفيه أقام الرب العازر الصديق من القبر",
+     "fr": "Ta mémoire a brillé sur nous, ô Anba Khaël le patriarche, toi en qui Dieu a rassemblé de grandes vertus, saintes et choisies. Le diable porta envie à ce juste et suscita contre lui toutes sortes de tribulations ; mais le Christ, notre Dieu en vérité, écrasa ses têtes sous ses pieds.\nEn toi s'est accomplie, ô notre saint père, la parole de David dans le psaume : « Le malheur atteint souvent le juste, mais l'Éternel l'en délivre toujours. Il garde tous ses os, aucun d'eux n'est brisé » (Ps 34, 20-21).\nEn vérité, le Christ a gardé ta paternité de toutes les œuvres du tentateur et a brisé tous les pièges qu'il avait tendus, que répandit cet évêque méchant. Tu es devenu en vérité, par la grandeur de ta patience, comme la pierre d'aimant choisie, et tu as entendu la voix qui dit : « C'est bien, […] fidèle serviteur ; tu as été fidèle en peu de chose, […] entre dans la joie de ton maître » (Mt 25, 21).\nPar les prières de ce père patriarche, Seigneur, accorde-nous le pardon de nos péchés.\n<i>En ce jour, le Seigneur ressuscita du tombeau Lazare le juste.</i>"
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲦⲉⲛⲟⲩⲱϣⲧ ⲙ̀Ⲫ̀ⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲛⲉⲙ Ⲡⲉϥϣⲏⲣⲓ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ : Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲟ̀ⲙⲟⲟⲩⲥⲓⲟⲥ.\nⲀϥⲟⲩⲱⲣⲡ ⲉ̀ⲃⲟⲗ ⲙ̀ⲡⲉϥⲗⲟⲅⲟⲥ : ⲡⲓⲉ̀ⲃⲟⲗϧⲉⲛ ⲧⲉϥⲟⲩⲥⲓⲁ̀ : ⲁϥϭⲓⲥⲁⲣⲝ ϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ : ϣⲁ ⲛ̀ⲧⲉϥⲥⲟⲧⲧⲉⲛ ϧⲉⲛ ⲛⲉⲛⲛⲟⲃⲓ.",
+     "ar": "التفسير: نسجد للأب الصالح. وابنه يسوع المسيح. والروح المعزي. الثالوث المقدس المساوي. الذي أرسل كلمته الذي من جوهره. وأخذ جسدًا من العذراء، حتى خلصنا من خطايانا. وولد علي الأرض إله متأنس. لم يفارق اللاهوت الناسوت لحظة ولا طرفة عين. وبصلاحه ورحمته ذات الغني، جذب إلي معرفته كل البشرية. بالآيات والعجائب. يوحنا الإنجيلي البتول في التلاميذ. كرز ببوق الإنجيل. قال ان الرب يسوع جاء إلي بيت عنيا قرية مرثا ومريم أختها، وكان لهؤلاء أخ حي يسمي لعازر. قد مات ودفن،وكان ذلك اليوم اليوم الرابع منذ مات ويسوع المسيح كان يحبهم، من أجل أعمالهم الصالحة. فقال لتلاميذه أمضوا بنا، لأن لعازر مات، وكان جمع من اليهود هناك. أقبلوا لكي يعزوا مريم ومرثا في أخيهما. وأن الرب يسوع جاء إلي القبر، وتبعه تلاميذه. وصرخ قائلا لعازر هلم خارجًا. فخرج الميت أمام كل أحد. مربوط يديه ورجليه ووجهه ملفوف بعمامة، وأن الجموع آمنوا بالمسيح.وأيضًا التلاميذ، أنه ابن الله الحي المحيي للأموات. أطلب من الرب عنا. أيها الراعي المؤتمن. لعازر حبيب الرب. ليغفر لنا خطايانا.",
+     "fr": "Nous nous prosternons devant le Père bon, son Fils Jésus-Christ et l'Esprit Consolateur, la sainte Trinité égale, qui a envoyé son Verbe, issu de sa substance. Il a pris chair de la Vierge pour nous sauver de nos péchés, et il est né sur la terre, Dieu fait homme ; sa divinité ne s'est pas séparée de son humanité un seul instant ni un clin d'œil. Par sa bonté et sa riche miséricorde, il a attiré toute l'humanité à sa connaissance par les signes et les merveilles.\nJean l'évangéliste, le vierge parmi les disciples, a proclamé avec la trompette de l'Évangile que le Seigneur Jésus vint à Béthanie, le village de Marthe et de Marie sa sœur. Elles avaient un frère vivant nommé Lazare ; il mourut et fut enseveli, et ce jour-là était le quatrième depuis sa mort. Jésus-Christ les aimait à cause de leurs bonnes œuvres. Il dit à ses disciples : « Allons […], Lazare est mort ». Une foule de Juifs était là, venue consoler Marie et Marthe au sujet de leur frère.\nLe Seigneur Jésus vint au tombeau, suivi de ses disciples, et il cria : « Lazare, sors ! » (Jn 11, 43). Et le mort sortit devant tous, les mains et les pieds liés, le visage enveloppé d'un linge. Les foules crurent au Christ, et les disciples aussi, qu'il est le Fils du Dieu vivant, qui donne la vie aux morts.\nDemande au Seigneur pour nous, ô pasteur fidèle, Lazare, ami du Seigneur, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 21,
+   "title": {
+    "fr": "Mémoire mensuelle de la sainte Vierge Marie",
+    "ar": "تذكار القديسة العذراء مريم من كل شهر"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲎ̀ⲥⲁⲏ̀ⲁⲥ ⲙⲉⲛ : ⲫⲁ ⲡⲓⲛⲓϣϯ ⲛ̀ϧ̀ⲣⲱⲟⲩ : ⲉϥⲑⲉⲗⲏⲗ ⲉϥⲣⲁϣⲓ : ⲉⲑⲃⲉ ⲡ̀ⲧⲁⲓⲟ̀ ⲙ̀Ⲙⲁⲣⲓⲁ̀.\nⲎ̀ⲇⲉⲟⲥ ⲓⲥ ϯⲥ̀ⲙⲏ : ⲛ̀ⲧⲉ ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ : ⲧⲟⲙⲓ ⲉ̀ⲡⲉⲧⲁⲓⲟ̀ : ϯϭ̀ⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ.\n(Devant l'icône de la Vierge :)\nⲬⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀ : ϯⲙⲟⲩⲙⲓ ⲉⲑⲟⲩⲁⲃ : ⲉ̀ⲧⲁⲥⲓ̀ ϧⲉⲛ Ⲉ̀ⲇⲉⲙ : ⲉ̀ⲡⲓⲡⲁⲣⲁⲇⲓⲥⲟⲥ.\nⲬⲉⲣⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ : ⲉ̀ⲧⲁⲥϥⲁⲓ ϧⲁ Ⲡⲉⲛⲥⲱⲧⲏⲣ : ϣⲁ ⲛ̀ⲧⲉϥⲥⲱϯ ⲙ̀ⲙⲟⲛ : ⲉ̀ⲃⲟⲗϧⲉⲛ ⲛⲉⲛⲛⲟⲃⲓ.\nⲬⲉⲣⲉ ⲑⲏⲉ̀ⲧⲁⲥⲫⲓⲣⲓ : ⲙ̀ⲡⲓϣⲏⲛ ⲛ̀ⲧⲉ ⲡ̀ⲱⲛϧ : ⲉ̀ⲣⲉ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲧⲏⲣⲟⲩ : ⲱⲛϧ ϧⲉⲛ ⲡⲉϥⲟⲩⲧⲁϩ.\nⲬⲉⲣⲉ ⲑⲏⲉ̀ⲧⲁⲥⲉⲣⲟⲩⲱⲓⲛⲓ : ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ : ϫⲉ ⲁ̀ⲣⲉϥⲁⲓ ϧⲁ ⲡⲓⲟⲩⲱⲓⲛⲓ : ⲛ̀ⲁⲧϣ̀ϧⲱⲛⲧ ⲉ̀ⲣⲟϥ.\nⲬⲉⲣⲉ ⲡⲓⲕⲏⲡⲟⲥ : ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ : ⲉ̀ⲧⲉ ⲛⲉϥⲕ̀ⲗⲁⲇⲟⲥ : ⲁⲩϯ ⲙ̀ⲡⲱⲛϧ ⲛ̀ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ.\nⲬⲉⲣⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ : ⲡ̀ϣⲟⲩϣⲟⲩ ⲛ̀ⲛⲓⲁ̀ⲅⲅⲉⲗⲟⲥ : ⲭⲉⲣⲉ ⲡⲓⲛⲩⲙⲫⲱⲛ : ⲛ̀ⲧⲉ ⲡⲓⲛⲩⲙⲫⲓⲟⲥ.",
+     "ar": "التفسير: أما أشعياء صاحب الصوت العظيم. فيتهلل ويفرح من أجل كرامة مريم. ها هوذا الصوت النبوي يليق بكرامتك أيتها الحمامة الحسنة. هوذا أساسات صهيون الجديدة، مرصعة بالحجارة الكريمة والجوهر ، لأن إيل هو الله. ويسوع اسمه. هذا الذي جاء وحل في بطن مريم، كل هدوء وطهر أعطي لمريم. لأن الله أحبها. كل صبر وكل فضيلة، قد أكملتها أيتها العذراء الحكيمة، كل المدبرون والعلماء المختارين. افتخروا بك، يا مريم العذراء لأن ثمانية أنفس خلصتهم السفينة في زمان نوح، والآن صارت العذراء، سفينة ثانية، حتي خلصتنا. ايليا التسبيتي قتل بعلة. وقتل الكهنة الذين يخدمونها. إيركلا الحكيم، وديونوسيوس. والاكسندروس، وأثناسيوس، كل مشورة العدو الرديئة، سحقها أولئك البطاركة، كل التسابيح الطاهرة، وكل البركات، قالوها في كرامتك ، يا مريم العذراء والآن فلنعلن كرامة مريم العروسة الحقيقية، ذات كل قدس، ونحن نطلب منك ان تشفعي فينا، أمام ابنك الحبيب ليغفر لنا خطايانا.\nمن هنا يقال أمام أيقونة العذراء مريم\nالسلام لك يا مريم النبع المقدس الذي أتي من عدن إلي الفردوس. السلام للعذراء التي حملت مخلصنا، حتى خلصنا من خطايانا. السلام للتي ازهرت شجرة الحياة التي جميع الأطهار يحيون من ثمرتها. السلام للتي أضاءت العالم كله لأنك حملت النور الغير مقترب منه. السلام لبستان العطر ، الذي أغصانه أعطت الحياة لكل أحد. السلام للعذراء فخر الملائكة. السلام لمخدع الختن. السلام للقصر الذي للملك العظيم. السلام لمظلة ضابط الكل. السلام للمباركة والكاملة: السلام للهيكل الذي الله حل فيه. السلام لمن ولدت الله الكلمة. وبتوليتها بغير فساد. السلام لمن هي بغير عيب في بتوليتها. السلام للعيد المقدس السمائي. السلام للمركبة الشاروبيمية، التي ولدت مخلص العالم كله السلام للعذراء المرتفعة، علي السماء والأرض. السلام لأم الله وأمته معًا، ونحن نسأل أن نفوز برحمة، بشفاعتك عند محب البشر.\nوفي هذا اليوم أيضًا حضر الرب مع تلاميذه إلي بيت عنيا واستشهاد القديسين تادرس وطيماثاوس",
+     "fr": "Quant à Isaïe, à la grande voix, il exulte et se réjouit à cause de l'honneur de Marie. Voici, la voix prophétique convient à ton honneur, ô belle colombe. Voici les fondations de la nouvelle Sion, incrustées de pierres précieuses et de perles ; car <i>El</i>, c'est Dieu, et Jésus est son nom : c'est lui qui est venu et a habité dans le sein de Marie. Toute paix et toute pureté ont été données à Marie, car Dieu l'a aimée. Toute patience et toute vertu, tu les as accomplies, ô Vierge sage. Tous les administrateurs et les savants choisis se sont glorifiés de toi, ô Vierge Marie.\nCar huit âmes furent sauvées par l'arche au temps de Noé ; et maintenant la Vierge est devenue une seconde arche, et elle nous a sauvés. Élie le Thesbite tua Baal et tua les prêtres qui le servaient ; Héraclas le sage, Denys, Alexandre et Athanase : tout mauvais dessein de l'ennemi, ces patriarches l'ont écrasé. Toutes les louanges pures et toutes les bénédictions, ils les ont dites en ton honneur, ô Vierge Marie.\nEt maintenant, proclamons l'honneur de Marie, la véritable Épouse, toute sainte, et nous te demandons d'intercéder pour nous devant ton Fils bien-aimé, afin qu'il nous pardonne nos péchés.\n<i>Ici, on dit devant l'icône de la Vierge Marie :</i>\nSalut à toi, ô Marie, la source sainte qui est venue d'Éden au paradis. Salut à la Vierge qui a porté notre Sauveur, pour nous sauver de nos péchés. Salut à celle qui a fait fleurir l'arbre de vie, dont le fruit fait vivre tous les purs. Salut à celle qui a illuminé le monde entier, car tu as porté la lumière inaccessible. Salut au jardin du parfum, dont les branches ont donné la vie à tous. Salut à la Vierge, fierté des anges. Salut à la chambre nuptiale de l'Époux. Salut au palais du grand Roi. Salut au tabernacle du Pantocrator. Salut à la bénie et à la parfaite. Salut au temple où Dieu a habité. Salut à celle qui a enfanté Dieu le Verbe, sa virginité demeurant sans corruption. Salut à celle qui est sans tache dans sa virginité. Salut à la sainte fête céleste. Salut au char des chérubins, qui a enfanté le Sauveur du monde entier. Salut à la Vierge élevée au-dessus du ciel et de la terre. Salut à la Mère de Dieu et sa servante tout ensemble. Et nous demandons d'obtenir miséricorde par ton intercession auprès de l'Ami des hommes.\n<i>En ce jour aussi, le Seigneur vint avec ses disciples à Béthanie ; et martyre des saints Théodore et Timothée.</i>"
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲘⲁⲣⲉⲛϯⲱ̀ⲟⲩ ⲙ̀Ⲡⲉⲛⲥⲱⲧⲏⲣ : ⲫⲏⲉ̀ⲧⲁϥⲓ̀ ⲛⲉⲙ ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ : ⲉ̀ⲡⲓϯⲙⲓ Ⲃⲏⲑⲁⲛⲓⲁ̀ : ⲡⲓⲙⲁ ⲉ̀ⲧⲁϥⲧⲟⲩⲛⲟⲥ Ⲗⲁⲍⲁⲣⲟⲥ.\nⲈ̀ⲁⲩⲓ̀ⲣⲓ ⲛⲁϥ ⲙ̀ⲙⲁⲩ : ⲛ̀ⲟⲩⲛⲓϣϯ ⲛ̀ⲁ̀ⲣⲓⲥⲧⲟⲛ : ⲉ̀ⲣⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲫⲏⲉ̀ⲧⲁϥⲧⲟⲩⲛⲟⲥϥ : ⲟⲩⲁⲓ ϧⲉⲛ ⲛⲏⲉⲑⲣⲱⲧⲉⲃ ⲛⲉⲙⲁϥ ⲡⲉ.",
+     "ar": "التفسير: فلنمجد مخلصنا الذي حضر مع تلاميذه. إلي قرية بيت عنيا حيث أقام لعازر. وصنعوا له هناك وليمة عظيمة. ولعازر الذي أقامه كان احد المتكئين معه. ومرثا كانت تخدمهم، ومريم أختها دهنت قدمي يسوع بطيب غالي الثمن، وكانت تمسحهما بشعر رأسها. فمدحها مخلصنا. وأشار من أجل موته. فقال أنها حفظته ليوم دفني. المساكين عندكم في كل حين. وأنا لست معكم في كل حين. وبهذا يدلنا علي صلبه وموته المحيي. الذي قبله من أجل خلاصنا. وفي هذا اليوم أيضًا. تشاور الكتبة ورؤساء الكهنة معا. لكي يقتلوا العازر. لأن من أجل الآية العظيمة التي فعلها الرب يسوع. كان الجموع يأتون ويؤمنون بربنا يسوع المسيح. المجد له في الأعالي وعلي الأرض معًا. لأنه أتي وخلصنا من اعدائنا الشياطين.\n+ وفي هذا اليوم الواحد. التذكار المكرم الذي للشهيد القديس تادرس. والشجاع الغالب شهيد المسيح. القديس طيماثاوس. المحارب جيدًا. هؤلاء الذين نالوا الإكليل من يسوع المسيح. وعيدوا مع الشهداء في أورشليم السمائية. اطلبوا من الرب عنا ليغفر لنا خطايانا.",
+     "fr": "Glorifions notre Sauveur, qui vint avec ses disciples au village de Béthanie, où il avait ressuscité Lazare. On lui fit là un grand repas ; Lazare, qu'il avait ressuscité, était l'un des convives avec lui. Marthe les servait, et Marie sa sœur oignit les pieds de Jésus d'un parfum de grand prix et les essuyait avec les cheveux de sa tête.\nNotre Sauveur la loua et fit allusion à sa mort, disant : « Laisse-la garder ce parfum pour le jour de ma sépulture. Vous avez toujours les pauvres avec vous, mais vous ne m'avez pas toujours » (Jn 12, 7-8). Par là, il nous indique sa crucifixion et sa mort vivifiante, qu'il a acceptée pour notre salut.\nEn ce jour aussi, les scribes et les grands prêtres tinrent conseil ensemble pour faire mourir Lazare, car, à cause du grand signe qu'avait accompli le Seigneur Jésus, les foules venaient et croyaient en notre Seigneur Jésus-Christ. À lui la gloire, au plus haut des cieux et sur la terre tout ensemble, car il est venu et nous a sauvés de nos ennemis, les démons.\nEn ce même jour est la mémoire vénérable du martyr saint Théodore, et du vaillant, victorieux martyr du Christ, saint Timothée, le bon combattant, qui reçurent la couronne de Jésus-Christ et fêtent avec les martyrs dans la Jérusalem céleste. Demandez au Seigneur pour nous, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "title": {
+    "fr": "Départ d'Anba Cyrille, évêque de Jérusalem",
+    "ar": "نياحة أنبا كيرلس أسقف أورشليم"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀϥϣⲁⲓ ⲛ̀ϫⲉ ⲟⲩⲥⲓⲟⲩ : ϧⲉⲛ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ : ⲁϥⲉⲣⲟⲩⲱⲓⲛⲓ ⲉ̀ⲙⲁϣⲱ : ϧⲉⲛ ϯⲟⲓⲕⲟⲩⲙⲉⲛⲏ.\nⲈⲧⲉ ⲁⲃⲃⲁ Ⲕⲩⲣⲓⲗⲗⲟⲥ : ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲛ̀ⲧⲉ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ : ϯⲡⲟⲗⲓⲥ ⲙ̀ⲙⲁⲓⲛⲟⲩϯ.",
+     "ar": "التفسير: أشرق كوكب من أورشليم. فأضاء جدًا في المسكونة. الذي هو أنبا كيرلس أسقف بيت المقدس المدينة المحبة لله. هذا الطوباوي رعي قطيع المسيح الناطق المقدس. وحرسه بتعاليمه المحيية. من شيعة المانية والأريوسية. وأن شيعة أريوس مضوا إلي الملك. وسعوا بهذا القديس، فأرسل ونفاه مع أساقفة آخرين. ولما مات الملك جلس ابنه مكانه، وكان اسمه فسطس ، وهو أرثوذكسي، فرد أبانا من المنفي، هو والأساقفة إلي كراسيهم. وحضر أبونا في مجمع المائة والخمسين\nبمدينة القسطنطينية. وحرم أهل البدع، وثبت الإيمان الأرثوذكسي، وزاد علي الأمانة المقدسة، من عند نؤمن بالروح القدس. واكمل جهاده الرسولي. وتنيح من جميع أتعابه. بصلوات أنبا كيرلس. يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Un astre a brillé à Jérusalem et a grandement illuminé l'univers : c'est Anba Cyrille, évêque de Jérusalem, la ville amie de Dieu.\nCe bienheureux fit paître le saint troupeau doué de raison du Christ et le garda, par ses enseignements vivifiants, de la secte des manichéens et des ariens. Ceux de la secte d'Arius allèrent trouver l'empereur et dénoncèrent ce saint, et l'empereur l'exila avec d'autres évêques. Lorsque l'empereur mourut, son fils, nommé Faustus, qui était orthodoxe, s'assit à sa place ; il rappela notre père de l'exil, lui et les évêques, sur leurs sièges.\nNotre père fut présent au concile des cent cinquante, dans la ville de Constantinople ; il anathématisa les hérétiques, affermit la foi orthodoxe et ajouta au saint Symbole la partie qui commence par « Nous croyons en l'Esprit Saint ». Il acheva son combat apostolique et se reposa de toutes ses peines.\nPar les prières d'Anba Cyrille, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲦⲁⲫ̀ⲙⲏⲓ ⲅⲁⲣ ⲁϥϫⲱⲕ ⲉ̀ⲃⲟⲗ : ⲛ̀ϫⲉ ⲡ̀ⲥⲁϫⲓ ⲙ̀Ⲡⲉⲛⲥⲱⲧⲏⲣ : ϩⲓϫⲉⲛ ⲡⲓⲙⲁⲕⲁⲣⲓⲟⲥ : Ⲕⲩⲣⲓⲗⲗⲟⲥ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ.\nⲈ̀ⲣⲉ Ⲡⲉⲛⲥⲱⲧⲏⲣ ⲱϣ ⲉ̀ⲃⲟⲗ : ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ : ϫⲉ ⲁ̀ⲙⲏⲛ ⲁ̀ⲙⲏⲛ ϯϫⲱ ⲙ̀ⲙⲟⲥ ⲛⲱⲧⲉⲛ : ϫⲉ ⲫⲏⲉⲑⲛⲁϩϯ ⲉ̀ⲣⲟⲓ.\nⲚⲓϩ̀ⲃⲏⲟⲩⲓ̀ ⲁ̀ⲛⲟⲕ ⲉϯⲓ̀ⲣⲓ ⲙ̀ⲙⲱⲟⲩ : ⲉϥⲉ̀ⲁⲓⲧⲟⲩ ϩⲱϥ : ⲟⲩⲟϩ ϩⲁⲛⲛⲓϣϯ ⲛⲉⲙ ϩⲁⲛϭⲓⲥⲓ : ⲉ̀ⲛⲁⲓ ⲉϥⲉ̀ⲁⲓⲧⲟⲩ ⲙ̀ⲙⲱⲟⲩ.",
+     "ar": "التفسير: بحق قد كمل مخلصنا، علي هذا المغبوط كيرلس الأسقف، لأن مخلصنا يصرخ في الإنجيل قائلا: الحق الحق أقول لكم أن من يؤمن بي، يعمل الأعمال التي أعملها. ويعمل أرفع منها وأعظم منها أيضًا العظيم أنبا كيرلس قد دفعه الله للكنيسة. مثل طبيب مشفي للنفوس والأجساد. جميع تسابيح القديسين والسمائيين معًا. فلنرفع الله بهم. لأنه أضاء علينا وجعلنا له شعبًا. وأبناءًا مؤمنين. للأب العظيم أنبا كيرلس أسقف أورشليم. كما قال أشعياء النبي. أنني أجعل روحي علي زرعك. وبركتي علي أولادك. ويزهرون مثل العشب علي المياه. ومثل شجر الصفصاف علي الماء الجاري. وجميع الفلسفة قد تحكمت بها. وتدربت بالتعاليم الرسولية. الزمان يقصر بي إذا ما أخبرت بفضائلك. أيها العظيم في رؤساء الكهنة أنبا كيرلس الطوباوي. كان يقول من أجل بدعة آريوس [...]ها سابقة للمسيح الكذاب الآتي. وكثيرة هي ضلالتهم. فلا تصغوا بقلوبكم اليهم. لأنهم ضلوا كثيرًا بنفاقهم الخفي. أطلب من الرب عنا أيها الراعي العظيم. أنبا كيرلس الأسقف ليغفر لنا خطايانا.",
+     "fr": "En vérité, notre Sauveur a accompli sa parole sur ce bienheureux Cyrille l'évêque, car notre Sauveur crie dans l'Évangile : « En vérité, en vérité, je vous le dis, celui qui croit en moi fera aussi les œuvres que je fais, et il en fera de plus grandes » (Jn 14, 12).\nLe grand Anba Cyrille, Dieu l'a donné à l'Église comme un médecin qui guérit les âmes et les corps. Par toutes les louanges des saints et des êtres célestes ensemble, exaltons Dieu, car il a brillé sur nous et nous a faits son peuple et des fils croyants du grand père Anba Cyrille, évêque de Jérusalem, comme l'a dit Isaïe le prophète : « Je répandrai mon esprit sur ta race, et ma bénédiction sur tes rejetons. Ils pousseront comme au milieu de l'herbe, comme les saules près des courants d'eau » (Es 44, 3-4).\nTu as maîtrisé toute la philosophie et tu as été formé aux enseignements apostoliques. Le temps me manquerait si je racontais tes vertus, ô grand parmi les grands prêtres, bienheureux Anba Cyrille. Il disait au sujet de l'hérésie d'Arius précurseur de l'Antichrist qui vient : « Nombreux sont leurs égarements ; ne prêtez pas l'oreille de vos cœurs à ces gens, car ils se sont grandement égarés par leur hypocrisie cachée. »\nDemande au Seigneur pour nous, ô grand pasteur, Anba Cyrille l'évêque, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "title": {
+    "fr": "Départ du grand prophète Daniel",
+    "ar": "نياحة دانيال النبي العظيم"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀⲓⲛⲁⲟⲩⲱⲛ ⲛ̀ⲣⲱⲓ : ⲁ̀ⲛⲟⲕ ⲡⲓϫⲱⲃ ⲛ̀ϩⲏⲕⲓ : ⲉ̀ⲥⲁϫⲓ ⲉ̀ⲡ̀ⲧⲁⲓⲟ̀ : ⲛ̀Ⲇⲁⲛⲓⲏⲗ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ.\nⲪⲁⲓ ⲉ̀ⲧⲁϥⲥⲁϫⲓ : ϧⲉⲛ ⲛⲉϥⲡ̀ⲣⲟⲫⲏⲧⲓⲁ̀ : ⲛ̀ϩⲁⲛⲙⲩⲥⲧⲏⲣⲓⲟⲛ : ⲉⲩϭⲟⲥⲓ ⲉ̀ⲛⲓⲛⲟⲩⲥ.",
+     "ar": "التفسير: أفتح فمي أنا الضعيف المسكين. وأتكلم بكرامة دانيال النبي. هذا الذي تكلم في نبواته. بأسرار مرتفعة عن العقول. وقد تنبأ من أجل خلاصنا. ربنا يسوع المسيح وتجسده، ونطق ايضًا من أجل العذراء القديسة مريم وبتوليتها، وقال رأيت الرب أتيا علي سحاب مثل شبه ابن الإنسان، حتى دنا من عتيق الأيام. ثم زاد أيضًا فقال أن له الرئاسة والسلطان، ومن بعد تأنسه سلطانه دائم وسنوه لن تفنى. مشارك المشورة مع الله الآب، قبل كل الأشياء. وأيضًا دانيال أبصر جبلا قطع منه حجر. بغير يد إنسان. يشبه الجبل بالعذراء، والحجر بمخلصنا. وأيضًا دانيال قتل التنين الذي في بابل، والكهنة الأردياء. ولما أكمل نبوته تنيح، وذهب إلى أبائه. بصلوات دانيال النبي يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "J'ouvre la bouche, moi le faible et le pauvre, et je parle de l'honneur de Daniel le prophète, qui a dit dans ses prophéties des mystères qui dépassent l'intelligence. Il a prophétisé au sujet de notre salut, de notre Seigneur Jésus-Christ et de son incarnation ; il a aussi parlé de la sainte Vierge Marie et de sa virginité.\nIl a dit : « Je regardai pendant mes visions nocturnes, et voici, sur les nuées des cieux arriva quelqu'un de semblable à un fils de l'homme ; il s'avança vers l'ancien des jours » (Dn 7, 13). Puis il a ajouté qu'à lui appartiennent la souveraineté et le pouvoir, et qu'après son incarnation son pouvoir est éternel et ses années ne finiront pas, lui qui partage le conseil de Dieu le Père, avant toutes choses.\nDaniel a vu aussi une montagne d'où se détacha une pierre, sans la main d'aucun homme : il compare la montagne à la Vierge et la pierre à notre Sauveur. Daniel a aussi tué le dragon qui était à Babylone, ainsi que les mauvais prêtres. Lorsqu'il eut achevé sa prophétie, il s'endormit et s'en alla vers ses pères.\nPar les prières de Daniel le prophète, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀⲓⲛⲁⲉⲣϩⲏⲧⲥ ϧⲉⲛ ⲟⲩϭⲓϣⲱϣⲟⲩ : ⲛⲉⲙ ⲟⲩⲃⲟⲏⲑⲓⲁ̀ ⲛ̀ⲧⲉ Ⲫ̀ϯ : ⲉ̀ϫⲱ ⲛ̀ⲛⲉⲕⲕⲁⲧⲟⲣⲑⲱⲙⲁ : Ⲇⲁⲛⲓⲏⲗ ⲡⲓⲑⲉⲟⲫⲟⲣⲟⲥ.\nⲰ̀ ⲫⲏⲉ̀ⲧⲁ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ : ⲓ̀ ⲉ̀ϫⲱϥ ⲓⲥϫⲉⲛ ⲧⲉϥⲙⲉⲧⲕⲟⲩϫⲓ : ⲁϥⲙⲁϩϥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲕⲁϯ ⲛⲓⲃⲉⲛ : ⲛⲉⲙ ⲥⲟⲫⲓⲁ̀ ⲛⲓⲃⲉⲛ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ.",
+     "ar": "التفسير: أنا أبتديء باشتياق وبمعونة الله، لأقص كرامتك يا دانيال اللابس الإله، يا من حل عليه الروح القدس منذ صغره، وملأه من كل حكمة روحانية. يا من فسر رؤيا الملك بختنصر وشرحها الصعب، يا من عرف الملك أيضًا عندما سأله عن الرؤيا التي رآها ثانية، جهرًا بغير خوف، وقال إن الرب إله إسرائيل، الذي أنت تسير بغير إرادته، لما نظر إلي تعاظم قلبك، سوف يغير صورتك، وتكون في الجبال مع الحيوانات الغير ناطقة، لأنك رفضت الرب ولم تمش كأوامره. ومن بعد موت الملك، فسر دانيال أيضًا الخط الذي كتب علي الحائط لابن الملك. لما أكل وشرب في آنية بيت الرب إلهنا، ولم يصنع إرادته. ورأي بالروح القدس لاهوت المسيح. وتكلم عن مجيئه. وعن مجده الدائم بلا زوال.ورمي في الجب مرتين ببابل، وهو في وسط السباع. سبعة أيام. والجب مختوم بخاتم الملك، وأن الله أرسل إليه غبريال. وحبقوق إلي الجب، ومعهما وليمة الحصادين، فأكل هو والأسد. وانتقل الملاك والجب علي حاله مختوم. اطلب من الرب عنا أيها الرجل الصديق. دانيال النبي ليغفر لنا خطايانا",
+     "fr": "Je commence avec ardeur et avec l'aide de Dieu à raconter ton honneur, ô Daniel, porteur de Dieu, toi sur qui l'Esprit Saint est descendu dès ton enfance et qu'il a rempli de toute sagesse spirituelle ; toi qui as interprété la vision du roi Nabuchodonosor et en as expliqué les difficultés ; toi qui as aussi fait connaître au roi, lorsqu'il t'interrogea sur la vision qu'il avait vue une seconde fois, ouvertement et sans crainte : « Le Seigneur, le Dieu d'Israël, contre la volonté duquel tu marches, ayant vu l'orgueil de ton cœur, changera ta forme, et tu seras dans les montagnes avec les bêtes privées de raison, parce que tu as rejeté le Seigneur et n'as pas marché selon ses ordres. »\nAprès la mort du roi, Daniel interpréta aussi l'écriture tracée sur le mur pour le fils du roi, lorsqu'il eut mangé et bu dans les vases de la maison du Seigneur notre Dieu, sans faire sa volonté. Il vit par l'Esprit Saint la divinité du Christ, et il parla de sa venue et de sa gloire qui demeure sans fin.\nIl fut jeté deux fois dans la fosse, à Babylone, au milieu des lions, sept jours, la fosse étant scellée du sceau du roi. Dieu lui envoya Gabriel, et Habacuc dans la fosse, avec le repas des moissonneurs ; il mangea, lui et le lion. Puis l'ange s'en retourna, et la fosse demeura scellée comme auparavant.\nDemande au Seigneur pour nous, ô homme juste, Daniel le prophète, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "title": {
+    "fr": "Départ d'Anba Macaire, patriarche d'Alexandrie",
+    "ar": "نياحة انبا مقارة بطريرك الإسكندرية"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲰⲟⲩⲛⲓⲁⲧⲕ ⲛ̀ⲑⲟⲕ : ⲱ̀ ⲡⲓⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲙⲁⲕⲁⲣⲓ : ⲛ̀Ⲁ̀ⲗⲉⲝⲁⲛⲇⲣⲓⲁ̀.\nⲰⲟⲩⲛⲓⲁⲧⲥ ⲛ̀ϯⲛⲉϫⲓ : ⲉ̀ⲧⲁⲥϥⲁⲓ ϧⲁⲣⲟⲕ : ⲛⲉⲙ ⲛⲓⲕⲉⲙⲛⲟⲧ : ⲉ̀ⲧⲁⲩⲥⲁⲛⲟⲩϣ ⲙ̀ⲙⲟⲕ.",
+     "ar": "التفسير: طوباك أنت أيها البطريرك.أبانا أنبا مقار بالإسكندرية.طوبي للبطن الذي حملك، والثديين اللذان أرضعاك، لأنك منذ صغرك، اشتقت أن تكون في عداد الرهبان القديسين، فأتيت إلى جبل شيهات، وترهب في البيعة المقدسة، التي لأنبا مكاريوس. ولما ارتفعت جدًا في الفضيلة، وفي النسكيات التي للرهبنة. وإذ تنيح البطريرك الأنبا قسما. اختارك الرب علي كرسيه. ولما كرز هذا البطريرك في الإسكندرية، فجاز بقريته لكي يسلم علي أمه الجسدانية. من قبل طلوعه إلي جبل شيهات. وكانت هذه المرأة بارة مؤمنة، ولما سلم عليها لم تجبه. فقال لها اعرفيني أنا هو ولدك، فقالت أنا عرفتك. وأنت لم تعرف ذاتك، لأنك كنت مطالبًا بنفسك وحدك. فصرت الآن تعطي جوابًا عن نفوس كثيرين.فصار متذكرًا لأقوال والدته. إلي مثل هذا اليوم المقدس. الذي فيه تنيح. وأقام علي الكرسي الرسولي إلي كمال عشرين سنة. في هدوء وسلامة دائمة بصلوات انبا مقارة البطريرك. يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Bienheureux es-tu, ô patriarche, notre père Anba Macaire d'Alexandrie ! « Heureux le sein qui t'a porté ! Heureuses les mamelles qui t'ont allaité ! » (Lc 11, 27). Car dès ton enfance, tu as désiré être compté parmi les saints moines. Tu vins à la montagne de Scété et devins moine dans la sainte église d'Anba Macaire. Lorsque tu t'élevas grandement dans la vertu et dans les ascèses de la vie monastique, et que le patriarche Anba Cosmas s'endormit dans le Seigneur, le Seigneur te choisit pour son siège.\nLorsque ce patriarche eut été intronisé à Alexandrie, il passa par son village pour saluer sa mère selon la chair, avant de monter à la montagne de Scété. Cette femme était juste et croyante ; lorsqu'il la salua, elle ne lui répondit pas. Il lui dit : « Reconnais-moi, je suis ton fils. » Elle dit : « Je t'ai reconnu, mais toi, tu ne t'es pas reconnu toi-même : tu n'avais à répondre que de ta seule âme, et maintenant tu dois rendre compte de beaucoup d'âmes. » Il se souvint des paroles de sa mère jusqu'à ce jour saint où il s'endormit dans le Seigneur. Il demeura sur le siège apostolique jusqu'à l'accomplissement de vingt années, dans le calme et une paix constante.\nPar les prières d'Anba Macaire le patriarche, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲒⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ ⲡⲉ ⲡⲁⲃⲟⲏⲑⲟⲥ : ⲛⲁⲓ ϧⲁ ⲧⲁⲙⲉⲧⲉⲗⲁⲭⲓⲥⲧⲟⲥ : ⲉⲑⲣⲓϫⲱ ⲙ̀ⲡ̀ⲧⲁⲓⲟ̀ ⲙ̀ⲡⲁⲓⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ : ⲁⲃⲃⲁ Ⲙⲁⲕⲁⲣⲓ ⲡⲓⲙⲁⲕⲁⲣⲓⲟⲥ.\nⲤⲉⲟϣ ⲅⲁⲣ ϧⲉⲛ ⲟⲩⲙⲉⲧϩⲟⲩⲟ̀ : ⲛ̀ϫⲉ ⲛⲏⲉ̀ⲧⲁⲩⲛⲁϩϯ ⲉ̀Ⲡⲭ̅ⲥ̅ : ϩⲓⲧⲉⲛ ⲛⲓⲥ̀ⲃⲱⲟⲩⲓ̀ ⲛ̀ⲱⲛϧ : ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ Ⲙⲁⲕⲁⲣⲓⲟⲥ.",
+     "ar": "التفسير: يسوع المسيح معيني. ارحم مسكنتي. لكي أقص كرامة هذا البطريرك. أنبا مقارة الطوباوي كثيرين بزيادة الذين آمنوا بالمسيح. من قبل التعاليم التي لأبينا مقارة. وكان يفرح جدًا. أعني أبونا البطريرك من أجل ثمرة تعبه. الذين هم جموع الأرثوذكسيين. دعانا له شعبًا وأبناءًا مؤمنين. أبونا الراعي المؤتمن مقاريوس البطريرك. كما قال أشعياء النبي. إني أجعل روحي علي زرعك. وبركتي علي أولادك. يزهرون مثل العشب علي المياه، وكمثل شجر الصفصاف علي المياه الجارية. زماني قصير إذا ما اخبرت بفضائلك. أيها الكوكب العظيم الذي أضاء علينا. ومن يريد ان يهتم بالكلام عن عباداتك الكثيرة. يلزمه زمان طويل، وعقل كامل. من أتي إليك قط وهو متوجع القلب ولم يرجع إلي مسكنه وهو متقوي جدًا. السلام لأنبا مقارة العمود الجوهر. المضيء بالحقيقة للذين يطلبون الرب. السلام لواضع الناموس والقوانين الرسولية. لكل أمة المؤمنين لكي يحيوا بها. السلام لك يا من تاجر في منا سيده باجتهاد عظيم. حتى جعلها عشرة أمناء. السلام لمن سمع حسنًا أتيت العبد الأمين أدخل إلى فرح سيدك باستبشار. أطلب من الرب عنا يا أبانا القديس أنبا مقاره البطريرك ليغفر لنا خطايانا.\n+ وفي هذا اليوم المقدس عن عام أربع وثمانين وستمائة والف للشهداء الأطهار. بدأ ظهور القديسة أم النور. العذراء مريم والدة الإله. فوق قباب الكنيسة المكرسة باسمها الطاهر بضاحية الزيتون بظاهر مصر في عهد قداسة البابا المعظم الأنبا كيرلس السادس البطريرك المائة والسادس عشر. وقد صاحب ظهورها معجزات وآيات وأشفية كثيرة. بركة شفاعتها تكون معنا آمين.",
+     "fr": "Jésus-Christ est mon secours : aie pitié de ma pauvreté, afin que je raconte l'honneur de ce patriarche, le bienheureux Anba Macaire. Très nombreux furent ceux qui crurent au Christ grâce aux enseignements de notre père Macaire, et notre père le patriarche se réjouissait grandement du fruit de sa peine, qui est la multitude des orthodoxes. Il nous a appelés à être son peuple et des fils croyants, notre père, le pasteur fidèle, Macaire le patriarche, comme l'a dit Isaïe le prophète : « Je répandrai mon esprit sur ta race, et ma bénédiction sur tes rejetons. Ils pousseront comme au milieu de l'herbe, comme les saules près des courants d'eau » (Es 44, 3-4).\nMon temps est court si je raconte tes vertus, ô grand astre qui as brillé sur nous. Qui voudrait s'appliquer à parler de tes nombreuses dévotions aurait besoin d'un long temps et d'une intelligence parfaite. Qui donc est jamais venu à toi le cœur affligé, sans retourner chez lui grandement fortifié ?\nSalut à Anba Macaire, la colonne précieuse, qui brille en vérité pour ceux qui cherchent le Seigneur. Salut à celui qui a établi la loi et les canons apostoliques pour tout le peuple des croyants, afin qu'ils en vivent. Salut à toi qui as fait valoir avec grand zèle la mine de ton maître, jusqu'à en faire dix mines. Salut à celui qui a entendu : « C'est bien, […] fidèle serviteur, […] entre dans la joie de ton maître » (Mt 25, 21), avec allégresse.\nDemande au Seigneur pour nous, ô notre saint père, Anba Macaire le patriarche, afin qu'il nous pardonne nos péchés.\nEn ce jour saint, en l'an mil six cent quatre-vingt-quatre des purs martyrs, commença l'apparition de la sainte Mère de la Lumière, la Vierge Marie, Mère de Dieu, au-dessus des coupoles de l'église consacrée à son pur nom, dans le faubourg de Zeitoun, aux abords du Caire, au temps de Sa Sainteté le pape vénéré Anba Cyrille VI, cent seizième patriarche. Son apparition fut accompagnée de nombreux miracles, signes et guérisons. Que la bénédiction de son intercession soit avec nous. Amen."
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "title": {
+    "fr": "Départ d'Onésiphore l'apôtre",
+    "ar": "نياحة الرسول أنيسيفورس"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲠⲁⲓ ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : Ⲉⲩⲛⲓⲥⲓⲫⲟⲣⲟⲥ : ⲛⲉ ⲟⲩⲉ̀ⲃⲟⲗ ⲡⲉ : ϧⲉⲛ ⲡⲓϣ̀ⲃⲉ ⲙ̀ⲙⲁⲑⲏⲧⲏⲥ.\nⲈ̀ⲧⲁϥⲥⲟⲧⲡⲟⲩ ⲛ̀ϫⲉ Ⲡ̅ⲟ̅ⲥ̅ : ⲁϥⲟⲩⲟⲣⲡⲟⲩ ⲉ̀ⲃⲟⲗ : ⲉⲩϩⲓⲱⲓϣ ϧⲉⲛ ⲙⲁⲓ ⲛⲓⲃⲉⲛ : ϧⲉⲛ ⲡⲉϥⲣⲁⲛ ⲉⲑⲟⲩⲁⲃ.",
+     "ar": "التفسير: هذا الرسول أنيسيفورس. كان من جملة السبعين تلميذًا. هؤلاء الذين اختارهم الرب وأرسلهم. يبشرون في كل موضع بإسمه القدوس. وهو من بني اسرائيل من\nسبط بنيامين. وكان آباؤه يهودًا. فتبع المسيح. وأبصر الآية التي تفوق العقول. لما أقام ابن الأرملة بنايين. فثبت قلبه بالإيمان المستقيم. وعمده الرب يسوع بيديه الإلهية. الذي هو شمس البر. ولما قبل نعمة الروح القدس المعزي. مع الرسل في علية صهيون صار هو مبشرًا في كل مكان. ويخدم التلاميذ. فوضع الرسل عليه اليد أسقفًا علي كورانيوس. فبشر فيها بالإنجيل. فآمنوا بالمسيح علي يديه. وعمدهم جميعًا. وأضاء نفوسهم بتعاليمه المحيية. وأكمل سعيه. وتنيح بشيخوخة حسنة دسمة. وهو في سبعين سنة. بركاته تكون معنا آمين.",
+     "fr": "Cet apôtre Onésiphore était du nombre des soixante-dix disciples, que le Seigneur choisit et envoya annoncer en tout lieu son saint nom. Il était des enfants d'Israël, de la tribu de Benjamin, et ses parents étaient juifs.\nIl suivit le Christ et vit le signe qui dépasse l'intelligence, lorsqu'il ressuscita le fils de la veuve de Naïn ; son cœur s'affermit alors dans la foi droite. Le Seigneur Jésus, qui est le Soleil de justice, le baptisa de ses mains divines. Lorsqu'il eut reçu la grâce de l'Esprit Saint Consolateur avec les apôtres, dans la chambre haute de Sion, il devint prédicateur en tout lieu et servait les disciples. Les apôtres lui imposèrent les mains comme évêque de Kouranios. Il y annonça l'Évangile ; on crut au Christ par ses mains ; il les baptisa tous et illumina leurs âmes par ses enseignements vivifiants. Il acheva sa course et s'endormit dans le Seigneur dans une belle et féconde vieillesse, à l'âge de soixante-dix ans.\nQue ses bénédictions soient avec nous. Amen."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲰⲟⲩⲛⲓⲁⲧⲕ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ : Ⲉⲩⲛⲓⲥⲓⲫⲟⲣⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : ⲡⲓⲙⲁⲛⲉ̀ⲥⲱⲟⲩ ⲉⲧⲉⲛϩⲟⲧ : ⲛ̀ⲧⲉ ⲡⲓⲟ̀ϩⲓ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅.\nⲤⲉϣⲟⲩϣⲟⲩ ⲉ̀ϫⲉⲛ ⲡⲉⲕⲧⲟⲩⲃⲟ : ⲛⲉⲙ ϯⲁ̀ⲑⲗⲏⲥⲓⲥ ⲛ̀ⲧⲉ ⲛⲉⲕⲁ̀ⲣⲉⲧⲏ : ⲛ̀ϫⲉ ϯⲥ̀ⲧⲣⲁⲧⲓⲁ̀ ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ : ⲛⲉⲙ ⲡ̀ⲭⲟⲣⲟⲥ ⲛ̀ⲧⲉ ⲛⲏⲉⲑⲟⲩⲁⲃ.",
+     "ar": "التفسير. طوباك بالحقيقة يا أنيسيفورس الرسول. الراعي المؤتمن علي قطيع المسيح. يفتخر بطهارتك وجهاد فضائلك. العساكر السمائية ومصاف القديسين. إذ كنت تبشر في المسكونة بكرازة الرسل. ورددت شعوبًا كثيرة إلي معرفة الحق. وهدمت برابي إبليس وأوثانه. وعطلت عبادته المرزولة. وبنيت الكنيسة من قبل تواضعك وطهرك. أيها التلميذ والرسول المبارك. استحققت المعمودية المقدسة. من يد ابن الله. واكملت جهادك بشيخوخة حسنة. وصرت شجرة محيية في ديار بيت الرب. فليفرح ويتهلل أباؤنا الرسل. والسبعون تلميذًا. هؤلاء الذين بشروا في جميع العالم. فلهذا نسبح مع المرتل داود. أن مجاري النهر تفرح مدينة الله. لأن مجاري النهر هم سادتي الأباء الرسل. ومدينة الله هي الكنيسة الجامعة. وكما قال أشعياء النبي. إنني أجعل روحي علي زرعك. وبركتي علي بنيك. ويزهرون مثل عشب الأرض.ومثل الصفصاف علي المياه الجارية. خرجت أصواتهم علي وجه الأرض كلها. وبلغت كلمتهم إلي أقطار المسكونة. أطلب من الرب عنا. يا تلميذ المسيح أنيسيفورس الرسول. ليغفر لنا خطايانا.",
+     "fr": "Bienheureux es-tu en vérité, ô Onésiphore l'apôtre, pasteur fidèle du troupeau du Christ ! Les armées célestes et les rangs des saints se glorifient de ta pureté et du combat de tes vertus. Car tu annonçais dans l'univers la prédication des apôtres ; tu as ramené de nombreux peuples à la connaissance de la vérité ; tu as renversé les temples du diable et ses idoles, et aboli son culte méprisable ; et tu as édifié l'Église par ton humilité et ta pureté. Ô disciple et apôtre béni, tu as été jugé digne du saint baptême de la main du Fils de Dieu ; tu as achevé ton combat dans une belle vieillesse et tu es devenu un arbre de vie dans les parvis de la maison du Seigneur.\nQue nos pères les apôtres et les soixante-dix disciples, qui ont annoncé l'Évangile dans le monde entier, se réjouissent et exultent. C'est pourquoi nous chantons avec David le psalmiste : « Il est un fleuve dont les courants réjouissent la cité de Dieu » (Ps 46, 5) ; car les courants du fleuve sont mes seigneurs les pères apôtres, et la cité de Dieu est l'Église catholique. Et comme l'a dit Isaïe le prophète : « Je répandrai mon esprit sur ta race, et ma bénédiction sur tes rejetons. Ils pousseront comme au milieu de l'herbe, comme les saules près des courants d'eau » (Es 44, 3-4). « Leur voix est allée par toute la terre, et leurs paroles jusqu'aux extrémités du monde » (Rm 10, 18 ; cf. Ps 19, 5).\nDemande au Seigneur pour nous, ô disciple du Christ, Onésiphore l'apôtre, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "title": {
+    "fr": "Départ de la bienheureuse Eupraxie",
+    "ar": "نياحة الطوبانية ابراكسيا"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀϥϣⲁⲓ ⲛⲁⲛ ⲙ̀ⲫⲟⲟⲩ : ⲛ̀ϫⲉ ⲟⲩⲛⲓϣϯ ⲛ̀ⲥⲓⲟⲩ : ⲉ̀ⲧⲉ ⲡⲉ ⲡ̀ⲉⲣⲫ̀ⲙⲉⲩⲓ̀ ⲉⲑⲟⲩⲁⲃ : ⲛ̀ϯⲁ̀ⲅⲓⲁ̀ Ⲡ̀ⲣⲁⲝⲓⲁ̀.\nⲚⲉ ⲥ̀ϣⲟⲡ ϧⲉⲛ ⲡ̀ⲅⲉⲛⲟⲥ : ⲛ̀ⲛⲓⲟⲩⲣⲱⲟⲩ ⲉⲧⲟⲩⲁⲃ : ⲉ̀ⲧⲉ Ⲁ̀ⲛⲟⲣⲓⲟⲥ ⲡ̀ⲟⲩⲣⲟ : ⲛ̀ϯⲡⲟⲗⲓⲥ Ⲣⲱⲙⲏ.",
+     "ar": "التفسير: قد أشرق لنا اليوم كوكب عظيم. الذي هو التذكار الطاهر للقديسة ابراكسيا. هذه كانت من جنس الملوك الأبرار. الذي هو أنوريوس ملك مدينة رومية. فلما مات أبوها أتت مع أمها إلي كورة مصر. ليجمعوا أموالا لهن. فنزلن في مصر في أحد ديارات العذاري. حتى يكملن ما اتين بسببه. فأما راهبات ذلك الموضع. فكن في غاية النسك بغير فتور. فأحبت العذراء القديسة ابراكسيا. أن تسكن في ذلك الموضع. ولما ماتت امها في ذلك الدير. أرسل الملك يطلبها. فلم توافق علي الذهاب إلي هناك. لكنها لبست الاسكيم المقدس ⲥⲭⲏⲙⲁ. الذي للرهبنة. وصارت في وحدة. وكانت تصوم أسبوع متوالي. واما في الأربعين المقدسة فلم تذق طعامًا البتة، فحسدها الشيطان وجلب عليها مرض صعب. فذكر الله تواضعها. وأبرأها من جميع الأوصاب. ثم أراحها من جميع الأتعاب الزمنية. وقبض نفسها. ونالت الإكليل مع كافة القديسين. وعيدت مع الخمس عذاري الحكيمات. بصلوات القديسة ابراكسيا. يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Un grand astre a brillé pour nous aujourd'hui : c'est la pure mémoire de sainte Eupraxie. Elle était de la race des rois justes, c'est-à-dire d'Honorius, roi de la ville de Rome.\nLorsque son père mourut, elle vint avec sa mère au pays d'Égypte, pour recueillir leurs biens. Elles descendirent en Égypte dans l'un des monastères de vierges, en attendant d'achever ce pour quoi elles étaient venues. Les moniales de ce lieu étaient d'une extrême ascèse, sans relâche ; et la vierge sainte Eupraxie désira habiter en ce lieu. Lorsque sa mère mourut dans ce monastère, l'empereur la fit chercher ; mais elle ne consentit pas à s'y rendre. Elle revêtit le saint <i>schème</i> (ⲥⲭⲏⲙⲁ) de la vie monastique et vécut dans la solitude. Elle jeûnait une semaine entière d'affilée, et pendant la sainte Quarantaine elle ne goûtait absolument aucune nourriture.\nLe diable lui porta envie et fit venir sur elle une grave maladie ; mais Dieu se souvint de son humilité et la guérit de toutes ses souffrances. Puis il la fit reposer de toutes les peines du temps et reçut son âme. Elle reçut la couronne avec tous les saints et fête avec les cinq vierges sages.\nPar les prières de sainte Eupraxie, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲙⲱⲓⲛⲓ ⲁ̀ⲛⲁⲩ ⲁ̀ⲣⲓϣ̀ⲫⲏⲣⲓ : ⲱ̀ ⲛⲓⲗⲁⲟⲥ ⲙ̀ⲙⲁⲓ Ⲡⲭ̅ⲥ̅ : ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ ⲛ̀ⲥⲉⲙⲛⲉ : ϯⲁ̀ⲅⲓⲁ̀ Ⲡ̀ⲣⲁⲝⲓⲁ̀.\nⲈ̀ⲧⲁⲥϩⲓ ⲡ̀ϩⲟ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲥⲟⲩⲥⲛⲟⲩ : ⲛⲉⲙ ⲡ̀ⲱⲟⲩ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲡⲁⲓⲕⲟⲥⲙⲟⲥ : ⲁⲥϭⲓϣⲱϣⲟⲩ ⲉ̀ϣⲱⲡⲓ ⲛⲉⲙ Ⲡⲭ̅ⲥ̅ : ⲓⲥϫⲉⲛ ⲡ̀ⲥ̀ⲛⲟⲩ ⲛ̀ⲧⲉⲥⲙⲉⲧⲕⲟⲩϫⲓ.",
+     "ar": "التفسير: تعالوا وانظروا وتعجبوا. أيها الشعوب المحبة للمسيح. من هذه العذراء العفيفة. القديسة ابراكسيا التي رفضت الزمنيات. وجميع مجد هذا العالم. واشتاقت أن تكون مع المسيح. منذ زمان صغرها. كل أحد فليتعجب من هذه القديسة ابراكسيا. العذراء بجسدها الطاهرة بنفسها. لأنها تركت المأكل. ويبس لسانها من أجل الصوم. والنسكيات التي صنعتها أحرقت قوة الشيطان. عرس هذا العالم تركته عنها من أجل المسيح. وصارت عروس طاهرة للعريس الحقيقي يسوع المسيح. وبهذا صارت مع المسيح في كورة الأحياء. وعيدت معه في ملكوته الباقية إلي الأبد. أنظروا إلي هذه الطفلة الصغيرة. التي طلبت مخلصنا بالصوم والصلاة. والنسكيات المرتفعة. فلهذا دخل معها مخلصنا إلي ملكوته. وعيدت مع كافة القديسين في أورشليم السمائية. وسمعت الصوت الطوباوي الذي للمسيح. القائل أمضي أيتها العروس الطاهرة إلي حيث أمي القديسة مرتمريم. التي أحببتي طهرها وحسن بتوليتها. فقد استحققتي أن تكوني لها ابنة محبوبة. ولتفرحي معها حيثما هي فيه. فيما لا تراه عين، ولم تسمع به أذن. بالحقيقة قد فرحتي أيتها القديسة ابراكسيا. في الخيرات الدائمة مع الختن الحقيقي. أطلب من الرب عنا. ياعروس المسيح. القديسة ابراكسيا. ليغفر لنا خطايانا.",
+     "fr": "Venez, voyez et admirez, ô peuples amis du Christ, cette vierge chaste, sainte Eupraxie, qui a rejeté les choses du temps et toute la gloire de ce monde, et a désiré être avec le Christ dès le temps de son enfance. Que chacun admire cette sainte Eupraxie, vierge en son corps, pure en son âme : car elle a renoncé à la nourriture, sa langue s'est desséchée à cause du jeûne, et les ascèses qu'elle a accomplies ont consumé la puissance du diable. Les noces de ce monde, elle les a abandonnées pour le Christ, et elle est devenue une épouse pure pour le véritable Époux, Jésus-Christ. Ainsi elle est entrée avec le Christ dans la terre des vivants et fête avec lui dans son royaume qui demeure éternellement.\nRegardez cette petite enfant qui a cherché notre Sauveur par le jeûne, la prière et les hautes ascèses : c'est pourquoi notre Sauveur l'a fait entrer avec lui dans son royaume ; elle fête avec tous les saints dans la Jérusalem céleste, et elle a entendu la voix bienheureuse du Christ qui dit : « Va, ô épouse pure, là où est ma mère, sainte Marie, dont tu as aimé la pureté et la belle virginité ; tu as été jugée digne d'être pour elle une fille bien-aimée ; réjouis-toi avec elle là où elle est, en ce que l'œil n'a point vu et dont l'oreille n'a point entendu parler. »\nEn vérité, tu t'es réjouie, ô sainte Eupraxie, dans les biens éternels, avec le véritable Époux. Demande au Seigneur pour nous, ô épouse du Christ, sainte Eupraxie, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "title": {
+    "fr": "Départ du bienheureux père Abba Macaire, père des moines",
+    "ar": "نياحة الأب المغبوط أبو مقار أب الرهبان"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲚ̀ⲑⲟⲕ ⲟⲩⲙⲁⲕⲁⲣⲓⲟⲥ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲙⲁⲕⲁⲣⲓ : ⲡⲓϧⲏⲃⲥ ⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ : ⲛ̀ⲧⲉ ⲛⲓⲙⲟⲛⲁⲭⲟⲥ.\nⲀⲕϭⲓ ⲛ̀ⲟⲩϩ̀ⲙⲟⲧ : ⲛ̀ⲧⲉ ⲟⲩⲡ̀ⲣⲟⲫⲏⲧⲓⲁ̀ : ϩⲱⲥ ⲟⲩⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ : ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀Ⲇⲁⲛⲓⲏⲗ.\n(Devant l'icône de saint Macaire :)\nⲀϥⲛⲁⲩ ⲉ̀Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ : ϥⲛⲏⲟⲩ ⲉ̀ⲡⲉⲥⲏⲧ : ⲛ̀ϫⲉ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓ : ⲉ̀ϫⲉⲛ ⲡⲁⲓ ϣⲟⲙⲧ ⲛ̀ⲣⲱⲙⲓ.\nⲠⲓϩⲟⲩⲓⲧ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧⲟⲩ : ⲁⲃⲃⲁ Ⲁⲑⲁⲛⲁⲥⲓⲟⲥ : ⲁϥϭⲓ ⲛ̀ϯⲕ̀ⲗⲏⲣⲟⲛⲟⲙⲓⲁ̀ : ⲛ̀ϯⲙⲉⲧⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ.\nⲚⲉⲙ ⲁⲃⲃⲁ Ⲡⲁϧⲱⲙ : ⲁⲩⲧⲏⲓϥ ⲛ̀ϯⲕⲟⲓⲛⲱⲛⲓⲁ̀ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲙⲁⲕⲁⲣⲓ : ⲁϥϭⲓ ⲙ̀ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ.\nⲀϥϭⲓϥ ⲛ̀ⲟⲩϫⲟⲙ ⲛ̀ⲛⲟⲩϯ : ⲛⲉⲙ ⲟⲩϩ̀ⲙⲟⲧ ⲙ̀ⲡⲓⲧⲁⲗϭⲟ : ⲟⲩⲃⲉ ⲛⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲧϩⲱⲟⲩ : ⲛ̀ⲧⲉ ⲡⲓⲡⲉⲧϩⲱⲟⲩ.\nⲠⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ ⲁϥⲧⲏⲓϥ : ⲙ̀ⲡⲓⲉⲣϣⲓϣⲓ : ⲉ̀ϩⲱⲙⲓ ⲉ̀ϫⲉⲛ ϯϫⲟⲙ : ⲙ̀ⲡⲓⲧⲩⲣⲁⲛⲛⲟⲥ.\nⲀϥϭⲟϫⲓ ⲛ̀ⲥⲁ ⲛⲓⲇⲉⲙⲱⲛ : ⲁϥⲧⲁⲗϭⲟ ⲛ̀ⲛⲓϣⲱⲛⲓ : ϩⲓⲧⲉⲛ ⲡⲓⲫⲱⲣϣ ⲉ̀ⲃⲟⲗ : ⲛ̀ⲧⲉ ⲛⲉϥϫⲓϫ ⲉⲑⲟⲩⲁⲃ.",
+     "ar": "التفسير: أنت طوباوي يا أبانا الأنبا مقار. المصباح المضيء لكافة الرهبان. ونلت نعمة النبوة. كمتنبيء مثل دانيال. وتضاعفت عليك الروح مثل اليشع. وقبلت قوة ضابطة، وكمل عليك القول المقدس. أن قوة عظيمة في صلاة البار، وبقوة المسيح أقمت الموتي. ورددت الخطاة إلي التوبة واتيت بهما اثنيهما معًا، بميجال مثل الذي أخذ الوزنتين، ووهبت لهما معًا حميم الروح. الذي للخليقة الجديدة. التي هي المعمودية المقدسة وجعلتهم فعلة في العبادة، والسيرة المقدسة. التي هي الرهبنة. وأكملوا توبتهم. ونالوا المغفرة من قبل سكب دموعهم. وصرت ساترًا لجسد أبينا الناسك العظيم انطونيوس. اللابس الروح. نحن نسألك يا شفيعنا. أبانا أنبا مقاره. لكي تطلب عنا أمام مخلصنا. ليصنع معنا رحمة. ويغفر لنا خطايانا.\nمن هنا يقال أمام أيقونة القديس ابو مقار\nأنبا أنطونيوس. أبصر الروح القدس. نازلا علي هؤلاء الرجال الثلاثة. الأول منهم أنبا أثناسيوس. ونال خلافة رئاسة الكهنوت. وأنبا باخوم. أعطي الشركة. وأبونا أبو مقار أخذ البارقليط. اتخذ قوة الهية. وموهبة الشفاء. بأزاء الأرواح الشريرة التي للشرير. ومنحه البارقليط سلطانًا. أن يدوس قوة المضاد. واضطهد الشياطين. وشفي الأمراض من قبل بسط يديه المقدسين. وصار نموًا للرهبان. وحمل النير الحلو. والحمل الخفيف وأكمل سعيه بشجاعة. وصار مركبة للفضائل. وأن اسم أبينا القديس أبي مقار. صار حلوًا في فم كل أحد كمثل الطيب إذا ما حرك. فإن الموضع كله يمتليء من الرائحة. نحن نطلب اليك يا أبانا المبارك. أطلب عنا أمام مخلصنا. لكي يثبتنا علي الإيمان الأرثوذكسي. وان يكملنا بالأسكيم المقدس. بصلوات هذا الأب. يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Bienheureux es-tu, ô notre père Anba Macaire, lampe brillante de tous les moines ! Tu as reçu la grâce de la prophétie, prophète comme Daniel ; l'esprit a été doublé sur toi comme sur Élisée ; tu as reçu une puissance souveraine, et en toi s'est accomplie la sainte parole : « La prière fervente du juste a une grande efficace » (Jc 5, 16).\nPar la puissance du Christ, tu as ressuscité les morts, ramené les pécheurs à la repentance ; tu les as amenés tous deux ensemble, comme celui qui reçut les deux talents, et tu leur as donné à tous deux le bain de l'Esprit, celui de la nouvelle création, qui est le saint baptême. Tu en as fait des ouvriers dans le culte divin et dans la sainte vie, qui est la vie monastique ; ils ont achevé leur repentance et reçu le pardon par l'effusion de leurs larmes. Et tu as enseveli le corps de notre père le grand ascète Antoine, revêtu de l'Esprit.\nNous te supplions, ô notre intercesseur, notre père Anba Macaire, de prier pour nous devant notre Sauveur, afin qu'il nous fasse miséricorde et nous pardonne nos péchés.\n<i>Ici, on dit devant l'icône de saint Abba Macaire :</i>\nAnba Antoine vit l'Esprit Saint descendre sur ces trois hommes. Le premier d'entre eux, Anba Athanase, reçut la succession du souverain sacerdoce ; Anba Pacôme reçut la vie commune ; et notre père Abba Macaire reçut le Paraclet. Il obtint une puissance divine et le don de guérison contre les esprits mauvais du Malin ; le Paraclet lui donna le pouvoir de fouler aux pieds la puissance de l'Adversaire. Il poursuivit les démons, guérit les maladies par l'imposition de ses saintes mains, et devint la croissance des moines. Il porta le joug doux et le fardeau léger, acheva sa course avec vaillance et devint un char des vertus.\nLe nom de notre saint père Abba Macaire est devenu doux dans la bouche de chacun, comme un parfum qui, lorsqu'on le remue, remplit de son odeur tout le lieu. Nous te supplions, ô notre père béni : prie pour nous devant notre Sauveur, afin qu'il nous affermisse dans la foi orthodoxe et nous rende parfaits par le saint <i>schème</i>. Par les prières de ce père, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲪⲁⲙⲉⲛⲱⲑ ⲡⲉ ⲡⲓⲁ̀ⲃⲟⲧ : ⲉ̀ⲧⲁⲕⲉ̀ⲙⲧⲟⲛ ⲙ̀ⲙⲟⲕ ⲛ̀ϧⲏⲧϥ : ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛ̀ⲥⲟⲩ ⲕ̅ⲍ̅ : ⲱ̀ ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲙⲁⲕⲁⲣⲓ.\nⲞⲩⲟϩ ϩⲏⲡⲡⲉ ⲁϥⲓ̀ ϣⲁⲣⲟⲕ : ⲛ̀ϫⲉ Ⲡⲓⲭⲉⲣⲟⲩⲃⲓⲙ ⲉⲧⲧⲏⲓ : ⲛⲉⲙ ϩⲁⲛⲭⲟⲣⲟⲥ ⲛ̀ⲁⲅⲅⲉⲗⲓⲕⲟⲛ : ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ.\nⲞⲩⲟϩ ⲛⲁϥⲥⲁϫⲓ ⲛⲉⲙⲁⲕ ⲡⲉ : ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩⲥⲟⲛ ⲛⲉⲙ ⲡⲉϥⲥⲟⲛ : ϫⲉ ⲭⲱⲗⲉⲙ ⲙ̀ⲙⲟⲕ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ : ϧⲉⲛ ⲡ̀ϩⲓⲥⲓ ⲛ̀ⲧⲉ ⲡⲓⲥⲱⲙⲁ.",
+     "ar": "التفسير: برمهات هو الشهر الذي تنيحت فيه. في اليوم السابع والعشرين يا أبانا أنبا مقاره. وهو ذا قد أتي إليك الشاروبيم مع صفوف الملائكة، والطغمات السمائية. وكان يتكلم معك، كأخ مع أخيه. قائلا. اسرع واخرج من تعب هذا الجسد. ولما امتلأت بعظم تهليل. قلت يا رب يسوع المسيح أسلم روحي بيديك. فتفرح وتتهلل براري شيهات. ويعبقون طيبًا مثل الأزهار. السلام للعظيم أبي مقار. رأس شيهات. السلام للعمود المضيء. اللامع بالفضائل. السلام للذي ترك عنه، كثرة غناه. السلام لمن رفض كل مجد هذا العالم. السلام لواضع الناموس للرهبنة. والفضائل العالية التي للروح القدس. السلام للمحبة الكاملة. كالشهادة الصادقة التي شهد بها عنك. الكاروبيم النوراني. السلام لمن أحب الوحدة والسكن في البرية. مثل شبل الليث. الساكن في ثقوب الأرض. السلام لمن تلقوه الطقوس العلوية. حتى سجد لمخلصنا الذي أحبته نفسه. السلام للعظيم أبي مقار مصباح الرهبنة. الذي صار منارة ذهب تلمع أكثر من الشمس. اقبل سؤالنا يا أبانا الصديق. لكي تشفع فينا. نحن الغير مستحقين.\n+ وفي هذا اليوم المقدس صلب مخلصنا الصالح. علي خشبة الصليب. بإرادته وحده. حتى خلص عبده آدم. والذين في رق العبودية. خلصهم من العبودية المرة. التي للشرير. أطلب من الرب عنا. يا أبانا القديس أبو مقار. ليغفر لنا خطايانا.",
+     "fr": "Baramhat est le mois où tu t'es endormi dans le Seigneur, le vingt-septième jour, ô notre père Anba Macaire. Et voici que le Chérubin est venu à toi, avec les chœurs des anges et les ordres célestes ; il te parlait comme un frère à son frère, disant : « Hâte-toi de sortir de la peine de ce corps. » Rempli d'une grande allégresse, tu as dit : « Seigneur Jésus-Christ, je remets mon esprit entre tes mains. » Les déserts de Scété se réjouissent et exultent, et ils exhalent un parfum comme des fleurs.\nSalut au grand Abba Macaire, chef de Scété. Salut à la colonne lumineuse, resplendissante de vertus. Salut à celui qui a abandonné la multitude de ses richesses. Salut à celui qui a rejeté toute la gloire de ce monde. Salut à celui qui a établi la loi de la vie monastique et les hautes vertus de l'Esprit Saint. Salut à la charité parfaite, selon le témoignage véridique que le Chérubin lumineux a rendu de toi. Salut à celui qui a aimé la solitude et la vie au désert, comme le petit du lion qui habite dans les cavernes de la terre. Salut à celui que les ordres d'en haut ont accueilli, jusqu'à ce qu'il se prosterne devant notre Sauveur, que son âme a aimé. Salut au grand Abba Macaire, lampe de la vie monastique, devenu un chandelier d'or qui brille plus que le soleil.\nReçois notre demande, ô notre père juste, afin que tu intercèdes pour nous, les indignes.\nEn ce jour saint, notre bon Sauveur fut crucifié sur le bois de la Croix, par sa seule volonté, afin de sauver son serviteur Adam ; et ceux qui étaient dans les liens de l'esclavage, il les a délivrés de l'amère servitude du Malin. Demande au Seigneur pour nous, ô notre saint père Abba Macaire, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "title": {
+    "fr": "Départ du juste empereur Constantin",
+    "ar": "نياحة الملك البار قسطنطين"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲦⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲡⲉⲕⲥ̀ⲧⲁⲩⲣⲟⲥ : ⲱ̀ Ⲡⲭ̅ⲥ̅ Ⲡⲉⲛⲛⲟⲩϯ : ⲧⲉⲛⲛⲁϩϯ ⲉ̀ⲣⲟⲕ : ⲛⲉⲙ ⲧⲉⲕⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ.\nⲪⲁⲓ ⲉ̀ⲧⲁϥⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ : ϩⲓⲧⲉⲛ ⲡⲉⲕⲟⲩⲁϩⲥⲁϩⲛⲓ : ⲡⲓⲙⲏⲓⲛⲓ ⲉ̀ⲧⲁⲩⲧⲏⲓϥ : ⲛ̀ⲛⲉⲕⲉ̀ⲃⲓⲁⲓⲕ.",
+     "ar": "التفسير: نسجد لصليبك أيها المسيح إلهنا. ونؤمن بك وبقيامتك. هذا الذي ظهر بأمرك. العلامة التي أعطيت لعبيدك. الذي هو قسطنطين الملك المحب لله. الذي أبصر الصليب في وسط السماء. وسمع لوقته الصوت الصادق. أن بهذا تغلب أعداءك. فصنع مثاله ذهب وفضة. وحمله إلى الحرب. فغلب أعداءه. فأرسل للوقت هيلانة أمه. وجمع من الأجناد إلى أورشليم. فطلبت ووجدت علامة وسلاح الخلاص. الصليب المقدس. المركبة النورانية. طوباك أنت أيها الملك المحب للإله. لأن السمائيين والأرضيين يكرمونك. لأنك طلبت فوجدت القوة المنيعة التي للصليب المحيي. ولبست سلاح ودرع الإيمان. بالثالوث المقدس. إذ حاربت في الحرب أعداءك بمثال الصليب. وكرزت باسمه في جميع العالم. وأظهرت صليبه المقدس. بصلواته يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Nous nous prosternons devant ta Croix, ô Christ notre Dieu, et nous croyons en toi et en ta résurrection. C'est elle qui est apparue sur ton ordre, le signe donné à tes serviteurs, c'est-à-dire à Constantin, l'empereur ami de Dieu, qui vit la Croix au milieu du ciel et entendit aussitôt la voix véridique : « Par ceci tu vaincras tes ennemis. »\nIl en fit une image d'or et d'argent et la porta à la guerre, et il vainquit ses ennemis. Aussitôt il envoya Hélène sa mère, avec une troupe de soldats, à Jérusalem ; elle chercha et trouva le signe et l'arme du salut, la sainte Croix, le char lumineux.\nBienheureux es-tu, ô empereur ami de Dieu, car les êtres célestes et terrestres t'honorent : tu as cherché et trouvé la puissance invincible de la Croix vivifiante ; tu as revêtu l'armure et la cuirasse de la foi en la sainte Trinité, lorsque tu as combattu tes ennemis à la guerre avec l'image de la Croix ; tu as prêché son nom dans le monde entier et manifesté sa sainte Croix.\nPar ses prières, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲀ̀ⲙⲱⲓⲛⲓ ⲧⲏⲣⲟⲩ ⲱ̀ ⲛⲓⲡⲓⲥⲧⲟⲥ : ⲛⲓϣⲏⲣⲓ ⲛ̀ⲧⲉ ϯⲟⲣⲑⲟⲇⲟⲝⲓⲁ̀ : ⲛ̀ⲧⲉⲛⲟⲩⲛⲟϥ ϧⲉⲛ ⲡⲁⲓⲉⲣⲫ̀ⲙⲉⲩⲓ̀ : ⲉⲧϯ ⲙ̀ⲫ̀ⲣⲁϣⲓ ⲛ̀ⲛⲓϩⲏⲧ.\nⲚ̀ⲧⲉ ⲡⲁⲓⲛⲓϣϯ ⲛ̀ⲟⲩⲣⲟ : Ⲕⲱⲥⲧⲁⲛⲧⲓⲛⲟⲥ ⲡⲓⲙⲁⲕⲁⲣⲓⲟⲥ : ⲉ̀ⲧⲁϥϯⲱ̀ⲟⲩ ⲙ̀Ⲡⲉⲛⲥⲱⲧⲏⲣ : ⲛⲉⲙ ⲡⲉϥⲥ̀ⲧⲁⲩⲣⲟⲥ ⲛ̀ⲣⲉϥϯ ⲙ̀ⲡⲱⲛϧ.",
+     "ar": "التفسير : تعالوا كلكم أيها المؤمنون.أولاد الأرثوذكسية. لنفرح في هذا التذكار. المفرح للقلوب. الذي للملك العظيم. قسطنطين المغبوط. الذي مجد مخلصنا وصليبه المحيي. لما رأي كواكبًا تضيء علي مثال الصليب فتعجب جدًا. وتقصي من أجناده قائلا: هذه العلامة التي أنا أراها مضيئة جدًا. لمن من الآلهة هي. لكي أعبده. فأجابه جندي كبير في أيامه. اسمه أوسفنيوس، مؤمن بالمسيح يسوع. وقال يا سيدي الملك المحب للإله تعيش إلي الأبد. هذه العلامة التي تراها. هي علامة يسوع المسيح ربنا. وهذه هي علامة الصليب المقدس المجيد الذي صلب عليه حتى خلص العالم كله، ولوقته آمن الملك قسطنطين بالمسيح، ووضع علامة الصليب علي تاج مملكته، وأمر اجناده أن يذهبوا إلي كل موضع، ويخرجوا المعتقلين علي اسم يسوع المسيح. وأن يبجلوا رؤساء الكهنة. وسبع رتب الكنيسة، وأن يغلقوا أبواب البرابي. ويفتحوا الكنائس. فسمع الأساقفة وفرحوا. وابتهج القسوس، وسبع طغمات الكنيسة. مجدوا إله السماء. طوباك أنت يا قسطنطين، لأنك أحببت الإيمان، لأجل هذا أحياك الله في كورة الأحياء. أطلب من الرب عنا. أيها الملك البار قسطنطين الطوباوي ليغفر لنا خطايانا.",
+     "fr": "Venez tous, ô croyants, enfants de l'Orthodoxie, réjouissons-nous en cette mémoire qui réjouit les cœurs, celle du grand empereur Constantin le bienheureux, qui a glorifié notre Sauveur et sa Croix vivifiante.\nLorsqu'il vit des étoiles briller en forme de croix, il fut saisi d'admiration et s'enquit auprès de ses soldats, disant : « Ce signe que je vois si resplendissant, à quel dieu appartient-il, afin que je l'adore ? » Un soldat, grand en son temps, nommé Eusébios, croyant en Jésus-Christ, lui répondit : « Ô mon seigneur, l'empereur ami de Dieu, vis éternellement ! Ce signe que tu vois est le signe de Jésus-Christ notre Seigneur ; c'est le signe de la sainte et glorieuse Croix, sur laquelle il fut crucifié pour sauver le monde entier. »\nAussitôt l'empereur Constantin crut au Christ ; il plaça le signe de la Croix sur la couronne de son empire et ordonna à ses soldats d'aller en tout lieu libérer les prisonniers détenus pour le nom de Jésus-Christ, d'honorer les grands prêtres et les sept ordres de l'Église, de fermer les portes des temples païens et d'ouvrir les églises. Les évêques l'apprirent et se réjouirent ; les prêtres et les sept ordres de l'Église exultèrent et glorifièrent le Dieu du ciel.\nBienheureux es-tu, ô Constantin, car tu as aimé la foi ; c'est pourquoi Dieu t'a fait vivre dans la terre des vivants. Demande au Seigneur pour nous, ô juste et bienheureux empereur Constantin, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "title": {
+    "fr": "Fête glorieuse de l'Annonciation, pleine de salut",
+    "ar": "عيد البشارة المجيد المملوء خلاصًا"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀϥⲓ̀ ⲛ̀ϫⲉ ⲡⲓⲥ̀ⲛⲟⲩ : ⲁ̀ ⲛⲓⲉ̀ϩⲟⲟⲩ ⲙⲟϩ ⲉ̀ⲃⲟⲗ : ⲛ̀ⲧⲉ ⲡ̀ϫⲓⲛⲉⲣⲣⲱⲙⲓ : ⲛ̀ⲧⲉ Ⲡⲉⲛⲥⲱⲧⲏⲣ.\nⲘⲁⲣⲉⲥⲟⲩⲛⲟϥ ⲛ̀ϫⲉ ⲧ̀ⲫⲉ : ⲛ̀ⲧⲉ ⲡ̀ⲕⲁϩⲓ ⲑⲉⲗⲏⲗ : ϫⲉ ⲁ̀ Ⲡ̅ⲟ̅ⲥ̅ ϫⲉⲙⲡ̀ϣⲓⲛⲓ : ⲉ̀ⲛⲁⲓ ϧⲁ ⲡⲉϥⲗⲁⲟⲥ.\n(Devant l'icône de l'Annonciation ou de la Vierge :)\nϮϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛⲉ : ⲛ̀ⲟⲩⲥⲁϫⲓ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲛ : ⲫⲏⲉ̀ⲧⲁϥⲃⲉⲃⲓ ⲙ̀ⲙⲟϥ : ⲛ̀ϫⲉ ⲡ̀ϩⲏⲧ ⲛ̀Ⲇⲁⲩⲓⲇ.\nϪⲉ ⲅⲁⲣ Ⲡ̀ϣⲏⲣⲓ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲉ̀ⲃⲟⲗϧⲉⲛ Ⲫ̀ⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲧⲉⲣⲉⲙⲁⲥϥ ⲥⲱⲙⲁⲧⲓⲕⲱⲥ : ⲉ̀ⲧⲉ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅.\nⲤⲱⲧⲉⲙ ⲱ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ : ⲣⲉⲕ ⲡⲉⲙⲁϣϫ : ⲁ̀ⲣⲓⲡ̀ⲱⲃϣ ⲙ̀ⲡⲉⲗⲁⲟⲥ : ⲛⲉⲙ ⲡ̀ⲏⲓ ⲛ̀ⲧⲉ ⲡⲉⲓⲱⲧ.\nϪⲉ ⲁ̀ ⲡ̀ⲟⲩⲣⲟ : ⲉⲣⲉⲡⲓⲑⲩⲙⲓⲛ ⲉ̀ⲡⲉⲥⲁⲓ : ϫⲉ ⲟⲩⲏⲓ ⲛ̀ⲑⲟϥ ⲡⲉ Ⲡⲉϭ̅ⲥ̅ : ⲛⲉⲙ Ⲡⲉⲛⲟⲩϯ ⲉⲩⲥⲟⲡ.\nⲚ̀ⲑⲟ ⲧⲉⲣⲉϥⲁⲓ ϧⲉⲛ ⲧⲉⲛⲉϫⲓ : ⲙ̀ⲡⲓⲁ̀ⲭⲱⲣⲓⲧⲟⲥ : ⲟⲩⲟϩ ⲉ̀ⲣⲉⲣⲁϣⲓ ⲛⲉⲙⲉ : ⲛ̀ϫⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ.\nϪⲉ ⲅⲁⲣ ⲁϥⲥⲟⲃϯ ⲙ̀ⲙⲟϥ : ⲛ̀ⲟⲩⲙⲁⲛ̀ϣⲱⲡⲓ ⲛ̀ϧⲏϯ : ⲙⲉⲛⲉⲛⲥⲁ ⲑ̀ⲣⲉⲙⲁⲥϥ : ⲉ̀ⲣⲉⲟ̀ϩⲓ ⲉ̀ⲣⲉⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ.",
+     "ar": "التفسير: الزمان حضر وكملت الايام. التي لتأنس مخلصنا. فلتفرح السماء وتتهلل الأرض. لأن الرب افتقد بالرحمة شعبه. أرسل يده من العلاء، ليخلص جنسنا من أيدي العدو. ويخرج من صهيون مخلص يرد النفاق من يعقوب، ويعتقنا من العبودية التي للجبار، كعظيم رحمته. أرسل غبريال من عند الرب، إلي مدينة في الجليل تسمي ناصرة. إلى عذراء من بيت داود اسمها مريم ابنة يواقيم. وأنه عزاها وسلم عليها. قائلا السلام لك أيتها الممتلئة نعمة. الرب معك. الله تطلع من السماء. لم يجد مختارة تشبهك. فلهذا أرسلني لأبشرك بميلاد ابنه الكلمة بالجسد. هو يعطيه كرسي داود أبيه. ويملك علي بيت يعقوب إلي الأبد. وأنت تتعجبين من هذا الأمر العجيب الجديد. لأنه سر إلهي الذي صار في البشر.\nمن هنا يقال أمام أيقونة البشارة أو العذراء مريم\nأنا أبشرك بقول صالح، فاض به قلب داود، لأن ابن صالح من أب صالح تلدينه جسديًا الذي هو يسوع المسيح. إسمعي أيتها العذراء، واصغي بسمعك، وانسي شعبك، وبيت أبيك، لأن الملك قد اشتهي حسنك، لأنه ربك وإلهك معًا، وانت تحملين في بطنك الغير المحتوي. وسيفرح معك العالم كله، لأنه اعد له مسكنًا فيك، وبعد ان تلدينه تبقين عذراء. فقالت العذراء والدة الإله القديسة،ان كان الرب الإله قد ذكر رحمته لنا. وسر أن يأخذ مني جسدًا. فأنا عبدته وبنت أمته. ها أنا ذا عبدة للرب. يكون لي كقولك أيها الملاك. رجاء صالح يكون لك. من قبل هذه البشارة، أيتها الممتلئة نعمة إفرحي وتهللي، لأنك تلدين ابنًا، وهو ابن الله الآب، وهو الذي يحل حزن قلب. ولعنة حواء أمنا الأولي. كمسرة أبيه والروح القدس. أتي وخلصنا وغفر خطايانا.",
+     "fr": "Le temps est venu, et les jours de l'incarnation de notre Sauveur sont accomplis. Que le ciel se réjouisse et que la terre exulte, car le Seigneur a visité son peuple dans sa miséricorde. Il a envoyé sa main d'en haut pour sauver notre race des mains de l'ennemi ; et « le libérateur viendra de Sion, et il détournera de Jacob les impiétés » (Rm 11, 26) ; il nous affranchit de la servitude du tyran, selon sa grande miséricorde.\nGabriel fut envoyé par le Seigneur dans une ville de Galilée appelée Nazareth, auprès d'une vierge de la maison de David, nommée Marie, fille de Joachim. Il la consola et la salua, disant : « Je te salue, toi à qui une grâce a été faite ; le Seigneur est avec toi » (Lc 1, 28). « Dieu a regardé du ciel et n'a trouvé aucune élue qui te ressemble ; c'est pourquoi il m'a envoyé t'annoncer la naissance de son Fils, le Verbe, selon la chair. \"Le Seigneur Dieu lui donnera le trône de David, son père. Il régnera sur la maison de Jacob éternellement\" (Lc 1, 32-33). » Et tu t'étonnes de cette chose admirable et nouvelle, car c'est un mystère divin qui s'est accompli parmi les hommes.\n<i>Ici, on dit devant l'icône de l'Annonciation ou de la Vierge Marie :</i>\nJe t'annonce une bonne parole, qui a jailli du cœur de David : car c'est un Fils bon, issu d'un Père bon, que tu enfanteras selon la chair, Jésus-Christ. « Écoute, ma fille, vois, et prête l'oreille ; oublie ton peuple et la maison de ton père. Le roi porte ses désirs sur ta beauté ; puisqu'il est ton seigneur, rends-lui tes hommages » (Ps 45, 11-12). Tu porteras en ton sein celui que rien ne contient, et le monde entier se réjouira avec toi, car il s'est préparé en toi une demeure ; et après l'avoir enfanté, tu demeureras vierge.\nLa Vierge, la sainte Mère de Dieu, dit : « Si le Seigneur Dieu s'est souvenu de sa miséricorde envers nous et qu'il lui a plu de prendre chair de moi, je suis sa servante et la fille de sa servante. \"Je suis la servante du Seigneur ; qu'il me soit fait selon ta parole\" (Lc 1, 38), ô ange. Qu'une bonne espérance soit pour toi, à cause de cette annonce. »\nÔ pleine de grâce, réjouis-toi et exulte, car tu enfanteras un Fils, et il est le Fils de Dieu le Père ; c'est lui qui délie la tristesse du cœur et la malédiction d'Ève, notre première mère. Selon le bon plaisir de son Père et de l'Esprit Saint, il est venu, nous a sauvés et a pardonné nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nⲦⲉⲛⲱϣ ⲉ̀ϩ̀ⲣⲏⲓ ϩⲁⲣⲟⲕ Ⲫ̀ϯ : ϧⲉⲛ ⲛⲉⲛϩⲟϫϩⲉϫ ⲛⲉⲙ ⲛⲉⲛⲑ̀ⲗⲩⲯⲓⲥ : ⲣⲉⲕ ⲛⲓⲫⲏⲟⲩⲓ̀ ⲁ̀ⲙⲟⲩ ⲉ̀ⲡⲉⲥⲏⲧ : ⲥⲱϯ ⲙ̀ⲙⲟⲛ ϧⲉⲛ ⲛⲉⲛⲡ̀ⲗⲁⲛⲏ.\nⲘⲁⲧⲟⲩⲛⲟⲥ ⲧⲉⲕϫⲟⲙ ⲁ̀ⲙⲟⲩ ⲉ̀ⲫ̀ⲛⲁϩⲙⲉⲛ : ⲫⲏⲉⲧϩⲉⲙⲥⲓ ϩⲓϫⲉⲛ Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ : ⲙⲁⲣⲟⲩⲉⲣϣⲟⲣⲡ ⲛ̀ⲧⲁϩⲟⲛ ⲛ̀ϫⲱⲗⲉⲙ : ⲛ̀ϫⲉ ⲛⲉⲕⲙⲉⲧϣⲉⲛϩⲏⲧ ⲉⲧⲟϣ.",
+     "ar": "التفسير: نحن نصرخ نحوك يا الله. في ضيقنا وشدائدنا.طأطيء السموات وانزل ونجنا من ضلالتنا. إنهض قوتك وتعال لتنجينا. أيها الجالس فوق الشاروبين. فلتسبق وتدركنا رأفتك الجزيلة سريعًا. لأنك انت هو الذي تسبحك الطغمات السمائية. أظهر أمام أفرايم وبنيامين ومنسي، لأن حضورك الينا أيها المسيح يسوع مخلصنا. صار لامعًا ومستوجبًا كل إكرام. سر عجيب وممجد مرتفع صنعته بالتدبير، من أجل خلاص البشر. في آخر الأزمان. أتيت وصرت تحت الناموس أنت الذي أعطيت الناموس للجميل الوجه موسي.\n+ في الشهر السادس. قال القديس الإنجيلي. بشرت مريم. أرسل غبريال خادمًا لخلاصنا. أرسل العبد الغير المتجسد، إلي العذراء الغير دنسة. أرسل غبريال حاملا للدعوة الجديدة. أرسل الحر إلي الفتاة العفيفة. أرسل غبريال ليعد العرش الحقيقي. أرسل غبريال إلي القصر النفساني. سر عجيب وفوق المجد رفيع. لأن كلمة الآب أتي وصار مع الناس. نسجد له ونمجده. وأبيه الغير مدرك. والروح القدس المعزي. لأنه أتي وخلصنا له المجد.",
+     "fr": "Nous crions vers toi, ô Dieu, dans notre détresse et nos tribulations : « Éternel, abaisse tes cieux, et descends ! » (Ps 144, 5), et délivre-nous de notre égarement. « Réveille ta force, et viens à notre secours » (Ps 80, 3), « toi qui es assis sur les chérubins » (Ps 80, 2). « Que tes compassions viennent en hâte au-devant de nous » (Ps 79, 8), car c'est toi que louent les ordres célestes. « Devant Éphraïm, Benjamin et Manassé » (Ps 80, 3), manifeste-toi ; car ta venue vers nous, ô Christ Jésus notre Sauveur, est devenue resplendissante et digne de tout honneur.\nMystère admirable, glorieux et sublime, que tu as accompli selon l'économie du salut des hommes ! À la fin des temps, tu es venu et tu t'es soumis à la Loi, toi qui as donné la Loi à Moïse au beau visage.\nAu sixième mois, dit le saint évangéliste, Marie reçut l'annonce. Gabriel fut envoyé, serviteur de notre salut. Le serviteur incorporel fut envoyé à la Vierge immaculée. Gabriel fut envoyé, porteur de l'appel nouveau. L'être libre fut envoyé à la jeune fille chaste. Gabriel fut envoyé pour préparer le trône véritable. Gabriel fut envoyé au palais doué d'âme. Mystère admirable, plus élevé que la gloire : car le Verbe du Père est venu et a demeuré avec les hommes. Nous nous prosternons devant lui et le glorifions, avec son Père incompréhensible et l'Esprit Saint Consolateur, car il est venu et nous a sauvés. À lui la gloire."
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "title": {
+    "fr": "Mémoire du vénérable archange Gabriel, l'annonciateur",
+    "ar": "تذكار رئيس الملائكة الجليل غبريال المبشر"
+   },
+   "hymns": [
+    {
+     "mode": "adam",
+     "label": {
+      "fr": "Tropaire sur le mode Adam",
+      "ar": "الطرح الآدام"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲁ̀ⲇⲁⲙ\nⲀ̀ ⲡⲓⲡⲁⲛⲥⲟⲫⲟⲥ : Ⲗⲟⲩⲕⲁⲥ ⲡⲓⲥⲏⲓⲛⲓ ⲙ̀ⲙⲏⲓ : ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ : ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ.\nⲰϣ ⲉ̀ⲃⲟⲗ ⲉ̀ⲣⲟⲛ : ϧⲉⲛ ⲡⲉϥⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ : ⲉ̀ⲧⲁϥⲥⲁϫⲓ ⲛ̀ϧⲏⲧϥ.\n(Devant l'icône de l'archange Gabriel :)\nⲬⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ : ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ : ⲫⲏⲉⲑⲙⲉϩ ⲛ̀ⲛⲁⲓ : ⲛⲉⲙ ⲙⲉⲧϣⲁⲛⲁϩⲑⲏϥ.\nⲬⲉⲣⲉ ⲡⲓⲣⲉϥⲥⲟⲃϯ : ⲙ̀ⲡⲓⲁ̀ⲅⲁⲑⲟⲛ : ⲉⲑⲙⲏⲛ ⲛ̀ⲛⲓⲉ̀ⲱⲛ : ⲙ̀ⲡ̀ⲅⲉⲛⲟⲥ ⲛ̀ⲛⲓⲣⲱⲙⲓ.\nⲬⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ : ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ : ϫⲉ ϯⲟⲓⲕⲟⲩⲙⲉⲛⲏ ⲧⲏⲣⲥ : ⲁⲥⲛⲁϩⲙⲉⲧ ⲉ̀ⲃⲟⲗϩⲓⲧⲟⲧⲕ.\nⲬⲉⲣⲉ ⲡⲓⲁ̀ϧⲱⲙ : ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ : ⲫⲏⲉⲧⲉ ⲛⲉϥⲧⲉⲛϩ ⲉⲩⲣⲏⲧ : ⲛ̀ⲟⲩⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ ⲉⲥⲥⲟⲧⲡ.\nⲬⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ : ⲫⲏⲉ̀ⲧⲁ Ⲫ̀ϯ ⲟⲩⲟⲣⲡϥ : ⲉ̀Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ : ϯϣⲉⲗⲉⲧ ⲉⲑⲟⲩⲁⲃ.\nⲬⲉⲣⲉ ⲡⲓⲗⲁⲙⲡⲁⲥ : ⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ ⲉⲧϯⲙⲏⲓⲛⲓ : ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ ⲙ̀ⲙⲏⲓ : ⲉⲑⲙⲏⲛ ⲉ̀ⲃⲟⲗ ϣⲁ ⲉ̀ⲛⲉϩ.",
+     "ar": "التفسير: إن الحكيم لوقا الطبيب الحقيقي. الرسول الطاهر الإنجيلي. صرخ إلينا في إنجيله بالروح القدس المتكلم فيه قائلا. ارسل غبريال من عند الرب. إلي مدينة الجليل تسمي الناصرة. إلي عذراء من بيت داود اسمها مريم، ابنة يواقيم. فعزاها وسلم عليها قائلا: السلام لك أيتها الممتلئة نعمة الرب معك، أنا هو غبريال رئيس الملائكة. وليس العدو الحية. فلا تخافي أنت، لأن الغير مستطاع عند الناس، هو مستطاع عند الله.\n+ وانا اتجاسر أن اتكلم بكرامتك. أيها النسر العظيم الروحاني. غبريال عظيم رؤساء الملائكة. الرسول الحقيقي. الغير متجسد. من يقدر ان ينطق بكرامة غبريال. والمجد الرفيع المحيط به. أنت خادم وروح. نار ملتهبة. انت غير متجسد ومبشر. أنت رسول أمام سيدك. أنت مهيء الخيرات.\nمن هنا يقال أمام أيقونة رئيس الملائكة غبريال المبشر\nالسلام لغبريال رئيس الملائكة. الممتلئ من الرحمة والرأفة. السلام لمعد الخير. الدائم إلي الدهر لجنس البشر السلام لغبريال رئيس الملائكة. لأن المسكونة كلها خلصت من قبلك. السلام للنسر الروحاني، الذي أجنحته موسوقة بطيب مختار. السلام لغبريال الذي أرسله الله. إلى مريم العذراء العروس المقدسة. السلام للمصباح المضيء الذي يدل علي النور الحقيقي الباقي إلي الأبد. السلام لغبريال المبشر المختار. السلام لاسفهسلار جميع الملائكة. السلام لرسول رب القوات، حامل السر الخفي العجيب. السلام لغبريال رئيس الملائكة. رئيس أجناد قوات السموات. السلام للختن الطاهر، الذي للعريس الحقيقي يسوع المسيح ابن الله الحي. السلام لغبريال رئيس الملائكة. المبشر الطاهر بالخيرات. السلام لرسول يسوع المسيح، الذي ائتمنه علي سره. بشفاعة رئيس الملائكة غبريال، يا رب أنعم لنا بغفران خطايانا.",
+     "fr": "Le sage Luc, le vrai médecin, le pur apôtre et évangéliste, nous a crié dans son Évangile, par l'Esprit Saint qui parlait en lui : Gabriel fut envoyé par le Seigneur dans une ville de Galilée appelée Nazareth, auprès d'une vierge de la maison de David, nommée Marie, fille de Joachim. Il la consola et la salua, disant : « Je te salue, toi à qui une grâce a été faite ; le Seigneur est avec toi » (Lc 1, 28). « Je suis Gabriel, l'archange, et non l'ennemi, le serpent. Ne crains donc pas, car \"ce qui est impossible aux hommes est possible à Dieu\" (Lc 18, 27). »\nEt moi, j'ose parler de ton honneur, ô grand aigle spirituel, Gabriel, le grand parmi les archanges, le véritable messager incorporel. Qui pourra dire l'honneur de Gabriel et la gloire sublime qui l'entoure ? Tu es serviteur et esprit, feu flamboyant ; tu es incorporel et annonciateur ; tu es un messager devant ton Maître ; tu prépares les biens.\n<i>Ici, on dit devant l'icône de l'archange Gabriel, l'annonciateur :</i>\nSalut à Gabriel, l'archange, plein de miséricorde et de compassion. Salut à celui qui prépare le bien, qui demeure à jamais pour la race des hommes. Salut à Gabriel l'archange, car l'univers entier a été sauvé par toi. Salut à l'aigle spirituel, dont les ailes sont chargées d'un parfum de choix. Salut à Gabriel, que Dieu a envoyé à Marie, la Vierge, la sainte Épouse. Salut à la lampe brillante, qui annonce la vraie lumière qui demeure éternellement. Salut à Gabriel, l'annonciateur élu. Salut au généralissime de tous les anges. Salut au messager du Seigneur des puissances, porteur du mystère caché et admirable. Salut à Gabriel l'archange, chef des armées des puissances des cieux. Salut à l'ami de l'Époux pur, du véritable Époux, Jésus-Christ, le Fils du Dieu vivant. Salut à Gabriel l'archange, le pur annonciateur des biens. Salut au messager de Jésus-Christ, qui lui a confié son mystère.\nPar l'intercession de l'archange Gabriel, Seigneur, accorde-nous le pardon de nos péchés."
+    },
+    {
+     "mode": "watos",
+     "label": {
+      "fr": "Tropaire sur le mode Watos",
+      "ar": "الطرح الواطس"
+     },
+     "cop": "Ⲯⲁⲗⲓ ⲏ̀ⲭⲟⲥ ⲃⲁⲧⲟⲥ\nϮⲛⲁⲉⲣⲧⲟⲗⲙⲁⲛ ⲛ̀ⲧⲁⲥⲁϫⲓ : ⲛ̀ⲧⲁϫⲱ ⲙ̀ⲡ̀ⲧⲁⲓⲟ̀ : ⲙ̀ⲡⲁⲓ ⲁ̀ⲥⲱⲙⲁⲧⲟⲥ : ⲡⲓⲛⲓϣϯ ⲛ̀ⲥ̀ⲧⲣⲁⲧⲏⲅⲟⲥ : Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ.\nⲠⲁⲓ ⲗⲓⲧⲟⲩⲣⲅⲟⲥ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ : ⲛ̀ⲣⲉϥϣⲉⲙϣⲓ ⲛ̀ϯⲦ̀ⲣⲓⲁⲥ : ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ : Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ.",
+     "ar": "التفسير: أنا أتجاسر وانطق، وأقص كرامة هذا الغير الجسداني. العظيم في جنود الله. غبريال رئيس الملائكة، الخادم الصالح. خادم الثالوث، رئيس الملائكة الطاهر، غبريال رئيس الملائكة. هذا الذي اختاره الله، في طغمات السمائيين، وأقامه يطلب عن البشرية. الله اختار غبريال، وصيره رئيس الملائكة، وأسمعه صوتًا أن الله في البشر، من أجل ناسوته مخلصنا. الله أرسل غبريال رئيس الملائكة الطاهر، بشر القديسين، بأسرار مرتفعة. غبريال هو الذي ظهر، لزكريا الكاهن عن يمين المذبح، وبشره بيوحنا. غبريال هو الذي كان مع دانيال النبي، حتى فسر جميع أحلام\nبختنصر الملك. غبريال هو الذي ظهر لمرتمريم العذراء، ببشارة الحرية، حتى ولدت ابن الله. غبريال هو الذي بشر الرعاة في الحقل قائلا اليوم قد ولد مخلص في بيت لحم.\n+ وفي هذا اليوم المقدس، التذكار المكرم الذي للبار شمشون. قاضي بني إسرائيل هذا كان الله معه كل أيام حياته، ومنحه قوة عظيمة، حتى قهر جميع أعدائه.\n+ وفيه تذكار الشهيد يعقوب الفارسي. هذا الذي قطعوا جميع أعضائه وعقله في السموات. أطلب من الرب عنا يا شمشون الصديق. ويعقوب الفارسي. ليغفر لنا خطايانا.",
+     "fr": "J'ose parler et raconter l'honneur de cet être incorporel, grand parmi les armées de Dieu : Gabriel l'archange, le bon serviteur, le serviteur de la Trinité, le pur archange, Gabriel l'archange.\nC'est lui que Dieu a choisi parmi les ordres célestes et qu'il a établi pour intercéder en faveur de l'humanité. Dieu a choisi Gabriel, l'a fait archange et lui a fait entendre une voix : Dieu sera parmi les hommes, par l'humanité de notre Sauveur. Dieu a envoyé Gabriel, le pur archange, annoncer aux saints des mystères sublimes. C'est Gabriel qui apparut à Zacharie le prêtre, à droite de l'autel, et lui annonça Jean. C'est Gabriel qui était avec Daniel le prophète, jusqu'à ce qu'il eût interprété tous les songes du roi Nabuchodonosor. C'est Gabriel qui apparut à sainte Marie la Vierge, avec l'annonce de la liberté, jusqu'à ce qu'elle enfantât le Fils de Dieu. C'est Gabriel qui annonça aux bergers dans les champs, disant : « Aujourd'hui, dans la ville de David, il vous est né un Sauveur » (Lc 2, 11).\nEn ce jour saint est la mémoire vénérable du juste Samson, juge des enfants d'Israël. Dieu était avec lui tous les jours de sa vie et lui accorda une grande force, au point qu'il vainquit tous ses ennemis.\nEn ce jour aussi est la mémoire du martyr Jacques le Perse, dont on coupa tous les membres, tandis que son esprit était dans les cieux. Demandez au Seigneur pour nous, ô Samson le juste et Jacques le Perse, afin qu'il nous pardonne nos péchés."
+    }
+   ]
+  }
+ ]
+}

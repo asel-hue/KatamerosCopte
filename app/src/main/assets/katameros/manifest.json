@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 4,
-  "updatedAt": "2026-11-25",
+  "contentVersion": 5,
+  "updatedAt": "2026-12-03",
   "languages": [
     {
       "code": "fr",
@@ -484,6 +484,58 @@
     "cop/texts.json": {
       "sha256": "f06f317f5dd2ffd797d9e057e4d45d605158ded675dffe753fdcaf7e40b94da4",
       "size": 167
+    },
+    "difnar/01.json": {
+      "sha256": "7c797f49eb7c9d2367c44841f7ca82ce8f07cbe75ac80ad2551e6efda6f710c5",
+      "size": 219467
+    },
+    "difnar/02.json": {
+      "sha256": "99298502ce1f2e369606d10b9de1c7bdc4b9feda5e2636957f127308e236b386",
+      "size": 204432
+    },
+    "difnar/03.json": {
+      "sha256": "f3fdbbaa5bfd13f55bf3c02030e150f4f2a8be200aec967b0a7c558932ac83be",
+      "size": 244737
+    },
+    "difnar/04.json": {
+      "sha256": "c4b71ce4b7e69facd58f84ab439aa4f477c1f05b1bf038b10c56487ec58be859",
+      "size": 260336
+    },
+    "difnar/05.json": {
+      "sha256": "2a3b24fcd0ab7c9427b54b37009265c430659fd69db43b057baee866e7fdae41",
+      "size": 268134
+    },
+    "difnar/06.json": {
+      "sha256": "5fb5702c22db42554e588c6ab8da9bc8b775b74a017edbf12f019d64675d02da",
+      "size": 227143
+    },
+    "difnar/07.json": {
+      "sha256": "535663784c5beece57508677ff4daa150a10a540fd556c8f058cc429a53a0a4b",
+      "size": 234207
+    },
+    "difnar/08.json": {
+      "sha256": "8dde38605cc7be3273e9ce1a21286fde3552f97bc52d92abd2923daa6dd674bd",
+      "size": 224054
+    },
+    "difnar/09.json": {
+      "sha256": "03bb48500a646c6f0e3bc2058e67a08667afdf6947f6cb57ccd2d0f663f6d560",
+      "size": 247773
+    },
+    "difnar/10.json": {
+      "sha256": "3509430347d83024a57920078642cc81343991735b70f501f30d8f00ab9f7d47",
+      "size": 242893
+    },
+    "difnar/11.json": {
+      "sha256": "246967a78f93c4face0306b0350f2b07b5195a4db664f6caee9d94b1e481e0c3",
+      "size": 243680
+    },
+    "difnar/12.json": {
+      "sha256": "67c48cace788467d20ab801f4cd0e3c17bb1aaf7bf361ba816c22f3210fcfb9e",
+      "size": 225370
+    },
+    "difnar/13.json": {
+      "sha256": "351ab3ac053a7f92b5efbb44fab5cf67909b5d6be8a234e74d6b208da409d777",
+      "size": 63432
     },
     "en/bible/1.json": {
       "sha256": "cfaea7ba34cfec27d759fe737fe6bad3eaa40d48c702211896b7ba90bfdf3aa3",

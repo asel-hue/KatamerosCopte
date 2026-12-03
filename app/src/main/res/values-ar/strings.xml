@@ -49,9 +49,20 @@
     <string name="collapse_all">طي الكل</string>
     <string name="reading_language">لغة القراءات</string>
     <string name="calendar">التقويم</string>
-    <string name="calendar_search">ابحث عن عيد أو قديس</string>
+    <string name="calendar_search">ابحث عن عيد أو صوم</string>
     <string name="calendar_until">حتى %1$s</string>
     <string name="calendar_no_result">لا توجد نتائج</string>
     <string name="previous_year">السنة السابقة</string>
     <string name="next_year">السنة التالية</string>
+    <string name="nav_readings">قراءات اليوم</string>
+    <string name="nav_calendar">الأعياد والأصوام</string>
+    <string name="nav_synaxarium">السنكسار</string>
+    <string name="planning_coptic">قبطي</string>
+    <string name="planning_gregorian">ميلادي</string>
+    <string name="planning_coptic_year">سنة %1$d للشهداء</string>
+    <string name="planning_mode">نوع التاريخ</string>
+    <string name="nav_difnar">الدفنار</string>
+    <string name="open_menu">فتح القائمة</string>
+    <string name="difnar_language">لغة الدفنار</string>
+    <string name="difnar_missing">لا يوجد دفنار لهذا اليوم.</string>
 </resources>
