@@ -42,6 +42,11 @@ class Prefs(context: Context) {
             ?: primaryLanguage.takeIf { it == LANG_AR } ?: LANG_FR
         set(value) = prefs.edit { putString(KEY_DIFNAR, value) }
 
+    /** Langue du Synaxaire (fr, ar ou en) ; par défaut la langue de l'application. */
+    var synaxariumLanguage: String
+        get() = prefs.getString(KEY_SYNAXARIUM, null)?.takeIf { it in PRIMARY_LANGUAGES } ?: primaryLanguage
+        set(value) = prefs.edit { putString(KEY_SYNAXARIUM, value) }
+
     /** Plannings du Synaxaire et du Difnar : jours coptes (vrai) ou grégoriens. */
     var planningCoptic: Boolean
         get() = prefs.getBoolean(KEY_PLANNING_COPTIC, true)
@@ -81,6 +86,7 @@ class Prefs(context: Context) {
         private const val KEY_PRIMARY = "primary_language"
         private const val KEY_SECONDARY = "secondary_language"
         private const val KEY_DIFNAR = "difnar_language"
+        private const val KEY_SYNAXARIUM = "synaxarium_language"
         private const val KEY_PLANNING_COPTIC = "planning_coptic"
         private const val KEY_PLANNING_MONTH = "planning_month"
         private const val KEY_LAST_UPDATE_CHECK = "last_update_check"

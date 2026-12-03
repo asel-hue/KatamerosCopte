@@ -84,7 +84,7 @@ class PlanningActivity : AppCompatActivity() {
     private var shownSettings: String? = null
     private val adapter = RowsAdapter()
     private val locale: Locale get() = resources.configuration.locales[0]
-    private val language: String get() = if (kind == Kind.DIFNAR) prefs.difnarLanguage else prefs.primaryLanguage
+    private val language: String get() = if (kind == Kind.DIFNAR) prefs.difnarLanguage else prefs.synaxariumLanguage
 
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
@@ -107,11 +107,20 @@ class PlanningActivity : AppCompatActivity() {
             if (kind == Kind.DIFNAR) R.id.nav_difnar else R.id.nav_synaxarium,
         ) { visibleDate() }
 
-        binding.toolbar.menu.findItem(R.id.action_language).isVisible = kind == Kind.DIFNAR
         binding.toolbar.setOnMenuItemClickListener { item ->
             when (item.itemId) {
                 R.id.action_today -> show(LocalDate.now())
-                R.id.action_language -> DifnarLanguage.choose(this, binding.toolbar, prefs) { refreshIfChanged() }
+                R.id.action_language -> if (kind == Kind.DIFNAR) {
+                    PlanningLanguage.choose(this, binding.toolbar, Difnar.LANGUAGES, prefs.difnarLanguage) {
+                        prefs.difnarLanguage = it
+                        refreshIfChanged()
+                    }
+                } else {
+                    PlanningLanguage.choose(this, binding.toolbar, Prefs.PRIMARY_LANGUAGES, prefs.synaxariumLanguage) {
+                        prefs.synaxariumLanguage = it
+                        refreshIfChanged()
+                    }
+                }
                 R.id.action_settings -> startActivity(Intent(this, SettingsActivity::class.java))
                 else -> return@setOnMenuItemClickListener false
             }
