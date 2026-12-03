@@ -38,11 +38,19 @@
                 android:src="@drawable/ic_chevron_left"
                 android:tint="?attr/colorOnPrimaryContainer" />
 
+            <!-- Toucher : choisir l'année ou un mois (dialog_planning_period). -->
             <TextView
                 android:id="@+id/year"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:drawableEnd="@drawable/ic_expand_more"
+                android:drawablePadding="4dp"
+                android:drawableTint="?attr/colorOnPrimaryContainer"
                 android:minWidth="120dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:tooltipText="@string/planning_choose_period"
                 android:fontFamily="serif"
                 android:gravity="center"
                 android:textAppearance="?attr/textAppearanceHeadlineSmall"

@@ -60,11 +60,6 @@
             android:parentActivityName=".MainActivity" />
 
         <activity
-            android:name=".ui.DifnarActivity"
-            android:label="@string/nav_difnar"
-            android:parentActivityName=".ui.PlanningActivity" />
-
-        <activity
             android:name=".ui.PlanningActivity"
             android:parentActivityName=".MainActivity" />
 

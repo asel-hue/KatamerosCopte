@@ -151,8 +151,13 @@ class CalendarActivity : AppCompatActivity() {
         val c = CopticCalendar.fromGregorian(date)
         val months = resources.getStringArray(R.array.coptic_months)
         val coptic = getString(R.string.coptic_date, c.day, months[c.month.number - 1], c.year)
+        // Fin d'une période (jeûne, temps) dans les deux calendriers : « jusqu'au 6 janvier / 28 Kiahk ».
         val subtitle = if (lastDate != date) {
-            coptic + " · " + getString(R.string.calendar_until, lastDate.format(DateTimeFormatter.ofPattern("d MMMM", locale)))
+            val end = CopticCalendar.fromGregorian(lastDate)
+            val copticEnd = if (end.year == c.year) "${end.day} ${months[end.month.number - 1]}"
+            else getString(R.string.coptic_date, end.day, months[end.month.number - 1], end.year)
+            val until = lastDate.format(DateTimeFormatter.ofPattern("d MMMM", locale)) + " / " + copticEnd
+            coptic + " · " + getString(R.string.calendar_until, until)
         } else coptic
         return Entry(date, title, subtitle, kind, normalize(title))
     }

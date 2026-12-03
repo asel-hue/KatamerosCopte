@@ -61,6 +61,10 @@
     <string name="planning_gregorian">Gregorian</string>
     <string name="planning_coptic_year">Year %1$d A.M.</string>
     <string name="planning_mode">Date type</string>
+    <string name="planning_scope_year">Year</string>
+    <string name="planning_scope_month">Month</string>
+    <string name="planning_choose_period">Choose the year or the month</string>
+    <string name="planning_period">Period shown</string>
     <string name="nav_difnar">Difnar</string>
     <string name="open_menu">Open menu</string>
     <string name="difnar_language">Difnar language</string>

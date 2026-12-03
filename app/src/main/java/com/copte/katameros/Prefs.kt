@@ -47,6 +47,11 @@ class Prefs(context: Context) {
         get() = prefs.getBoolean(KEY_PLANNING_COPTIC, true)
         set(value) = prefs.edit { putBoolean(KEY_PLANNING_COPTIC, value) }
 
+    /** Plannings du Synaxaire et du Difnar : un mois (vrai) ou toute l'année. */
+    var planningMonth: Boolean
+        get() = prefs.getBoolean(KEY_PLANNING_MONTH, false)
+        set(value) = prefs.edit { putBoolean(KEY_PLANNING_MONTH, value) }
+
     var lastUpdateCheck: Long
         get() = prefs.getLong(KEY_LAST_UPDATE_CHECK, 0L)
         set(value) = prefs.edit { putLong(KEY_LAST_UPDATE_CHECK, value) }
@@ -77,6 +82,7 @@ class Prefs(context: Context) {
         private const val KEY_SECONDARY = "secondary_language"
         private const val KEY_DIFNAR = "difnar_language"
         private const val KEY_PLANNING_COPTIC = "planning_coptic"
+        private const val KEY_PLANNING_MONTH = "planning_month"
         private const val KEY_LAST_UPDATE_CHECK = "last_update_check"
 
         const val DEFAULT_FONT_SIZE = 18f

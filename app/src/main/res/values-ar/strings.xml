@@ -61,6 +61,10 @@
     <string name="planning_gregorian">ميلادي</string>
     <string name="planning_coptic_year">سنة %1$d للشهداء</string>
     <string name="planning_mode">نوع التاريخ</string>
+    <string name="planning_scope_year">السنة</string>
+    <string name="planning_scope_month">الشهر</string>
+    <string name="planning_choose_period">اختر السنة أو الشهر</string>
+    <string name="planning_period">الفترة المعروضة</string>
     <string name="nav_difnar">الدفنار</string>
     <string name="open_menu">فتح القائمة</string>
     <string name="difnar_language">لغة الدفنار</string>
