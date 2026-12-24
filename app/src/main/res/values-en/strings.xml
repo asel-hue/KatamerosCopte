@@ -70,4 +70,21 @@
     <string name="open_menu">Open menu</string>
     <string name="difnar_language">Difnar language</string>
     <string name="difnar_missing">No Difnar for this day.</string>
+
+    <!-- Sources et licences -->
+    <string name="nav_sources">Sources and licences</string>
+    <string name="source_link">View source</string>
+    <string name="source_license">Licence</string>
+    <string name="source_readings_title">Readings and Synaxarium</string>
+    <string name="source_readings">Choice of readings, texts and Synaxarium: katameros-api project, © 2022 katameros, MIT licence.</string>
+    <string name="source_bibles_title">Bibles</string>
+    <string name="source_bibles">French: Louis Segond 1910, public domain.\nArabic: Van Dyck, public domain.\nEnglish: New King James Version, © Thomas Nelson.</string>
+    <string name="source_coptic_title">Coptic Bible</string>
+    <string name="source_coptic">Bohairic text from katameros-api, completed with Coptic SCRIPTORIUM, CC-BY 4.0 licence.\n\nText: Marcion and Hany Takla. Annotation: Nina Speranskaja, Nicholas Wagner and Amir Zeldes.\n\nCompleted passages: Psalm 116:10-19; Job 12:25, 24:25 and 29:25; Daniel 6, 7 and 14; 2 John; 3 John; Jude. The annotation was removed, word spacing and verse numbering were adapted; no letter was changed.</string>
+    <string name="source_difnar_title">Difnar</string>
+    <string name="source_difnar">French translation: ASEL, from the Arabic text of St-Takla.org and the Coptic-Arabic edition.</string>
+    <string name="source_font_title">Coptic font</string>
+    <string name="source_font">Noto Sans Coptic, © 2022 The Noto Project Authors, SIL Open Font License 1.1.</string>
+    <string name="source_app_title">Application</string>
+    <string name="source_app">© 2026 ASEL. PolyForm Noncommercial License 1.0.0: noncommercial use.</string>
 </resources>

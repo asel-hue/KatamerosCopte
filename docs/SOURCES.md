@@ -1,5 +1,7 @@
 # Sources des textes
 
+L'écran « Sources et licences » du menu latéral (`ui/SourcesActivity.kt`) reprend ces attributions : le mettre à jour avec cette page. Les textes des licences sont dans `app/src/main/assets/licenses/`.
+
 ## Katameros (lectures) et Synaxaire
 - **Source** : base SQLite `Core/KatamerosDatabase.db` du projet [pierresaid/katameros-api](https://github.com/pierresaid/katameros-api), sous licence MIT (Copyright (c) 2022 katameros). L'import est figé sur le commit noté dans `.import/katameros-api/COMMIT`.
 - **Accord** : confirmé par Antoine le 2026-11-25. Les textes sont publics et ses documents (Drive, Gmail) en contiennent une copie.

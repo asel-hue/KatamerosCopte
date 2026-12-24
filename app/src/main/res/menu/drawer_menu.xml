@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Menu latéral (en haut à gauche) : les quatre parties de l'application. -->
+<!-- Menu latéral (en haut à gauche) : les quatre parties de l'application, puis les sources. -->
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <group android:checkableBehavior="single">
         <item
@@ -18,5 +18,11 @@
             android:id="@+id/nav_difnar"
             android:icon="@drawable/ic_music"
             android:title="@string/nav_difnar" />
+    </group>
+    <group android:id="@+id/nav_about_group" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_sources"
+            android:icon="@drawable/ic_info"
+            android:title="@string/nav_sources" />
     </group>
 </menu>

@@ -70,4 +70,21 @@
     <string name="open_menu">فتح القائمة</string>
     <string name="difnar_language">لغة الدفنار</string>
     <string name="difnar_missing">لا يوجد دفنار لهذا اليوم.</string>
+
+    <!-- Sources et licences -->
+    <string name="nav_sources">المصادر والتراخيص</string>
+    <string name="source_link">عرض المصدر</string>
+    <string name="source_license">الترخيص</string>
+    <string name="source_readings_title">القراءات والسنكسار</string>
+    <string name="source_readings">اختيار القراءات والنصوص والسنكسار: مشروع katameros-api، © 2022 katameros، ترخيص MIT.</string>
+    <string name="source_bibles_title">الكتاب المقدس</string>
+    <string name="source_bibles">الفرنسية: لويس سيجوند 1910، ملكية عامة.\nالعربية: فان دايك، ملكية عامة.\nالإنجليزية: New King James Version، © Thomas Nelson.</string>
+    <string name="source_coptic_title">الكتاب المقدس بالقبطية</string>
+    <string name="source_coptic">النص البحيري من katameros-api، مع استكمال من Coptic SCRIPTORIUM، ترخيص CC-BY 4.0.\n\nالنص: Marcion و Hany Takla. الشرح اللغوي: Nina Speranskaja و Nicholas Wagner و Amir Zeldes.\n\nالمقاطع المستكملة: مزمور 116: 10-19؛ أيوب 12: 25 و24: 25 و29: 25؛ دانيال 6 و7 و14؛ يوحنا الثانية؛ يوحنا الثالثة؛ يهوذا. حُذف الشرح اللغوي وعُدّلت المسافات وترقيم الآيات، ولم يُغيَّر أي حرف.</string>
+    <string name="source_difnar_title">الدفنار</string>
+    <string name="source_difnar">الترجمة الفرنسية: ASEL، عن النص العربي في موقع St-Takla.org والطبعة القبطية العربية.</string>
+    <string name="source_font_title">الخط القبطي</string>
+    <string name="source_font">Noto Sans Coptic، © 2022 The Noto Project Authors، ترخيص SIL Open Font 1.1.</string>
+    <string name="source_app_title">التطبيق</string>
+    <string name="source_app">© 2026 ASEL. ترخيص PolyForm Noncommercial 1.0.0: للاستخدام غير التجاري.</string>
 </resources>

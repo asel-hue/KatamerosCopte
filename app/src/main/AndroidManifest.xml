@@ -68,6 +68,11 @@
             android:label="@string/settings"
             android:parentActivityName=".MainActivity" />
 
+        <activity
+            android:name=".ui.SourcesActivity"
+            android:label="@string/nav_sources"
+            android:parentActivityName=".MainActivity" />
+
         <!-- Persistance de la langue d'interface choisie sur API < 33 (sur 33+, le système s'en charge). -->
         <service
             android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"

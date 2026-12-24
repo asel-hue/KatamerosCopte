@@ -59,6 +59,10 @@ object NavDrawer {
         nav.setNavigationItemSelectedListener { item ->
             drawer.closeDrawer(GravityCompat.START)
             if (item.itemId == current) return@setNavigationItemSelectedListener true
+            if (item.itemId == R.id.nav_sources) { // page d'information : le retour ramène à l'écran courant
+                activity.startActivity(Intent(activity, SourcesActivity::class.java))
+                return@setNavigationItemSelectedListener false
+            }
             val date = currentDate()
             when (item.itemId) {
                 R.id.nav_readings -> activity.startActivity(

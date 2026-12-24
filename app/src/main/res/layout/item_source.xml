@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Une source de textes (ui/SourcesActivity). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/title"
+        style="@style/Widget.Katameros.SettingsHeader"
+        android:accessibilityHeading="true" />
+
+    <TextView
+        android:id="@+id/text"
+        style="@style/Widget.Katameros.SettingsLabel"
+        android:layout_marginTop="0dp"
+        android:lineSpacingMultiplier="1.2"
+        android:textIsSelectable="true" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/link"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/source_link" />
+
+        <Button
+            android:id="@+id/license"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/source_license" />
+    </LinearLayout>
+</LinearLayout>

@@ -78,4 +78,21 @@
     <string name="open_menu">Ouvrir le menu</string>
     <string name="difnar_language">Langue du Difnar</string>
     <string name="difnar_missing">Pas de Difnar pour ce jour.</string>
+
+    <!-- Sources et licences -->
+    <string name="nav_sources">Sources et licences</string>
+    <string name="source_link">Voir la source</string>
+    <string name="source_license">Licence</string>
+    <string name="source_readings_title">Lectures et Synaxaire</string>
+    <string name="source_readings">Choix des lectures, textes et Synaxaire : projet katameros-api, © 2022 katameros, licence MIT.</string>
+    <string name="source_bibles_title">Bibles</string>
+    <string name="source_bibles">Français : Louis Segond 1910, domaine public.\nArabe : Van Dyck, domaine public.\nAnglais : New King James Version, © Thomas Nelson.</string>
+    <string name="source_coptic_title">Bible copte</string>
+    <string name="source_coptic">Texte bohaïrique de katameros-api, complété par Coptic SCRIPTORIUM, licence CC-BY 4.0.\n\nTexte : Marcion et Hany Takla. Annotation : Nina Speranskaja, Nicholas Wagner et Amir Zeldes.\n\nPassages complétés : Psaume 116:10-19 ; Job 12:25, 24:25 et 29:25 ; Daniel 6, 7 et 14 ; 2 Jean ; 3 Jean ; Jude. L\'annotation a été retirée, les espaces et la numérotation des versets ont été adaptées ; aucune lettre n\'a été modifiée.</string>
+    <string name="source_difnar_title">Difnar</string>
+    <string name="source_difnar">Traduction française : ASEL, d\'après le texte arabe de St-Takla.org et l\'édition copte-arabe.</string>
+    <string name="source_font_title">Police copte</string>
+    <string name="source_font">Noto Sans Coptic, © 2022 The Noto Project Authors, licence SIL Open Font 1.1.</string>
+    <string name="source_app_title">Application</string>
+    <string name="source_app">© 2026 ASEL. Licence PolyForm Noncommercial 1.0.0 : usage non commercial.</string>
 </resources>
