@@ -174,6 +174,8 @@ class DayAdapter(
         } else {
             bindText(b.primary, block.primary, rtl, introRtl = rtl)
         }
+        val missing = preferSecondary && second == null
+        b.primary.notice.visibility = if (missing) View.VISIBLE else View.GONE
         b.divider.visibility = View.GONE
         b.secondary.root.visibility = View.GONE
     }

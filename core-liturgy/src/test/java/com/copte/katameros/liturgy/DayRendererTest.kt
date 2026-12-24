@@ -83,4 +83,31 @@ class DayRendererTest {
         // Pas de noms de livres en copte : on reprend celui de la langue principale.
         assertTrue(gospel.secondary!!.reference, gospel.secondary!!.reference.startsWith("Luc "))
     }
+
+    @Test
+    fun `psaumes coptes dans la numerotation du lectionnaire`() {
+        val cop = pack("cop").bible
+        // « Le Seigneur est mon berger » : Psaume 23 du lectionnaire, 22 dans la Bible copte.
+        assertTrue(cop.verse(19, 23, 1)!!.contains("ⲡⲉⲑⲛⲁⲁⲙⲟⲛⲓ"))
+        // Nativité : les rois de Tarsis (72:10). Psaume 110 : Melchisédek.
+        assertTrue(cop.verse(19, 72, 10)!!.contains("ⲑⲁⲣⲥⲟⲥ"))
+        assertTrue(cop.verse(19, 110, 4)!!.contains("ⲙⲉⲗⲭⲓⲥⲉⲇⲉⲕ"))
+        // Les repères de l'autre numérotation, « (8) », ne font pas partie du texte.
+        assertFalse(cop.verse(19, 72, 10)!!.contains("("))
+    }
+
+    @Test
+    fun `chaque psaume de l'annee existe en copte`() {
+        val cop = pack("cop")
+        val missing = sortedSetOf<String>()
+        var date = LocalDate.of(2026, 9, 11)
+        repeat(365) {
+            render(date, cop).filterIsInstance<Block.ReadingBlock>()
+                .filter { it.type == Reading.PSALM && it.secondary!!.verses.isEmpty() }
+                .mapTo(missing) { it.primary.reference.filter { c -> c.code < 0x2000 } }
+            date = date.plusDays(1)
+        }
+        // Seul Psaume 116:10-19 manque dans la Bible copte de la source.
+        assertTrue(missing.toString(), missing.all { "116:1" in it })
+    }
 }

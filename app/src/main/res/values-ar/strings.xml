@@ -65,6 +65,7 @@
     <string name="planning_scope_month">الشهر</string>
     <string name="planning_choose_period">اختر السنة أو الشهر</string>
     <string name="planning_period">الفترة المعروضة</string>
+    <string name="reading_coptic_missing">النص القبطي غير متوفر لهذه القراءة</string>
     <string name="nav_difnar">الدفنار</string>
     <string name="open_menu">فتح القائمة</string>
     <string name="difnar_language">لغة الدفنار</string>

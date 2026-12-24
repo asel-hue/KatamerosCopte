@@ -7,6 +7,17 @@
     android:paddingTop="8dp"
     android:paddingBottom="16dp">
 
+    <!-- Affiché quand la lecture n'existe pas en copte et retombe sur la langue principale. -->
+    <TextView
+        android:id="@+id/notice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/reading_coptic_missing"
+        android:textAppearance="?attr/textAppearanceLabelLarge"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:visibility="gone" />
+
     <TextView
         android:id="@+id/introduction"
         android:layout_width="match_parent"

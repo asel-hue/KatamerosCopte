@@ -11,13 +11,14 @@
 |---|---|---|
 | Français | Louis Segond 1910 | Domaine public |
 | Arabe | Van Dyck (avec diacritiques) | Domaine public |
-| Copte | Bible copte bohaïrique (partielle : environ 10 % des versets cités manquent) | Texte traditionnel |
+| Copte | Bible copte bohaïrique (partielle : environ 6 % des versets cités manquent) | Texte traditionnel |
 | Anglais | **NKJV** (New King James Version) | **© Thomas Nelson, sous copyright.** Choix d'Antoine (2026-11-25) : garder la NKJV de la base Katameros. Avant une publication sur le Play Store, il faudra une autorisation de l'éditeur ou un remplacement par une version du domaine public (KJV, WEB). |
 
 Lacunes connues (avertissements du validateur, pas des erreurs) :
 - Daniel 14 (Bel et le dragon) est absent des Bibles source.
 - Quelques versets diffèrent à cause de la versification (Psaume 13, 1 Maccabées).
-- La Bible copte est incomplète.
+- La Bible copte est incomplète. Pour les psaumes, seuls 116:10-19 et 101:9 manquent parmi les versets cités ; l'application signale alors « Texte copte indisponible ».
+- La Bible copte suit la numérotation de la Septante (Psaume 22 = Psaume 23 du lectionnaire). `scripts/coptic_versification.py` la ramène à celle du lectionnaire à l'import (Psaumes, Jonas, Job 16, 1 Samuel 23-24, 1 Thessaloniciens) et retire les repères « (8) » du texte.
 
 ## Synaxaire
 Français, anglais et arabe, repris de katameros-api. Les identifiants `id` (StoryId) sont communs aux trois langues. Le nombre de commémorations diffère pour une douzaine de jours selon la langue.

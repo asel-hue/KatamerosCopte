@@ -73,6 +73,7 @@
     <string name="planning_scope_month">Mois</string>
     <string name="planning_choose_period">Choisir l\'année ou le mois</string>
     <string name="planning_period">Période affichée</string>
+    <string name="reading_coptic_missing">Texte copte indisponible pour cette lecture</string>
     <string name="nav_difnar">Difnar</string>
     <string name="open_menu">Ouvrir le menu</string>
     <string name="difnar_language">Langue du Difnar</string>

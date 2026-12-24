@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 5,
-  "updatedAt": "2026-12-03",
+  "contentVersion": 6,
+  "updatedAt": "2026-12-24",
   "languages": [
     {
       "code": "fr",
@@ -306,12 +306,12 @@
       "size": 4938
     },
     "cop/bible/18.json": {
-      "sha256": "59dfb8697cd5fe98c3cc63159090f3cff7912984307891bbf1f027c508f5b8a3",
-      "size": 155771
+      "sha256": "3254cf42526d5cbd34d8a6fabff24f4df96f336cf03a30e0c74560b04f3b1702",
+      "size": 155764
     },
     "cop/bible/19.json": {
-      "sha256": "ada6ebd5f10ada7b80a3e636ee84cc31fb90ae323279a011eeb581807a48960c",
-      "size": 126929
+      "sha256": "39ea75cbed93a00f4e00c4a814694fe59d624b649b1913f4a5071d4cd3b14b89",
+      "size": 167016
     },
     "cop/bible/2.json": {
       "sha256": "7dd5ede7f0f07198f461f43348d0d74605446f25827edcdaac8aff76269cca48",
@@ -354,8 +354,8 @@
       "size": 17184
     },
     "cop/bible/32.json": {
-      "sha256": "2cb5665c244ad89209b90b6a37ae799f1742b4513dbf44d1721497e1697c856c",
-      "size": 15503
+      "sha256": "97b85f46587859b208a2c776a2d9b277ff644820cc64fdc0abddfa53a6765329",
+      "size": 15338
     },
     "cop/bible/33.json": {
       "sha256": "836b97f94890af7e99bc559a60ac1633f17ee2596ec23803b4d61edb83fc06ae",
@@ -430,8 +430,8 @@
       "size": 22064
     },
     "cop/bible/52.json": {
-      "sha256": "71dd7c51e8fc3073098642d905ca1001fc01093e99b44e071d5d1c7472b62b1e",
-      "size": 9511
+      "sha256": "86c3fe9b770f7627994fc9ff0be8b1137e4ad2b900a96d5042f02cef037f0310",
+      "size": 14308
     },
     "cop/bible/53.json": {
       "sha256": "c2fe3e261e7339cb77893d7542e51176a8e74a6beb5942bc918e22fbdfc3634b",
@@ -478,8 +478,8 @@
       "size": 17988
     },
     "cop/bible/9.json": {
-      "sha256": "1f8813d3305ad460d45b25e79a8fbe31a2528c79b52a9902db8601573a84cc4f",
-      "size": 26807
+      "sha256": "2e02683e7c65105a0cef9e0466bf57d03bf5fd0abb22ec2b99a7564653321f0a",
+      "size": 27106
     },
     "cop/texts.json": {
       "sha256": "f06f317f5dd2ffd797d9e057e4d45d605158ded675dffe753fdcaf7e40b94da4",
