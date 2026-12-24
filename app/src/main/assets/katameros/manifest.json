@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 6,
+  "contentVersion": 7,
   "updatedAt": "2026-12-24",
   "languages": [
     {
@@ -306,12 +306,12 @@
       "size": 4938
     },
     "cop/bible/18.json": {
-      "sha256": "3254cf42526d5cbd34d8a6fabff24f4df96f336cf03a30e0c74560b04f3b1702",
-      "size": 155764
+      "sha256": "649742fc8113b2849987a794db0a973190f190462c5d1dd01d026e36baf79590",
+      "size": 158066
     },
     "cop/bible/19.json": {
-      "sha256": "39ea75cbed93a00f4e00c4a814694fe59d624b649b1913f4a5071d4cd3b14b89",
-      "size": 167016
+      "sha256": "cdf69272c952719a5eff7adb124bfa106bd04a04bbc9286736c5ddaeb6967c01",
+      "size": 167790
     },
     "cop/bible/2.json": {
       "sha256": "7dd5ede7f0f07198f461f43348d0d74605446f25827edcdaac8aff76269cca48",
@@ -337,6 +337,10 @@
       "sha256": "80edbc56c7d0c83c55025c7b562a1902ceea9308de907be9a5db5eb6078c6b1d",
       "size": 23649
     },
+    "cop/bible/27.json": {
+      "sha256": "d12dd01d619d58981e0fd3dff71d6b3b16646ae8a338aacb7a1e152ca9297d2f",
+      "size": 26248
+    },
     "cop/bible/28.json": {
       "sha256": "d0ee5c4b8fe01401af211b3b064a8a717746ebb9a12203311aa4ed7c93bcadb8",
       "size": 11823
@@ -354,8 +358,8 @@
       "size": 17184
     },
     "cop/bible/32.json": {
-      "sha256": "97b85f46587859b208a2c776a2d9b277ff644820cc64fdc0abddfa53a6765329",
-      "size": 15338
+      "sha256": "a573fdd25afa5164a0b9cea68313ec228149df91068c2b9468b1b7ece75ce5ae",
+      "size": 15654
     },
     "cop/bible/33.json": {
       "sha256": "836b97f94890af7e99bc559a60ac1633f17ee2596ec23803b4d61edb83fc06ae",
@@ -468,6 +472,18 @@
     "cop/bible/62.json": {
       "sha256": "c9e10918bd01c51f5494d052efd38bab7d7c6aae31abbad69350ee08f6be011b",
       "size": 29550
+    },
+    "cop/bible/63.json": {
+      "sha256": "032bef12081dcde377bc2946de553f02e205349aa4e6fe317d755b1d3a36df8c",
+      "size": 3560
+    },
+    "cop/bible/64.json": {
+      "sha256": "07bd4db7e1114775f69d9acbcbdc83bfd6a07f8b42791f0826dc523d95aef491",
+      "size": 3727
+    },
+    "cop/bible/65.json": {
+      "sha256": "52a8e8994283e037a0abc124481f388b103179fbce9d2269976cb92fb0f69dab",
+      "size": 8233
     },
     "cop/bible/72.json": {
       "sha256": "8095dfa83f9bacc3a12cd2d690314a8b7caefd6456594e982ff18d197aa69b92",

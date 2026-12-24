@@ -30,6 +30,7 @@ from coptic_versification import to_lectionary  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "app" / "src" / "main" / "assets" / "katameros"
 FEASTS_FILE = ROOT / "scripts" / "data" / "feasts.json"
+COPTIC_SUPPLEMENT = ROOT / "scripts" / "data" / "coptic_supplement.json"
 
 # code de langue de l'app -> (LanguageId de la base, BibleId)
 LANGUAGES = {
@@ -159,6 +160,11 @@ def build_bible(db: sqlite3.Connection, bible_id: int, refs: set[str]) -> tuple[
         verses[(book, ch, num)] = " ".join(text.split())
     if bible_id == LANGUAGES["cop"][1]:
         verses = to_lectionary(verses)
+        # La Bible de la base d'abord ; le complément ne remplit que les versets absents.
+        for key, chapter in json.loads(COPTIC_SUPPLEMENT.read_text(encoding="utf-8"))["chapters"].items():
+            book, ch = map(int, key.split(":"))
+            for num, text in chapter.items():
+                verses.setdefault((book, ch, int(num)), text)
     last = {}
     for (book, ch, num) in verses:
         last[(book, ch)] = max(last.get((book, ch), 0), num)

@@ -62,11 +62,17 @@ def _source(book: int, chapter: int, verse: int) -> list[tuple[int, int]]:
             return [(24, 1)]
         if chapter == 24:
             return [(24, verse + 1)]
-    elif book == JOB and chapter == 16:  # verset 6 en deux versets
-        if verse == 6:
-            return [(16, 6), (16, 7)]
-        if verse >= 7:
-            return [(16, verse + 1)]
+    elif book == JOB:
+        if chapter == 16 and verse >= 6:  # verset 6 en deux versets
+            return [(16, 6), (16, 7)] if verse == 6 else [(16, verse + 1)]
+        if chapter == 39 and verse > 30:  # 39:31-35 y est le début du chapitre 40
+            return []
+        if chapter == 40:
+            return [(39, verse + 30)] if verse <= 5 else [(40, verse - 5)] if verse <= 24 else []
+        if chapter == 41:  # le verset 11 y est fondu dans le 10
+            if verse <= 8:
+                return [(40, verse + 19)]
+            return [(41, verse - 8)] if verse <= 10 else [] if verse == 11 else [(41, verse - 9)]
     return [(chapter, verse)]
 
 
@@ -87,11 +93,11 @@ def to_lectionary(verses: Verses) -> Verses:
 
     result: Verses = {}
     for book, chapters in books.items():
-        # Un chapitre ou un verset de plus que la source : les découpages diffèrent d'une unité au plus.
+        # Un chapitre ou un verset de plus que la source : les découpages diffèrent de quelques unités au plus.
         for chapter in range(1, max(chapters) + 2):
             if book == PSALMS and chapter > 150:
                 continue
-            for verse in range(1, max(chapters.values()) + 1):
+            for verse in range(1, max(chapters.values()) + 10):
                 keys = _source(book, chapter, verse)
                 parts = [verses[(book, c, v)] for c, v in keys if (book, c, v) in verses]
                 if parts:

@@ -1,0 +1,10 @@
+Coptic SCRIPTORIUM - Bohairic Old Testament and Bohairic New Testament corpora
+https://github.com/CopticScriptorium/corpora (commit 6fb51458e7156dd5387c2b2dca207aac1692e4d0)
+Text: Marcion / Hany Takla. Annotation: Nina Speranskaja, Nicholas Wagner, Amir Zeldes.
+
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Used in this application for: Psalm 116:10-19; Job 12:25, 24:25, 29:25; Daniel 6, 7 and 14;
+2 John; 3 John; Jude.
+Changes: annotation removed, word spacing adapted, verses renumbered to match the lectionary.
